@@ -288,8 +288,8 @@
   ],
   "acquisition_status": {
     "textbooks": "official_portals_and_1405-1406_academic_year_discovery_confirmed; exact per-title current editions and PDF URLs pending",
-    "entrance_exams": "1405_sanjesh_page corroborated by contemporaneous notice; 1404 second-session target discovered only via secondary index; official attachment URLs pending",
-    "final_exams": "grade_11_and_grade_12_1405_portal_paths corroborated by notice attributed to Ministry; direct page and per-subject attachments pending",
+    "entrance_exams": "official Sanjesh page URLs identified for 1403 session 1, 1404 session 1, and 1405; direct page access and attachment URLs could not be verified in this review; 1404 session 2 remains secondary-discovery-only; mirrored_files=0",
+    "final_exams": "official grade-11 and grade-12 portal paths identified via a notice attributed to the Ministry; direct pages and subject attachments could not be verified in this review; mirrored_files=0",
     "mirrored_files": 0
   },
   "provenance_references": [
@@ -313,7 +313,7 @@
   "publication_policy": "No third-party PDF is mirrored by this register. It is a neutral metadata inventory; file publication remains subject to independent acquisition, permission verification, privacy review, and integrity checks.",
   "discovery_review": {
     "reviewed_on": "2026-12-31",
-    "review_method": "official portal URLs identified through source records and corroborating publication notices; direct portal pages could not be rendered by the web reader in this review, so attachment-level verification remains pending",
+    "review_method": "re-read current repository catalog and both repository trees; attempted direct access to the three Sanjesh/Azmoon official pages; official hosts returned inaccessible/internal errors to the web reader; no attachment-level evidence was obtained",
     "textbook_catalog": {
       "academic_year": "1405-1406",
       "official_portals": [
@@ -339,7 +339,7 @@
         "official_page_url": "https://www.sanjesh.org/fa-IR/sanjesh/4936/news/view/14591/13759/Staging",
         "corroborating_notice_url": "https://nournews.ir/fa/news/340872/",
         "corroboration": "A 1405-06-02 report states that Sanjesh published the 1405 national entrance-exam booklets and preliminary keys for all five groups, including mathematics and technical sciences, and points to this Sanjesh page.",
-        "status": "official_page_url_corrobated_by_contemporaneous_notice; direct page and individual attachments not verified"
+        "status": "official_page_url_corroborated_by_contemporaneous_notice; direct page and individual attachments not verified"
       },
       {
         "resource_id": "sanjesh-1404-session2-math",
@@ -364,10 +364,11 @@
       }
     ],
     "limitations": [
-      "The web reader could not directly render the Sanjesh, Azmoon, or Chap portal pages in this review.",
-      "No exact official PDF attachment URL was verified in this review.",
-      "No files were downloaded, hashed, or mirrored in this step.",
-      "Do not infer permission to redistribute from free public access."
+      "The web reader could not directly access the Sanjesh pages for 1404 and 1405 or the Azmoon grade-11 and grade-12 pages during this review.",
+      "No exact official PDF attachment URL was verified; therefore no source file was downloaded or hashed.",
+      "No files were mirrored; mirrored_files remains 0.",
+      "Free public access does not establish redistribution permission.",
+      "The 1404 second-session lead remains secondary-only and must not be treated as an official Sanjesh source."
     ]
   }
 }
