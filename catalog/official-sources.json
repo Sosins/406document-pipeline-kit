@@ -1,0 +1,107 @@
+{
+  "schema_version": "1.0.0",
+  "catalog_status": "initial_discovery_registry",
+  "last_reviewed": "2026-12-31",
+  "policy": {
+    "acquisition": "Download independently from the issuing authority or its official portal; never copy files or Git history from a private repository.",
+    "publication": "Mirror a source file only after redistribution permission is documented and the exact file passes privacy and integrity checks. Otherwise retain metadata and link to the official source.",
+    "privacy": "zero_personal_data_disclosure",
+    "free_access_means_redistribution_permission": false
+  },
+  "sources": [
+    {
+      "source_id": "ir-textbooks-chap",
+      "category": "school_textbooks",
+      "authority": "Iranian Ministry of Education - Organization for Educational Research and Planning",
+      "portal_name": "National Textbook Database",
+      "official_urls": [
+        "https://chap.sch.ir/",
+        "https://chap.oerp.ir/"
+      ],
+      "discovery_fields": [
+        "academic_year",
+        "educational_level",
+        "grade",
+        "field",
+        "book_title",
+        "book_code",
+        "edition_or_print"
+      ],
+      "acquisition_method": "Search the official portal by academic year, educational level, grade, field, title, or book code; download the exact edition directly from the portal.",
+      "publication_status": "metadata_and_official_link_only_pending_explicit_redistribution_permission",
+      "notes": "The portal is the official access point for textbook PDFs. Free educational access must not be interpreted as permission to mirror the PDFs in this repository.",
+      "evidence_urls": [
+        "https://www.roshdmag.ir/fa/article/26678/"
+      ]
+    },
+    {
+      "source_id": "ir-entrance-exams-sanjesh",
+      "category": "national_entrance_examinations",
+      "authority": "National Organization of Educational Testing",
+      "portal_name": "Sanjesh",
+      "official_urls": [
+        "https://www.sanjesh.org/"
+      ],
+      "discovery_fields": [
+        "exam_year",
+        "exam_session",
+        "exam_group",
+        "booklet_type",
+        "publication_date",
+        "answer_key_version"
+      ],
+      "acquisition_method": "Locate the relevant examination announcement and its official public booklet/key attachments on the Sanjesh portal. Reject candidate-specific scans or files containing names, candidate numbers, barcodes, or individualized identifiers.",
+      "publication_status": "metadata_and_official_link_only_pending_file_level_permission_and_privacy_review",
+      "notes": "The existence of an official public download does not by itself establish permission to republish the file on a separate public repository."
+    },
+    {
+      "source_id": "ir-final-exams-medu",
+      "category": "national_final_examinations",
+      "authority": "Iranian Ministry of Education",
+      "portal_name": "Final Examination Portal",
+      "official_urls": [
+        "https://azmoon.medu.gov.ir/"
+      ],
+      "known_discovery_paths": [
+        "https://azmoon.medu.gov.ir/node/512704",
+        "https://azmoon.medu.gov.ir/node/51270"
+      ],
+      "discovery_fields": [
+        "exam_year",
+        "exam_session",
+        "grade",
+        "field",
+        "subject",
+        "paper_type",
+        "correction_guide_version"
+      ],
+      "acquisition_method": "Verify that the page and attachment are currently accessible and issued by the Ministry; download the public version and inspect the exact file before cataloging or publication.",
+      "publication_status": "metadata_and_official_link_only_pending_current_page_verification_permission_and_privacy_review",
+      "notes": "Questions and correction guides are tracked as separate resource types. Do not assume that a file's availability on the official portal grants redistribution rights."
+    }
+  ],
+  "resource_record_required_fields": [
+    "resource_id",
+    "source_id",
+    "title",
+    "issuing_authority",
+    "academic_or_exam_year",
+    "grade_or_exam_group",
+    "field",
+    "subject",
+    "exam_session",
+    "resource_type",
+    "official_page_url",
+    "official_download_url",
+    "retrieved_at_utc",
+    "file_name",
+    "mime_type",
+    "file_size_bytes",
+    "sha256",
+    "permission_basis",
+    "permission_evidence_url",
+    "privacy_review_status",
+    "integrity_review_status",
+    "publication_status"
+  ]
+}
