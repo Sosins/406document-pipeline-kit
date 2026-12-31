@@ -8,7 +8,7 @@ This repository is intended for reusable tools, neutral schemas, public research
 
 ## Official source catalog
 
-The initial catalog is maintained in [catalog/official-sources.json](catalog/official-sources.json). It records official portals and discovery entry points; it does not mirror third-party PDFs.
+The initial source registry is maintained in [catalog/official-sources.json](catalog/official-sources.json). The scoped [1406 mathematics-track resource register](catalog/1406-math-track-resource-register.json) lists the entrance-exam textbooks, academic-record subjects, and official exam-archive discovery targets. These catalogs record source locations and metadata; they do not mirror third-party PDFs.
 
 - Iranian school textbooks: [chap.sch.ir](https://chap.sch.ir/) and [chap.oerp.ir](https://chap.oerp.ir/)
 - National entrance examinations: [sanjesh.org](https://www.sanjesh.org/)
