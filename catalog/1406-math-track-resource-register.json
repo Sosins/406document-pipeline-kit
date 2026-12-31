@@ -287,9 +287,9 @@
     }
   ],
   "acquisition_status": {
-    "textbooks": "resource_titles_codes_and_print_years_registered; exact_current_pdf_download_urls_not_yet_verified",
-    "entrance_exams": "three_official_page_targets_registered; individual attachment URLs and final-key versions not yet verified",
-    "final_exams": "grade_11_and_grade_12_portal_pages_registered; individual subject attachment URLs not yet verified",
+    "textbooks": "official_portals_and_1405-1406_academic_year_discovery_confirmed; exact per-title current editions and PDF URLs pending",
+    "entrance_exams": "1405_sanjesh_page corroborated by contemporaneous notice; 1404 second-session target discovered only via secondary index; official attachment URLs pending",
+    "final_exams": "grade_11_and_grade_12_1405_portal_paths corroborated by notice attributed to Ministry; direct page and per-subject attachments pending",
     "mirrored_files": 0
   },
   "provenance_references": [
@@ -310,5 +310,64 @@
       "description": "صفحه سازمان سنجش برای دفترچه‌های نوبت اول ۱۴۰۴."
     }
   ],
-  "publication_policy": "No third-party PDF is mirrored by this register. It is a neutral metadata inventory; file publication remains subject to independent acquisition, permission verification, privacy review, and integrity checks."
+  "publication_policy": "No third-party PDF is mirrored by this register. It is a neutral metadata inventory; file publication remains subject to independent acquisition, permission verification, privacy review, and integrity checks.",
+  "discovery_review": {
+    "reviewed_on": "2026-12-31",
+    "review_method": "official portal URLs identified through source records and corroborating publication notices; direct portal pages could not be rendered by the web reader in this review, so attachment-level verification remains pending",
+    "textbook_catalog": {
+      "academic_year": "1405-1406",
+      "official_portals": [
+        "https://chap.sch.ir/",
+        "https://chap.oerp.ir/"
+      ],
+      "discovery_fields": [
+        "academic_year",
+        "educational_level",
+        "grade",
+        "field",
+        "book_title",
+        "book_code",
+        "edition_or_print"
+      ],
+      "evidence_url": "https://newsmedia.tasnimnews.ir/fa/news/1404/12/20/3537875/",
+      "status": "official_portal_and_search_fields_identified; exact 1405-1406 book records and PDF URLs require per-title verification on portal",
+      "note": "The 1405-1406 digital textbook availability announcement corroborates access through the official textbook portal. It does not itself verify each book code, print edition, or grant redistribution rights."
+    },
+    "entrance_exam_archive": [
+      {
+        "resource_id": "sanjesh-1405-main-math",
+        "official_page_url": "https://www.sanjesh.org/fa-IR/sanjesh/4936/news/view/14591/13759/Staging",
+        "corroborating_notice_url": "https://nournews.ir/fa/news/340872/",
+        "corroboration": "A 1405-06-02 report states that Sanjesh published the 1405 national entrance-exam booklets and preliminary keys for all five groups, including mathematics and technical sciences, and points to this Sanjesh page.",
+        "status": "official_page_url_corrobated_by_contemporaneous_notice; direct page and individual attachments not verified"
+      },
+      {
+        "resource_id": "sanjesh-1404-session2-math",
+        "official_page_url": null,
+        "discovery_url": "https://www.kanoon.ir/Article/374862",
+        "status": "secondary_discovery_only; exact Sanjesh official announcement and attachment URLs not yet identified",
+        "note": "Do not treat the secondary download page as an official source or mirror its files."
+      }
+    ],
+    "final_exam_archive": [
+      {
+        "resource_id": "final-1405-grade11",
+        "official_page_url": "https://azmoon.medu.gov.ir/fa/node/512704",
+        "corroborating_notice_url": "https://khabarfarsi.com/u/252265009",
+        "status": "official_portal_path_reproduced_in_notice_attributed_to_ministry; direct page and subject attachments not verified"
+      },
+      {
+        "resource_id": "final-1405-grade12",
+        "official_page_url": "https://azmoon.medu.gov.ir/fa/node/512709",
+        "corroborating_notice_url": "https://khabarfarsi.com/u/252265009",
+        "status": "official_portal_path_reproduced_in_notice_attributed_to_ministry; direct page and subject attachments not verified"
+      }
+    ],
+    "limitations": [
+      "The web reader could not directly render the Sanjesh, Azmoon, or Chap portal pages in this review.",
+      "No exact official PDF attachment URL was verified in this review.",
+      "No files were downloaded, hashed, or mirrored in this step.",
+      "Do not infer permission to redistribute from free public access."
+    ]
+  }
 }
