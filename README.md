@@ -1,0 +1,38 @@
+# 406 Document Pipeline Kit
+
+A public, source-first toolkit and catalog for educational document acquisition, validation, normalization, question-bank preparation, and reproducible document-processing workflows.
+
+## Repository scope
+
+This repository is intended for reusable tools, neutral schemas, public research, and a catalog of official educational-resource locations. It must not contain private study records, personal performance data, user-specific schedules, private repository content, credentials, or identifiable metadata.
+
+## Official source catalog
+
+The initial catalog is maintained in [catalog/official-sources.json](catalog/official-sources.json). It records official portals and discovery entry points; it does not mirror third-party PDFs.
+
+- Iranian school textbooks: [chap.sch.ir](https://chap.sch.ir/) and [chap.oerp.ir](https://chap.oerp.ir/)
+- National entrance examinations: [sanjesh.org](https://www.sanjesh.org/)
+- National final examinations and correction guidance: [azmoon.medu.gov.ir](https://azmoon.medu.gov.ir/)
+
+Use the official portal to locate and download the current source file. Before redistributing a file, confirm the applicable publication permission and verify that the file is a public, non-personalized edition. Free access or an official download link does not by itself establish permission to republish the file elsewhere.
+
+## Acquisition workflow
+
+1. Discover the resource on its official source.
+2. Record its title, issuing body, academic year, subject, grade/field, exam session, source URL, and retrieval timestamp.
+3. Verify that the downloaded file is the public, non-personalized edition.
+4. Check document integrity, metadata, embedded files, annotations, forms, hidden text, OCR text, and images.
+5. Record file size, MIME type, and SHA-256.
+6. Publish the file only after redistribution permission and privacy checks are both cleared. Otherwise, publish catalog metadata and the official source link only.
+
+## Privacy boundary
+
+Zero personal-data disclosure is mandatory. Do not add personal names, account identifiers, contact details, candidate numbers, barcodes, answer sheets tied to an individual, scores, study plans, progress records, private logs, secrets, or private-repository artifacts. Do not import private Git history.
+
+## License and source notices
+
+Code licensing and educational-content redistribution rights are separate matters. A repository license does not grant rights to third-party textbooks, exam papers, answer keys, or correction guides. Each resource must retain its own provenance and permission status.
+
+## Status
+
+The repository is being initialized with public documentation and official-source discovery metadata. No textbook, entrance-exam paper, answer key, final-exam paper, or correction guide is being mirrored by this initial commit.
