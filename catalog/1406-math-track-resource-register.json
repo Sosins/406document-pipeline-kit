@@ -1,0 +1,314 @@
+{
+  "schema_version": "1.0.0",
+  "register_id": "iran-1406-math-track",
+  "created_on": "2026-12-31",
+  "scope": {
+    "exam_cycle": 1406,
+    "exam_group": "علوم ریاضی و فنی",
+    "academic_records_grades": [
+      11,
+      12
+    ],
+    "status": "baseline_register_pending_final_1406_rules_and_file_level_source_verification",
+    "note": "این فهرست بر اساس سند دامنه آموزشی گروه ریاضی پروژه و اطلاعیه‌های منابع کنکور ۱۴۰۶ تدوین شده است. پیش از استفاده اداری برای ثبت‌نام یا تعیین قطعی دروس، آخرین شیوه‌نامه رسمی ۱۴۰۶ باید کنترل شود."
+  },
+  "official_discovery_portals": {
+    "textbooks": [
+      "https://chap.sch.ir/",
+      "https://chap.oerp.ir/"
+    ],
+    "entrance_exam": "https://www.sanjesh.org/",
+    "final_exam": "https://azmoon.medu.gov.ir/"
+  },
+  "entrance_exam_textbooks": [
+    {
+      "subject": "ریاضیات",
+      "title": "ریاضی (۱)",
+      "book_code": "110211",
+      "grade": 10,
+      "print_year": 1403,
+      "source_portal": "https://chap.sch.ir/"
+    },
+    {
+      "subject": "ریاضیات",
+      "title": "هندسه (۱)",
+      "book_code": "110213",
+      "grade": 10,
+      "print_year": 1403,
+      "source_portal": "https://chap.sch.ir/"
+    },
+    {
+      "subject": "ریاضیات",
+      "title": "هندسه (۲)",
+      "book_code": "111213",
+      "grade": 11,
+      "print_year": 1404,
+      "source_portal": "https://chap.sch.ir/"
+    },
+    {
+      "subject": "ریاضیات",
+      "title": "آمار و احتمال",
+      "book_code": "111215",
+      "grade": 11,
+      "print_year": 1404,
+      "source_portal": "https://chap.sch.ir/"
+    },
+    {
+      "subject": "ریاضیات",
+      "title": "حسابان (۱)",
+      "book_code": "111214",
+      "grade": 11,
+      "print_year": 1404,
+      "source_portal": "https://chap.sch.ir/"
+    },
+    {
+      "subject": "ریاضیات",
+      "title": "حسابان (۲)",
+      "book_code": "112214",
+      "grade": 12,
+      "print_year": 1405,
+      "source_portal": "https://chap.sch.ir/"
+    },
+    {
+      "subject": "ریاضیات",
+      "title": "هندسه (۳)",
+      "book_code": "112213",
+      "grade": 12,
+      "print_year": 1405,
+      "source_portal": "https://chap.sch.ir/"
+    },
+    {
+      "subject": "ریاضیات",
+      "title": "ریاضیات گسسته",
+      "book_code": "112215",
+      "grade": 12,
+      "print_year": 1405,
+      "source_portal": "https://chap.sch.ir/"
+    },
+    {
+      "subject": "فیزیک",
+      "title": "فیزیک (۱) رشته ریاضی",
+      "book_code": "110209",
+      "grade": 10,
+      "print_year": 1403,
+      "source_portal": "https://chap.sch.ir/"
+    },
+    {
+      "subject": "فیزیک",
+      "title": "فیزیک (۲) رشته ریاضی",
+      "book_code": "111209",
+      "grade": 11,
+      "print_year": 1404,
+      "source_portal": "https://chap.sch.ir/"
+    },
+    {
+      "subject": "فیزیک",
+      "title": "فیزیک (۳) رشته ریاضی",
+      "book_code": "112209",
+      "grade": 12,
+      "print_year": 1405,
+      "source_portal": "https://chap.sch.ir/"
+    },
+    {
+      "subject": "شیمی",
+      "title": "شیمی (۱)",
+      "book_code": "110210",
+      "grade": 10,
+      "print_year": 1403,
+      "source_portal": "https://chap.sch.ir/"
+    },
+    {
+      "subject": "شیمی",
+      "title": "شیمی (۲)",
+      "book_code": "111210",
+      "grade": 11,
+      "print_year": 1404,
+      "source_portal": "https://chap.sch.ir/"
+    },
+    {
+      "subject": "شیمی",
+      "title": "شیمی (۳)",
+      "book_code": "112210",
+      "grade": 12,
+      "print_year": 1405,
+      "source_portal": "https://chap.sch.ir/"
+    }
+  ],
+  "academic_record_subjects": [
+    {
+      "grade": 11,
+      "title": "فارسی ۲",
+      "subject_area": "عمومی"
+    },
+    {
+      "grade": 11,
+      "title": "عربی، زبان قرآن ۲",
+      "subject_area": "عمومی"
+    },
+    {
+      "grade": 11,
+      "title": "دین و زندگی ۲",
+      "subject_area": "عمومی"
+    },
+    {
+      "grade": 11,
+      "title": "انگلیسی ۲",
+      "subject_area": "عمومی"
+    },
+    {
+      "grade": 11,
+      "title": "هندسه ۲",
+      "subject_area": "تخصصی"
+    },
+    {
+      "grade": 11,
+      "title": "فیزیک ۲",
+      "subject_area": "تخصصی"
+    },
+    {
+      "grade": 12,
+      "title": "فارسی ۳",
+      "subject_area": "عمومی"
+    },
+    {
+      "grade": 12,
+      "title": "عربی، زبان قرآن ۳",
+      "subject_area": "عمومی"
+    },
+    {
+      "grade": 12,
+      "title": "دین و زندگی ۳",
+      "subject_area": "عمومی"
+    },
+    {
+      "grade": 12,
+      "title": "انگلیسی ۳",
+      "subject_area": "عمومی"
+    },
+    {
+      "grade": 12,
+      "title": "سلامت و بهداشت",
+      "subject_area": "عمومی"
+    },
+    {
+      "grade": 12,
+      "title": "علوم اجتماعی",
+      "subject_area": "عمومی"
+    },
+    {
+      "grade": 12,
+      "title": "حسابان ۲",
+      "subject_area": "تخصصی"
+    },
+    {
+      "grade": 12,
+      "title": "هندسه ۳",
+      "subject_area": "تخصصی"
+    },
+    {
+      "grade": 12,
+      "title": "ریاضیات گسسته",
+      "subject_area": "تخصصی"
+    },
+    {
+      "grade": 12,
+      "title": "فیزیک ۳",
+      "subject_area": "تخصصی"
+    },
+    {
+      "grade": 12,
+      "title": "شیمی ۳",
+      "subject_area": "تخصصی"
+    }
+  ],
+  "exam_archive_targets": [
+    {
+      "resource_id": "sanjesh-1403-session1-math",
+      "year": 1403,
+      "session": "نوبت اول",
+      "group": "علوم ریاضی و فنی",
+      "resource_types": [
+        "دفترچه سوالات",
+        "کلید اولیه"
+      ],
+      "official_page_url": "https://www.sanjesh.org/fa-IR/sanjesh/4936/news/view/14591/11277/Staging",
+      "page_status": "official_sanjesh_page_identified_but_not_machine_verified",
+      "next_action": "صفحه و پیوست‌های گروه ریاضی را در مرورگر رسمی بررسی و لینک فایل‌ها را جداگانه ثبت کن."
+    },
+    {
+      "resource_id": "sanjesh-1404-session1-math",
+      "year": 1404,
+      "session": "نوبت اول",
+      "group": "علوم ریاضی و فنی",
+      "resource_types": [
+        "دفترچه سوالات",
+        "کلید اولیه"
+      ],
+      "official_page_url": "https://www.sanjesh.org/fa-IR/sanjesh/4936/news/view/14591/11941/Staging",
+      "page_status": "official_sanjesh_page_identified_but_not_machine_verified",
+      "next_action": "پیوست‌های مربوط به گروه ریاضی و نسخه کلید نهایی را شناسایی کن."
+    },
+    {
+      "resource_id": "sanjesh-1405-main-math",
+      "year": 1405,
+      "session": "آزمون سراسری ۱۴۰۵",
+      "group": "علوم ریاضی و فنی",
+      "resource_types": [
+        "دفترچه سوالات",
+        "کلید اولیه"
+      ],
+      "official_page_url": "https://www.sanjesh.org/fa-IR/sanjesh/4936/news/view/14591/13759/Staging",
+      "page_status": "official_url_reported_by_multiple_news_sources_pending_direct_page_verification",
+      "next_action": "آدرس رسمی را بازبینی و همه دفترچه‌ها/کلیدهای گروه ریاضی را از پیوست‌های سنجش استخراج کن."
+    }
+  ],
+  "final_exam_archive_targets": [
+    {
+      "resource_id": "final-1405-grade11",
+      "year": 1405,
+      "grade": 11,
+      "official_page_url": "https://azmoon.medu.gov.ir/fa/node/512704",
+      "resource_types": [
+        "سوالات امتحان نهایی",
+        "راهنمای تصحیح"
+      ],
+      "page_status": "official_portal_path_reported_by_ministry_news_distribution_pending_direct_page_verification"
+    },
+    {
+      "resource_id": "final-1405-grade12",
+      "year": 1405,
+      "grade": 12,
+      "official_page_url": "https://azmoon.medu.gov.ir/fa/node/512709",
+      "resource_types": [
+        "سوالات امتحان نهایی",
+        "راهنمای تصحیح"
+      ],
+      "page_status": "official_portal_path_reported_by_ministry_news_distribution_pending_direct_page_verification"
+    }
+  ],
+  "acquisition_status": {
+    "textbooks": "resource_titles_codes_and_print_years_registered; exact_current_pdf_download_urls_not_yet_verified",
+    "entrance_exams": "three_official_page_targets_registered; individual attachment URLs and final-key versions not yet verified",
+    "final_exams": "grade_11_and_grade_12_portal_pages_registered; individual subject attachment URLs not yet verified",
+    "mirrored_files": 0
+  },
+  "provenance_references": [
+    {
+      "url": "https://khabarfarsi.com/u/261601158",
+      "description": "بازنشر فهرست منابع اعلامی سازمان سنجش برای آزمون ۱۴۰۶؛ برای کشف فهرست استفاده شده و جایگزین اطلاعیه اصلی سنجش نیست."
+    },
+    {
+      "url": "https://khabarfarsi.com/u/252265009",
+      "description": "بازنشر اطلاعیه دسترسی به سوالات و راهنمای تصحیح امتحانات نهایی ۱۴۰۵ با مسیرهای پایه یازدهم و دوازدهم."
+    },
+    {
+      "url": "https://www.sanjesh.org/fa-IR/sanjesh/4936/news/view/14591/11277/Staging",
+      "description": "صفحه سازمان سنجش برای دفترچه‌های نوبت اول ۱۴۰۳."
+    },
+    {
+      "url": "https://www.sanjesh.org/fa-IR/sanjesh/4936/news/view/14591/11941/Staging",
+      "description": "صفحه سازمان سنجش برای دفترچه‌های نوبت اول ۱۴۰۴."
+    }
+  ],
+  "publication_policy": "No third-party PDF is mirrored by this register. It is a neutral metadata inventory; file publication remains subject to independent acquisition, permission verification, privacy review, and integrity checks."
+}
