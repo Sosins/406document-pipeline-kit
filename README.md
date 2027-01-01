@@ -39,3 +39,6 @@ The repository contains 14 published textbook PDFs for grades 10–12. The exam 
 ## 1406 textbook coverage audit
 
 The coverage audit distinguishes files already mirrored from editions still requiring independent acquisition and verification. It also records the grade-11 Religion 2 track mismatch (humanities code 111205 versus target mathematics-track code 111204). See the [coverage audit](docs/textbook-coverage-audit-2027-01-01.md) and its [machine-readable catalog](catalog/textbook-coverage-audit-2027-01-01.json). These records are metadata only; they do not imply that pending binaries have been acquired or published. All new binaries must be independently acquired from official sources and pass edition, integrity, privacy and publication checks.
+
+
+The correct grade-11 Religion 2 PDF (code 111204, tenth printing 1405) has now been acquired from the official Growth page and identified. Its printed rights notice requires permission from the issuing organization for reproduction and online publication, so the binary is deliberately not mirrored pending that permission; its official link and verification fingerprint are in the coverage audit.
