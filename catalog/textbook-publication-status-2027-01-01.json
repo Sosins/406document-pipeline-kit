@@ -18,8 +18,8 @@
   "status_summary": {
     "catalogued_books": 14,
     "public_pdf_mirrors": 5,
-    "locally_acquired_but_not_publicly_published": 0,
-    "not_acquired_for_publication_pipeline": 9,
+    "locally_acquired_but_not_publicly_published": 1,
+    "not_acquired_for_publication_pipeline": 8,
     "redistribution_permission_established": 14
   },
   "publicly_published": [
@@ -80,7 +80,6 @@
     }
   ],
   "not_acquired_for_publication_pipeline": [
-    "110211",
     "110213",
     "110209",
     "110210",
@@ -99,6 +98,22 @@
     "Initial privacy screening found no embedded files or AcroForm fields; annotation objects were Link annotations. Automated screening is not a page-by-page forensic review.",
     "Official source transport was HTTP; source authenticity was not cryptographically established in transit. Original and published hashes are recorded in the detailed manifest.",
     "Nine grade-10/11 textbooks remain unacquired for the public publication pipeline. Permission confirmation does not imply those files have been acquired or validated.",
-    "Detailed provenance and validation metadata: manifests/textbooks/textbooks-1405-1406-grade-12.json."
+    "Detailed provenance and validation metadata: manifests/textbooks/textbooks-1405-1406-grade-12.json.",
+    "One grade-10 cohort edition (110211, academic year 1403-1404) has been independently downloaded to staging; it remains pending PDF validation and is not publicly mirrored."
+  ],
+  "acquired_pending_validation": [
+    {
+      "book_code": "110211",
+      "title": "ریاضی (۱)",
+      "grade": 10,
+      "edition": "1403-1404",
+      "source_url": "http://chap.sch.ir/sites/default/files/lbooks/1403-1404/40/C110211.pdf",
+      "bytes": 7786851,
+      "page_count": 176,
+      "sha256": "06054a54d6c539252cbedb34afebb79b2157640045fdd48763003f4ca7d63a13",
+      "status": "downloaded_pending_validation",
+      "qpdf_check_exit_code": 3,
+      "note": "Downloaded independently from the official portal; qpdf warnings require review. Not published."
+    }
   ]
 }
