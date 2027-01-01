@@ -13,13 +13,13 @@ Identify gaps between the 1406 mathematics-track textbook set and the files alre
 
 ## Newly identified coverage candidates
 
-The following 16 textbook records were identified during a separate textbook inventory. Their exact current-edition status and official download URL must be confirmed from the issuing authority before mirroring. Page counts below describe the inspected candidate files, not a claim that the public edition has been verified.
+The following 16 textbook records were identified during a separate textbook inventory. The ten general titles in this table have since been acquired from official Growth pages and fingerprinted in personal staging. Their exact source URLs, printing statements, byte counts, page counts and SHA-256 values are in `catalog/1406-general-textbook-acquisition-status-2027-01-01.json`. None is mirrored publicly because rights-holder permission is required. Page counts below describe the inspected candidate files.
 
 | Grade | Book code | Title | Pages | Public binary status |
 |---:|---:|---|---:|---|
-| 11 | 111201 | فارسی (۲) | 168 | Not mirrored; official edition/source verification pending |
+| 11 | 111201 | فارسی (۲) | 168 | Acquired and fingerprinted in personal staging; not mirrored pending rights permission |
 | 11 | 111206 | عربی (۲) | 112 | Not mirrored; official edition/source verification pending |
-| 11 | 111209 | فیزیک (۲) | 144 | Existing older-edition mirror must not be assumed equivalent |
+| 11 | 111209 | فیزیک (۲) | 144 | Acquired and fingerprinted in personal staging; not mirrored pending rights permission |
 | 11 | 111213 | هندسه (۲) | 80 | Existing older-edition mirror must not be assumed equivalent |
 | 11 | 111230 | انگلیسی (۲) | 112 | Not mirrored; official edition/source verification pending |
 | 12 | 112201 | فارسی (۳) | 184 | Not mirrored; official edition/source verification pending |
@@ -54,7 +54,7 @@ The following 16 textbook records were identified during a separate textbook inv
 
 ## Publication gate and next work
 
-1. Resolve official access to the textbook portal using a normal, certificate-valid route.
+1. Obtain explicit rights-holder permission for the ten acquired general textbooks before considering public binary mirroring.
 2. Independently download each missing current-edition textbook from the issuing authority into the public publication pipeline; do not copy binaries from the private project repository.
 3. Confirm academic year, track, book code, title page, page count, SHA-256, PDF integrity, privacy/embedded content and visual rendering.
 4. Add verified files and their detailed provenance to the public textbook manifest.
@@ -67,3 +67,8 @@ The following 16 textbook records were identified during a separate textbook inv
 - Official Growth page for the correct grade-11 Religion 2 track: https://www.roshd.ir/11/دین-و-زندگی-2-پایه-یازدهم
 - Public repository's existing 1405–1406 grade-12 manifest: `manifests/textbooks/textbooks-1405-1406-grade-12.json`
 - Public repository's publication policy: `docs/acquisition-and-publication-policy.md`
+
+
+## Acquisition-status correction (2027-01-01)
+
+This audit's earlier discovery wording is superseded by `catalog/1406-general-textbook-acquisition-status-2027-01-01.json`: all ten general textbooks in scope have been acquired and fingerprinted from official Growth pages and are in personal staging. The public repository contains none of those ten binaries. The publication block is rights-based, not an acquisition or URL-discovery gap. Three high-resolution visual checks remain: English 2 p.13, English 3 p.13 and Health and Hygiene p.160.
