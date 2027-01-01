@@ -1,0 +1,105 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_id": "math-track-textbook-publication-status-2027-01-01",
+  "title": "Public textbook publication status",
+  "updated_on": "2027-01-01",
+  "repository": "Sosins/406document-pipeline-kit",
+  "scope": "Fourteen specialized mathematics-track textbooks listed in catalog/textbook-source-discovery-1405-1406.json.",
+  "publication_policy": {
+    "publish_binary_only_when": [
+      "redistribution permission is established from an authoritative source",
+      "file integrity and PDF structure checks pass",
+      "privacy and embedded-content review pass",
+      "edition and cohort suitability are confirmed"
+    ],
+    "free_official_download_is_redistribution_permission": false
+  },
+  "status_summary": {
+    "catalogued_books": 14,
+    "public_pdf_mirrors": 0,
+    "locally_acquired_but_not_publicly_published": 5,
+    "not_acquired_for_publication_pipeline": 9,
+    "redistribution_permission_established": 0
+  },
+  "locally_acquired_but_not_publicly_published": [
+    {
+      "book_code": "112209",
+      "title": "فیزیک (۳)",
+      "grade": 12,
+      "edition": "1405",
+      "status": "quarantined_pending_deep_validation_and_redistribution_rights",
+      "reason": [
+        "Initial qpdf check reported structural warnings.",
+        "The observed source transport was HTTP; byte authenticity was not cryptographically established in transit.",
+        "Redistribution permission has not been established."
+      ]
+    },
+    {
+      "book_code": "112210",
+      "title": "شیمی (۳)",
+      "grade": 12,
+      "edition": "1405",
+      "status": "quarantined_pending_deep_validation_and_redistribution_rights",
+      "reason": [
+        "Initial qpdf check reported structural warnings.",
+        "The observed source transport was HTTP; byte authenticity was not cryptographically established in transit.",
+        "Redistribution permission has not been established."
+      ]
+    },
+    {
+      "book_code": "112213",
+      "title": "هندسه (۳)",
+      "grade": 12,
+      "edition": "1405",
+      "status": "quarantined_pending_deep_validation_and_redistribution_rights",
+      "reason": [
+        "Initial qpdf check reported structural warnings.",
+        "The observed source transport was HTTP; byte authenticity was not cryptographically established in transit.",
+        "Redistribution permission has not been established."
+      ]
+    },
+    {
+      "book_code": "112214",
+      "title": "حسابان (۲)",
+      "grade": 12,
+      "edition": "1405",
+      "status": "quarantined_pending_deep_validation_and_redistribution_rights",
+      "reason": [
+        "Initial qpdf check reported structural warnings.",
+        "The observed source transport was HTTP; byte authenticity was not cryptographically established in transit.",
+        "Redistribution permission has not been established."
+      ]
+    },
+    {
+      "book_code": "112215",
+      "title": "ریاضیات گسسته",
+      "grade": 12,
+      "edition": "1405",
+      "status": "quarantined_pending_deep_validation_and_redistribution_rights",
+      "reason": [
+        "Initial qpdf check reported structural warnings.",
+        "The observed source transport was HTTP; byte authenticity was not cryptographically established in transit.",
+        "Redistribution permission has not been established."
+      ]
+    }
+  ],
+  "not_acquired_for_publication_pipeline": [
+    "110211",
+    "110213",
+    "110209",
+    "110210",
+    "111214",
+    "111213",
+    "111215",
+    "111209",
+    "111210"
+  ],
+  "source_catalog": "catalog/textbook-source-discovery-1405-1406.json",
+  "official_source": "http://chap.sch.ir/",
+  "notes": [
+    "This ledger contains no personal data or local filesystem paths.",
+    "The five acquired files are not stored in this public repository.",
+    "Nine grade-10/11 files were previously observed in a separate private working repository; that observation does not constitute public acquisition or approval for mirroring.",
+    "The public repository currently contains metadata and official source references, not textbook PDF binaries."
+  ]
+}
