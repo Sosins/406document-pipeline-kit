@@ -96,7 +96,8 @@
     "Nine grade-10/11 textbooks remain unacquired for the public publication pipeline. Permission confirmation does not imply those files have been acquired or validated.",
     "Detailed provenance and validation metadata: manifests/textbooks/textbooks-1405-1406-grade-12.json.",
     "One grade-10 cohort edition (110211, academic year 1403-1404) has been independently downloaded to staging; it remains pending PDF validation and is not publicly mirrored.",
-    "Five cohort-specific PDFs (four grade 10, one grade 11) are downloaded and normalized locally. All five normalized copies pass qpdf --check and have identical extracted-text hashes and page counts to their respective originals. They remain unpublished pending privacy screening. Four remaining grade-11 downloads are awaiting explicit user approval."
+    "Five cohort-specific PDFs (four grade 10, one grade 11) are downloaded and normalized locally. All five normalized copies pass qpdf --check and have identical extracted-text hashes and page counts to their respective originals. They remain unpublished pending privacy screening. Four remaining grade-11 downloads are awaiting explicit user approval.",
+    "Initial automated privacy screening passed for five normalized cohort PDFs; no embedded attachments or form fields were found, annotations were Link-only, and no individual-specific document metadata was identified. Full page-by-page visual review remains pending."
   ],
   "acquired_pending_validation": [
     {
@@ -111,7 +112,19 @@
       "normalized_sha256": "cc6a5f7c1afc2a90db4796d299ebbd6630d46d20a0dae30f1d49e5ff876cfeba",
       "normalized_qpdf_check_exit_code": 0,
       "text_identical": true,
-      "status": "normalized_pending_privacy_review"
+      "status": "normalized_initial_privacy_screen_passed_pending_visual_review",
+      "privacy_review_status": "initial_automated_screen_passed_pending_visual_review",
+      "privacy_review_checks": [
+        "no embedded attachments",
+        "no form fields",
+        "only Link annotations",
+        "no individual-specific document info metadata identified",
+        "text-pattern matches reviewed as textbook or publisher imprint content"
+      ],
+      "privacy_review_limitations": [
+        "no complete page-by-page visual review",
+        "automated screening cannot guarantee absence of image-only or otherwise hidden personal data"
+      ]
     },
     {
       "book_code": "110213",
@@ -125,7 +138,19 @@
       "normalized_sha256": "ca0a9e30e7170184285f56a2c19fd759ff5b544ed82543920d38af0db2b7735d",
       "normalized_qpdf_check_exit_code": 0,
       "text_identical": true,
-      "status": "normalized_pending_privacy_review"
+      "status": "normalized_initial_privacy_screen_passed_pending_visual_review",
+      "privacy_review_status": "initial_automated_screen_passed_pending_visual_review",
+      "privacy_review_checks": [
+        "no embedded attachments",
+        "no form fields",
+        "only Link annotations",
+        "no individual-specific document info metadata identified",
+        "text-pattern matches reviewed as textbook or publisher imprint content"
+      ],
+      "privacy_review_limitations": [
+        "no complete page-by-page visual review",
+        "automated screening cannot guarantee absence of image-only or otherwise hidden personal data"
+      ]
     },
     {
       "book_code": "110209",
@@ -139,7 +164,19 @@
       "normalized_sha256": "d69b630cf1453124f0a0e99eb11406978c5ba651aa2850eacb6269a4e518d49e",
       "normalized_qpdf_check_exit_code": 0,
       "text_identical": true,
-      "status": "normalized_pending_privacy_review"
+      "status": "normalized_initial_privacy_screen_passed_pending_visual_review",
+      "privacy_review_status": "initial_automated_screen_passed_pending_visual_review",
+      "privacy_review_checks": [
+        "no embedded attachments",
+        "no form fields",
+        "only Link annotations",
+        "no individual-specific document info metadata identified",
+        "text-pattern matches reviewed as textbook or publisher imprint content"
+      ],
+      "privacy_review_limitations": [
+        "no complete page-by-page visual review",
+        "automated screening cannot guarantee absence of image-only or otherwise hidden personal data"
+      ]
     },
     {
       "book_code": "110210",
@@ -153,7 +190,19 @@
       "normalized_sha256": "def3e91faa8f4faf13232a798a29427bcdbda4c7da8f8f48d69e753050978f40",
       "normalized_qpdf_check_exit_code": 0,
       "text_identical": true,
-      "status": "normalized_pending_privacy_review"
+      "status": "normalized_initial_privacy_screen_passed_pending_visual_review",
+      "privacy_review_status": "initial_automated_screen_passed_pending_visual_review",
+      "privacy_review_checks": [
+        "no embedded attachments",
+        "no form fields",
+        "only Link annotations",
+        "no individual-specific document info metadata identified",
+        "text-pattern matches reviewed as textbook or publisher imprint content"
+      ],
+      "privacy_review_limitations": [
+        "no complete page-by-page visual review",
+        "automated screening cannot guarantee absence of image-only or otherwise hidden personal data"
+      ]
     },
     {
       "book_code": "111214",
@@ -167,7 +216,19 @@
       "normalized_sha256": "4cf8cd26aabfc7ffcecbef0643eff0eb0f65807930a1e61c2614357ff7fc5e3d",
       "normalized_qpdf_check_exit_code": 0,
       "text_identical": true,
-      "status": "normalized_pending_privacy_review"
+      "status": "normalized_initial_privacy_screen_passed_pending_visual_review",
+      "privacy_review_status": "initial_automated_screen_passed_pending_visual_review",
+      "privacy_review_checks": [
+        "no embedded attachments",
+        "no form fields",
+        "only Link annotations",
+        "no individual-specific document info metadata identified",
+        "text-pattern matches reviewed as textbook or publisher imprint content"
+      ],
+      "privacy_review_limitations": [
+        "no complete page-by-page visual review",
+        "automated screening cannot guarantee absence of image-only or otherwise hidden personal data"
+      ]
     }
   ]
 }
