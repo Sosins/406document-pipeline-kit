@@ -124,7 +124,9 @@ Free access, an official download URL, or educational use does not by itself pro
 
 ## Current verification status
 
-- The source register currently identifies the 14 entrance-exam textbooks and the academic-record subject list above.
-- The register identifies official entry points for selected 1403–1405 entrance-exam papers and 1405 final-exam papers.
-- Direct attachment URLs and file-level details remain to be verified from the official portals.
-- No educational PDFs are mirrored by this checklist.
+- All 14 entrance-exam textbooks for the mathematics track (grades 10–12) are mirrored in the public repository with provenance and validation manifests.
+- 47 examination resources were independently acquired from official sources on 2027-01-01: 9 entrance-exam resources for 1403 first session, 1404 first session and 1405; and 38 final-exam resources for 1405 Tir, grades 11 and 12.
+- The 47-resource catalog contains 45 PDFs and 2 English listening-audio files. All 45 PDFs were normalized; qpdf integrity checks passed, page counts and extracted-text hashes were preserved, and Info/XMP metadata was removed from normalized copies.
+- Automated text screening found no email, mobile-number or candidate-identifier-label matches; no AcroForm fields were found. Two MathML formula attachments in the grade-12 chemistry question PDF were inspected.
+- Exam binaries are **not** mirrored publicly because redistribution permission for examination papers and answer keys has not yet been documented. Only neutral metadata and official source links are published.
+- Manual page-by-page visual review, image-only/OCR review, the 1403/1404 final-exam archives, 1403/1404 second entrance-exam sessions, and older historical years remain outstanding.

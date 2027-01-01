@@ -11,3 +11,7 @@ Suggested filenames:
 - `<year>_<session>_<field>_answer-key_final.pdf`
 
 Use a matching manifest entry. If permission is unclear, keep only source metadata and the official link in `catalog/`.
+
+## Current catalog
+
+The verified official source pages and direct links for the 1403–1405 mathematics-track entrance-exam resources are recorded in [the discovery catalog](../../catalog/exam-archive-discovery-2027-01-01.json) and [the entrance-exam manifest](../../manifests/entrance-exams/entrance-exams-math-1403-1405.json). No exam binaries are mirrored until redistribution permission is documented.

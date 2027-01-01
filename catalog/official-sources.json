@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
-  "catalog_status": "initial_discovery_registry",
-  "last_reviewed": "2026-12-31",
+  "catalog_status": "official_pages_and_attachments_verified_exam_resources_locally_acquired_rights_review_pending",
+  "last_reviewed": "2027-01-01",
   "policy": {
     "acquisition": "Download independently from the issuing authority or its official portal; never copy files or Git history from a private repository.",
     "publication": "Mirror a source file only after redistribution permission is documented and the exact file passes privacy and integrity checks. Otherwise retain metadata and link to the official source.",
@@ -51,8 +51,13 @@
         "answer_key_version"
       ],
       "acquisition_method": "Locate the relevant examination announcement and its official public booklet/key attachments on the Sanjesh portal. Reject candidate-specific scans or files containing names, candidate numbers, barcodes, or individualized identifiers.",
-      "publication_status": "metadata_and_official_link_only_pending_file_level_permission_and_privacy_review",
-      "notes": "The existence of an official public download does not by itself establish permission to republish the file on a separate public repository."
+      "publication_status": "metadata_and_official_links_only_pending_documented_redistribution_permission_and_manual_visual_review",
+      "notes": "On 2027-01-01, nine mathematics-track resources (math question booklet, physics/chemistry booklet, and initial answer key for each of 1403 first session, 1404 first session, and 1405) were downloaded independently and validated locally. Public binary mirroring remains blocked pending documented redistribution permission. Second sessions for 1403/1404 and older historical years remain to be discovered.",
+      "verified_official_pages": [
+        "https://www.sanjesh.org/fa-IR/sanjesh/4936/news/view/14591/11277/Staging",
+        "https://www.sanjesh.org/fa-IR/sanjesh/4936/news/view/14591/11941/Staging",
+        "https://www.sanjesh.org/fa-IR/sanjesh/4936/news/view/14591/13759/Staging"
+      ]
     },
     {
       "source_id": "ir-final-exams-medu",
@@ -63,8 +68,8 @@
         "https://azmoon.medu.gov.ir/"
       ],
       "known_discovery_paths": [
-        "https://azmoon.medu.gov.ir/node/512704",
-        "https://azmoon.medu.gov.ir/node/51270"
+        "https://azmoon.medu.gov.ir/fa/node/512704",
+        "https://azmoon.medu.gov.ir/fa/node/512709"
       ],
       "discovery_fields": [
         "exam_year",
@@ -76,8 +81,8 @@
         "correction_guide_version"
       ],
       "acquisition_method": "Verify that the page and attachment are currently accessible and issued by the Ministry; download the public version and inspect the exact file before cataloging or publication.",
-      "publication_status": "metadata_and_official_link_only_pending_current_page_verification_permission_and_privacy_review",
-      "notes": "Questions and correction guides are tracked as separate resource types. Do not assume that a file's availability on the official portal grants redistribution rights."
+      "publication_status": "metadata_and_official_links_only_pending_documented_redistribution_permission_and_manual_visual_review",
+      "notes": "On 2027-01-01, 38 official resources (questions, scoring guides, English listening audio and transcripts) were downloaded independently for 6 grade-11 and 11 grade-12 mathematics-track subjects from the 1405 Tir nationwide final-exam pages. All 45 PDFs across the combined exam acquisition were normalized and passed qpdf checks. Public binary mirroring remains blocked pending documented redistribution permission. 1403/1404 final-exam archives remain to be discovered."
     }
   ],
   "resource_record_required_fields": [
