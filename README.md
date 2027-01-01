@@ -47,3 +47,8 @@ The correct grade-11 Religion 2 PDF (code 111204, tenth printing 1405) has now b
 ## 1406 resource completeness
 
 See the [comprehensive 1406 resource completeness audit](docs/1406-resource-completeness-audit-2027-01-01.md) and [machine-readable coverage matrix](catalog/1406-resource-completeness-audit-2027-01-01.json). Current state: 14 specialized STEM textbook PDFs are mirrored; ten general academic-record textbooks are not yet represented as public PDFs; 141 entrance/final-exam archive records are indexed with official links but exam binaries are not mirrored. The audit distinguishes cohort editions from newer editions and records remaining official-source verification work.
+
+
+## General textbook official-page discovery
+
+Official landing pages have now been identified for the ten general textbooks in the 1406 mathematics-track academic-record scope. Nine direct PDF attachment URLs and cohort printings remain unverified; see the [official landing-page discovery report](docs/1406-general-textbook-official-page-discovery-2027-01-01.md) and [machine-readable catalog](catalog/1406-general-textbook-official-page-discovery-2027-01-01.json). The discovery does not authorize mirroring; each binary still requires independent edition, integrity, privacy, and rights checks.
