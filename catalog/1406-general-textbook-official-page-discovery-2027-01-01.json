@@ -1,0 +1,136 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_id": "1406-general-textbook-official-page-discovery-2027-01-01",
+  "reviewed_on": "2027-01-01",
+  "purpose": "Record official publisher/education-portal landing pages found for the ten general textbooks required by the 1406 mathematics-track academic-record scope. These are discovery references, not proof of cohort edition, direct PDF retrieval, or redistribution permission.",
+  "cohort_alignment": {
+    "grade11_academic_year": "1404-1405",
+    "grade12_academic_year": "1405-1406"
+  },
+  "findings": [
+    {
+      "book_code": "111201",
+      "title": "فارسی ۲",
+      "grade": 11,
+      "official_landing_page": "https://www.roshd.ir/11/فارسی-2-پایه-یازدهم",
+      "source_domain": "roshd.ir",
+      "page_identity": "Grade 11 Persian 2; page identifies all school fields including Mathematics/Physics",
+      "direct_pdf_url": null,
+      "edition_year_verified": false,
+      "status": "official_landing_page_identified_direct_pdf_and_cohort_edition_unverified"
+    },
+    {
+      "book_code": "111206",
+      "title": "عربی، زبان قرآن ۲",
+      "grade": 11,
+      "official_landing_page": "https://www.roshd.ir/quran/Content/کتاب-عربی-2-پایه-یازدهم-رشته-های-ریاضی-و-فیزیک-و-علوم-تجربی",
+      "source_domain": "roshd.ir",
+      "page_identity": "Grade 11 Arabic 2 page explicitly identifies Mathematics/Physics and Experimental Sciences",
+      "direct_pdf_url": null,
+      "edition_year_verified": false,
+      "status": "official_landing_page_identified_direct_pdf_and_cohort_edition_unverified"
+    },
+    {
+      "book_code": "111204",
+      "title": "دین و زندگی ۲",
+      "grade": 11,
+      "official_landing_page": "https://www.roshd.ir/11/دین-و-زندگی-2-پایه-یازدهم",
+      "source_domain": "roshd.ir",
+      "page_identity": "Correct shared Mathematics/Physics, Experimental Sciences, Technical/Vocational and Kardanesh track; official PDF already acquired and rights notice inspected",
+      "direct_pdf_url": "https://www.roshd.ir/DesktopModules/Barrizon/LArticle/api/File/Get/b37ab10c-1671-447b-91c7-e7a52f4c3372?download=true",
+      "edition_year_verified": true,
+      "edition": "tenth printing 1405",
+      "sha256": "77d162328373f92f31fc3cb335685d075372259debd4a52bbca8d7c9ffa36641",
+      "status": "official_pdf_acquired_rights_holder_permission_required_before_public_mirroring"
+    },
+    {
+      "book_code": "111230",
+      "title": "انگلیسی ۲",
+      "grade": 11,
+      "official_landing_page": "https://www.roshd.ir/11/زبان-انگلیسی-2-پایه-یازدهم",
+      "source_domain": "roshd.ir",
+      "page_identity": "Grade 11 English 2; all fields",
+      "direct_pdf_url": null,
+      "edition_year_verified": false,
+      "status": "official_landing_page_identified_direct_pdf_and_cohort_edition_unverified"
+    },
+    {
+      "book_code": "112201",
+      "title": "فارسی ۳",
+      "grade": 12,
+      "official_landing_page": "https://www.roshd.ir/12/فارسی-۳-پایه-دوازدهم?page=3",
+      "source_domain": "roshd.ir",
+      "page_identity": "Grade 12 Persian 3; page identifies Mathematics/Physics among fields",
+      "direct_pdf_url": null,
+      "edition_year_verified": false,
+      "status": "official_landing_page_identified_direct_pdf_and_cohort_edition_unverified"
+    },
+    {
+      "book_code": "112206",
+      "title": "عربی، زبان قرآن ۳",
+      "grade": 12,
+      "official_landing_page": "https://www.roshd.ir/quran/Content/عربی-زبان-قرآن-3-پایه-دوازدهم",
+      "source_domain": "roshd.ir",
+      "page_identity": "Grade 12 Arabic 3 page explicitly identifies Mathematics/Physics and Experimental Sciences",
+      "direct_pdf_url": null,
+      "edition_year_verified": false,
+      "status": "official_landing_page_identified_direct_pdf_and_cohort_edition_unverified"
+    },
+    {
+      "book_code": "112204",
+      "title": "دین و زندگی ۳",
+      "grade": 12,
+      "official_landing_page": "https://www.roshd.ir/hekmat/Content/کتاب-دین-و-زندگی-3-پایه-دوازدهم",
+      "source_domain": "roshd.ir",
+      "page_identity": "Grade 12 Dini 3 page explicitly identifies Mathematics/Physics, Experimental Sciences and shared technical tracks",
+      "direct_pdf_url": null,
+      "edition_year_verified": false,
+      "status": "official_landing_page_identified_direct_pdf_and_cohort_edition_unverified"
+    },
+    {
+      "book_code": "112230",
+      "title": "انگلیسی ۳",
+      "grade": 12,
+      "official_landing_page": "https://www.roshd.ir/zaban/Content/کتاب-زبان-انگلیسی-۳-پایه-دوازدهم",
+      "source_domain": "roshd.ir",
+      "page_identity": "Grade 12 English 3 page identifies Mathematics/Physics among fields",
+      "direct_pdf_url": null,
+      "edition_year_verified": false,
+      "status": "official_landing_page_identified_direct_pdf_and_cohort_edition_unverified"
+    },
+    {
+      "book_code": "112268",
+      "title": "سلامت و بهداشت",
+      "grade": 12,
+      "official_landing_page": "https://www.roshd.ir/salamat/Content/کتاب-سلامت-و-بهداشت-پایه-دوازدهم",
+      "source_domain": "roshd.ir",
+      "page_identity": "Grade 12 Health and Hygiene page explicitly identifies Mathematics/Physics and all main fields",
+      "direct_pdf_url": null,
+      "edition_year_verified": false,
+      "status": "official_landing_page_identified_direct_pdf_and_cohort_edition_unverified"
+    },
+    {
+      "book_code": "112220",
+      "title": "هویت اجتماعی",
+      "grade": 12,
+      "official_landing_page": "https://www.roshdmag.ir/fa/article/21291/معرفی-کتاب-های-درسی-پایه-دوازدهم",
+      "source_domain": "roshdmag.ir",
+      "page_identity": "Official educational publication article identifies Grade 12 Social Identity code 112220 and all fields except Humanities",
+      "direct_pdf_url": null,
+      "edition_year_verified": false,
+      "status": "official_title_code_and_grade_corroborated_landing_page_found_direct_pdf_and_cohort_edition_unverified"
+    }
+  ],
+  "limitations": [
+    "Growth landing pages are evergreen and do not by themselves establish the 1404-1405 or 1405-1406 cohort printing.",
+    "The research browser could not open the official landing pages interactively; direct download attachment URLs were not extracted in this pass.",
+    "No PDF bytes, MIME type, size, SHA-256, page count, print statement or integrity result was obtained for the nine unacquired titles.",
+    "Free access is not redistribution permission. Do not mirror binaries without a clear rights basis; Religion 2 code 111204 has an explicit permission gate recorded separately."
+  ],
+  "next_actions": [
+    "Open each official page in a browser that can reach Growth; extract its actual download attachment URL.",
+    "Verify cover/title page, exact code, grade, track and print/year against cohort mapping.",
+    "Download independently from the official source, then hash, validate, inspect privacy and rights notice.",
+    "Update the resource register and audit only with observed evidence."
+  ]
+}
