@@ -16,9 +16,9 @@
     },
     "official_book_pages_opened": 9,
     "direct_pdf_links_extracted": 9,
-    "downloaded_files": 5,
-    "sha256_verified_files": 5,
-    "pdf_integrity_checked_files": 5
+    "downloaded_files": 9,
+    "sha256_verified_files": 9,
+    "pdf_integrity_checked_files": 9
   },
   "cohort_alignment": {
     "exam_cohort": "1406",
@@ -40,7 +40,7 @@
       "official_node_id": 12216,
       "official_page": "http://chap.sch.ir/books/12216",
       "direct_pdf_url": "http://chap.sch.ir/sites/default/files/lbooks/1403-1404/40/C110211.pdf",
-      "download_status": "downloaded_normalized_pending_privacy_review",
+      "download_status": "downloaded_normalized_initial_privacy_screen_passed_pending_visual_review",
       "downloaded_bytes": 7786851,
       "page_count": 176,
       "sha256": "06054a54d6c539252cbedb34afebb79b2157640045fdd48763003f4ca7d63a13",
@@ -55,16 +55,16 @@
       "normalized_page_count": 176,
       "privacy_review_status": "initial_automated_screen_passed_pending_visual_review",
       "privacy_review_checks": [
-        "qpdf JSON object scan: no embedded file objects found",
-        "pdfdetach: no embedded attachments",
-        "pdftk dump_data_fields: no form fields",
-        "annotation scan: only Link annotations",
-        "document info metadata inspected; no individual-specific author/creator metadata found",
-        "text extraction screened for email/mobile/10-digit identifiers; detected numeric matches were reviewed as textbook content or publication/contact metadata, not learner records"
+        "no embedded files (pdfdetach)",
+        "no AcroForm field definitions (pdftk and qpdf object scan)",
+        "all detected annotations are Link annotations",
+        "document Info metadata contains publisher software and production timestamps only; no individual-specific author metadata identified",
+        "email and mobile pattern checks returned no personal contact records",
+        "10-digit matches reviewed: publisher postal code and textbook numeric content, not student records"
       ],
       "privacy_review_limitations": [
-        "No complete page-by-page human visual review performed",
-        "Automated text-pattern screening is not a guarantee against all hidden or image-only personal data"
+        "no complete page-by-page human visual review",
+        "automated text screening cannot guarantee absence of image-only or otherwise hidden personal information"
       ]
     },
     {
@@ -75,7 +75,7 @@
       "official_node_id": 12218,
       "official_page": "http://chap.sch.ir/books/12218",
       "direct_pdf_url": "http://chap.sch.ir/sites/default/files/lbooks/1403-1404/29/C110213.pdf",
-      "download_status": "downloaded_normalized_pending_privacy_review",
+      "download_status": "downloaded_normalized_initial_privacy_screen_passed_pending_visual_review",
       "downloaded_bytes": 5318219,
       "downloaded_sha256": "48f14835dc6314812bf9ab10d48bc19bb90b5adcc5431c67b0f241d0406db083",
       "page_count": 96,
@@ -87,16 +87,16 @@
       "normalized_page_count": 96,
       "privacy_review_status": "initial_automated_screen_passed_pending_visual_review",
       "privacy_review_checks": [
-        "qpdf JSON object scan: no embedded file objects found",
-        "pdfdetach: no embedded attachments",
-        "pdftk dump_data_fields: no form fields",
-        "annotation scan: only Link annotations",
-        "document info metadata inspected; no individual-specific author/creator metadata found",
-        "text extraction screened for email/mobile/10-digit identifiers; detected numeric matches were reviewed as textbook content or publication/contact metadata, not learner records"
+        "no embedded files (pdfdetach)",
+        "no AcroForm field definitions (pdftk and qpdf object scan)",
+        "all detected annotations are Link annotations",
+        "document Info metadata contains publisher software and production timestamps only; no individual-specific author metadata identified",
+        "email and mobile pattern checks returned no personal contact records",
+        "10-digit matches reviewed: publisher postal code and textbook numeric content, not student records"
       ],
       "privacy_review_limitations": [
-        "No complete page-by-page human visual review performed",
-        "Automated text-pattern screening is not a guarantee against all hidden or image-only personal data"
+        "no complete page-by-page human visual review",
+        "automated text screening cannot guarantee absence of image-only or otherwise hidden personal information"
       ]
     },
     {
@@ -107,7 +107,7 @@
       "official_node_id": 12214,
       "official_page": "http://chap.sch.ir/books/12214",
       "direct_pdf_url": "http://chap.sch.ir/sites/default/files/lbooks/1403-1404/29/C110209.pdf",
-      "download_status": "downloaded_normalized_pending_privacy_review",
+      "download_status": "downloaded_normalized_initial_privacy_screen_passed_pending_visual_review",
       "downloaded_bytes": 13167816,
       "downloaded_sha256": "9c1384bd2eb781b651ce0996ee32360b954756f78c5878c7e0237a288cb365e5",
       "page_count": 160,
@@ -119,16 +119,16 @@
       "normalized_page_count": 160,
       "privacy_review_status": "initial_automated_screen_passed_pending_visual_review",
       "privacy_review_checks": [
-        "qpdf JSON object scan: no embedded file objects found",
-        "pdfdetach: no embedded attachments",
-        "pdftk dump_data_fields: no form fields",
-        "annotation scan: only Link annotations",
-        "document info metadata inspected; no individual-specific author/creator metadata found",
-        "text extraction screened for email/mobile/10-digit identifiers; detected numeric matches were reviewed as textbook content or publication/contact metadata, not learner records"
+        "no embedded files (pdfdetach)",
+        "no AcroForm field definitions (pdftk and qpdf object scan)",
+        "all detected annotations are Link annotations",
+        "document Info metadata contains publisher software and production timestamps only; no individual-specific author metadata identified",
+        "email and mobile pattern checks returned no personal contact records",
+        "10-digit matches reviewed: publisher postal code and textbook numeric content, not student records"
       ],
       "privacy_review_limitations": [
-        "No complete page-by-page human visual review performed",
-        "Automated text-pattern screening is not a guarantee against all hidden or image-only personal data"
+        "no complete page-by-page human visual review",
+        "automated text screening cannot guarantee absence of image-only or otherwise hidden personal information"
       ]
     },
     {
@@ -139,7 +139,7 @@
       "official_node_id": 12215,
       "official_page": "http://chap.sch.ir/books/12215",
       "direct_pdf_url": "http://chap.sch.ir/sites/default/files/lbooks/1403-1404/40/C110210.pdf",
-      "download_status": "downloaded_normalized_pending_privacy_review",
+      "download_status": "downloaded_normalized_initial_privacy_screen_passed_pending_visual_review",
       "downloaded_bytes": 6862520,
       "downloaded_sha256": "9458bc828db0b12b030b04001495f4a39c2bdfa8e89fc7938e600d0f58353c3c",
       "page_count": 136,
@@ -151,16 +151,16 @@
       "normalized_page_count": 136,
       "privacy_review_status": "initial_automated_screen_passed_pending_visual_review",
       "privacy_review_checks": [
-        "qpdf JSON object scan: no embedded file objects found",
-        "pdfdetach: no embedded attachments",
-        "pdftk dump_data_fields: no form fields",
-        "annotation scan: only Link annotations",
-        "document info metadata inspected; no individual-specific author/creator metadata found",
-        "text extraction screened for email/mobile/10-digit identifiers; detected numeric matches were reviewed as textbook content or publication/contact metadata, not learner records"
+        "no embedded files (pdfdetach)",
+        "no AcroForm field definitions (pdftk and qpdf object scan)",
+        "all detected annotations are Link annotations",
+        "document Info metadata contains publisher software and production timestamps only; no individual-specific author metadata identified",
+        "email and mobile pattern checks returned no personal contact records",
+        "10-digit matches reviewed: publisher postal code and textbook numeric content, not student records"
       ],
       "privacy_review_limitations": [
-        "No complete page-by-page human visual review performed",
-        "Automated text-pattern screening is not a guarantee against all hidden or image-only personal data"
+        "no complete page-by-page human visual review",
+        "automated text screening cannot guarantee absence of image-only or otherwise hidden personal information"
       ]
     },
     {
@@ -171,7 +171,7 @@
       "official_node_id": 13280,
       "official_page": "http://chap.sch.ir/books/13280",
       "direct_pdf_url": "http://chap.sch.ir/sites/default/files/lbooks/1404-1405/30/C111214.pdf",
-      "download_status": "downloaded_normalized_pending_privacy_review",
+      "download_status": "downloaded_normalized_initial_privacy_screen_passed_pending_visual_review",
       "downloaded_bytes": 15035822,
       "downloaded_sha256": "a71b4653de466e726e4cd1abf0ce61798ba0163b10772f71ef312e4b25ed4d2c",
       "page_count": 160,
@@ -183,16 +183,16 @@
       "normalized_page_count": 160,
       "privacy_review_status": "initial_automated_screen_passed_pending_visual_review",
       "privacy_review_checks": [
-        "qpdf JSON object scan: no embedded file objects found",
-        "pdfdetach: no embedded attachments",
-        "pdftk dump_data_fields: no form fields",
-        "annotation scan: only Link annotations",
-        "document info metadata inspected; no individual-specific author/creator metadata found",
-        "text extraction screened for email/mobile/10-digit identifiers; detected numeric matches were reviewed as textbook content or publication/contact metadata, not learner records"
+        "no embedded files (pdfdetach)",
+        "no AcroForm field definitions (pdftk and qpdf object scan)",
+        "all detected annotations are Link annotations",
+        "document Info metadata contains publisher software and production timestamps only; no individual-specific author metadata identified",
+        "email and mobile pattern checks returned no personal contact records",
+        "10-digit matches reviewed: publisher postal code and textbook numeric content, not student records"
       ],
       "privacy_review_limitations": [
-        "No complete page-by-page human visual review performed",
-        "Automated text-pattern screening is not a guarantee against all hidden or image-only personal data"
+        "no complete page-by-page human visual review",
+        "automated text screening cannot guarantee absence of image-only or otherwise hidden personal information"
       ]
     },
     {
@@ -203,7 +203,29 @@
       "official_node_id": 13279,
       "official_page": "http://chap.sch.ir/books/13279",
       "direct_pdf_url": "http://chap.sch.ir/sites/default/files/lbooks/1404-1405/30/C111213.pdf",
-      "download_status": "pending_approved_laptop_acquisition"
+      "download_status": "downloaded_normalized_initial_privacy_screen_passed_pending_visual_review",
+      "downloaded_bytes": 4597421,
+      "downloaded_sha256": "72ae4002274ac94ff5755375cad8e42b6cf4c452b61172d8e95232024a44d185",
+      "page_count": 80,
+      "original_qpdf_check_exit_code": 3,
+      "normalized_bytes": 3821828,
+      "normalized_sha256": "e2eee0f3344c7d23d6ab4e94c2f2e29cf6c63ce1fbc28ca88d11b5703d498149",
+      "normalized_qpdf_check_exit_code": 0,
+      "normalized_text_identical": true,
+      "normalized_page_count": 80,
+      "privacy_review_status": "initial_automated_screen_passed_pending_visual_review",
+      "privacy_review_checks": [
+        "no embedded files (pdfdetach)",
+        "no AcroForm field definitions (pdftk and qpdf object scan)",
+        "all detected annotations are Link annotations",
+        "document Info metadata contains publisher software and production timestamps only; no individual-specific author metadata identified",
+        "email and mobile pattern checks returned no personal contact records",
+        "10-digit matches reviewed: publisher postal code and textbook numeric content, not student records"
+      ],
+      "privacy_review_limitations": [
+        "no complete page-by-page human visual review",
+        "automated text screening cannot guarantee absence of image-only or otherwise hidden personal information"
+      ]
     },
     {
       "book_code": "111215",
@@ -213,7 +235,29 @@
       "official_node_id": 13281,
       "official_page": "http://chap.sch.ir/books/13281",
       "direct_pdf_url": "http://chap.sch.ir/sites/default/files/lbooks/1404-1405/30/C111215.pdf",
-      "download_status": "pending_approved_laptop_acquisition"
+      "download_status": "downloaded_normalized_initial_privacy_screen_passed_pending_visual_review",
+      "downloaded_bytes": 5156038,
+      "downloaded_sha256": "0f8b479b470bebf2b97831762fd7c3a0e19004f099ac4900bb6dd9d63b2938e8",
+      "page_count": 128,
+      "original_qpdf_check_exit_code": 3,
+      "normalized_bytes": 4135129,
+      "normalized_sha256": "6f6e0252d9517b5937447aaa962d8fdef36f8f79faa79ce62344e2713244a0bc",
+      "normalized_qpdf_check_exit_code": 0,
+      "normalized_text_identical": true,
+      "normalized_page_count": 128,
+      "privacy_review_status": "initial_automated_screen_passed_pending_visual_review",
+      "privacy_review_checks": [
+        "no embedded files (pdfdetach)",
+        "no AcroForm field definitions (pdftk and qpdf object scan)",
+        "all detected annotations are Link annotations",
+        "document Info metadata contains publisher software and production timestamps only; no individual-specific author metadata identified",
+        "email and mobile pattern checks returned no personal contact records",
+        "10-digit matches reviewed: publisher postal code and textbook numeric content, not student records"
+      ],
+      "privacy_review_limitations": [
+        "no complete page-by-page human visual review",
+        "automated text screening cannot guarantee absence of image-only or otherwise hidden personal information"
+      ]
     },
     {
       "book_code": "111209",
@@ -223,7 +267,29 @@
       "official_node_id": 13215,
       "official_page": "http://chap.sch.ir/books/13215",
       "direct_pdf_url": "http://chap.sch.ir/sites/default/files/lbooks/1404-1405/30/C111209.pdf",
-      "download_status": "pending_approved_laptop_acquisition"
+      "download_status": "downloaded_normalized_initial_privacy_screen_passed_pending_visual_review",
+      "downloaded_bytes": 21203804,
+      "downloaded_sha256": "8c231f077dafcecf92208dd59fe831bd52b60e0f4741e711b0af773bb9672e45",
+      "page_count": 144,
+      "original_qpdf_check_exit_code": 3,
+      "normalized_bytes": 16388277,
+      "normalized_sha256": "b1510a01a49f1dd09504958ce61c60fb2c8b4bce67cc07880f4f7672ef37f27f",
+      "normalized_qpdf_check_exit_code": 0,
+      "normalized_text_identical": true,
+      "normalized_page_count": 144,
+      "privacy_review_status": "initial_automated_screen_passed_pending_visual_review",
+      "privacy_review_checks": [
+        "no embedded files (pdfdetach)",
+        "no AcroForm field definitions (pdftk and qpdf object scan)",
+        "all detected annotations are Link annotations",
+        "document Info metadata contains publisher software and production timestamps only; no individual-specific author metadata identified",
+        "email and mobile pattern checks returned no personal contact records",
+        "10-digit matches reviewed: publisher postal code and textbook numeric content, not student records"
+      ],
+      "privacy_review_limitations": [
+        "no complete page-by-page human visual review",
+        "automated text screening cannot guarantee absence of image-only or otherwise hidden personal information"
+      ]
     },
     {
       "book_code": "111210",
@@ -233,7 +299,29 @@
       "official_node_id": 13216,
       "official_page": "http://chap.sch.ir/books/13216",
       "direct_pdf_url": "http://chap.sch.ir/sites/default/files/lbooks/1404-1405/41/C111210.pdf",
-      "download_status": "pending_approved_laptop_acquisition"
+      "download_status": "downloaded_normalized_initial_privacy_screen_passed_pending_visual_review",
+      "downloaded_bytes": 7933474,
+      "downloaded_sha256": "a8c4e5898e65de8e99136bc182487b70d2ff0373278764314c829358f640c1a1",
+      "page_count": 136,
+      "original_qpdf_check_exit_code": 0,
+      "normalized_bytes": 7558160,
+      "normalized_sha256": "b4f3d91b30bf1cf300eb23d7636f9f248694c9f31153eec6eb40e80c00bcc75e",
+      "normalized_qpdf_check_exit_code": 0,
+      "normalized_text_identical": true,
+      "normalized_page_count": 136,
+      "privacy_review_status": "initial_automated_screen_passed_pending_visual_review",
+      "privacy_review_checks": [
+        "no embedded files (pdfdetach)",
+        "no AcroForm field definitions (pdftk and qpdf object scan)",
+        "all detected annotations are Link annotations",
+        "document Info metadata contains publisher software and production timestamps only; no individual-specific author metadata identified",
+        "email and mobile pattern checks returned no personal contact records",
+        "10-digit matches reviewed: publisher postal code and textbook numeric content, not student records"
+      ],
+      "privacy_review_limitations": [
+        "no complete page-by-page human visual review",
+        "automated text screening cannot guarantee absence of image-only or otherwise hidden personal information"
+      ]
     }
   ],
   "security_notes": [
@@ -244,6 +332,8 @@
     "Only publish files after checking PDF integrity, page count, embedded files, form fields, annotations, metadata, hidden text, and privacy.",
     "The 110211 file was downloaded independently from the official 1403-1404 URL to local staging. Its SHA-256 and page count were recorded; qpdf returned exit code 3, so it remains pending validation.",
     "Five of nine cohort-specific PDFs were independently downloaded from their official direct URLs to laptop staging. Original files returned qpdf exit code 3 due to linearization/hint-table warnings. qpdf --linearize produced separate normalized copies that passed qpdf --check (exit 0); page counts and extracted text hashes were identical. Privacy review remains pending. Four grade-11 files are awaiting user approval for a separate download command.",
-    "Initial automated privacy screen passed for five normalized PDFs: no embedded attachments, no form fields, only Link annotations, no individual-specific document metadata identified. Email/mobile/10-digit pattern matches were reviewed as textbook content or publisher imprint data. Page-by-page visual review remains pending."
+    "Initial automated privacy screen passed for five normalized PDFs: no embedded attachments, no form fields, only Link annotations, no individual-specific document metadata identified. Email/mobile/10-digit pattern matches were reviewed as textbook content or publisher imprint data. Page-by-page visual review remains pending.",
+    "All nine cohort-specific PDFs (four grade 10 and five grade 11) were downloaded directly from official portal links to laptop staging. All originals have recorded SHA-256 hashes and page counts. Eight originals returned qpdf exit 3 due to structural/linearization warnings; one original (111210) passed qpdf check. Separate normalized copies of all nine passed qpdf --check (exit 0), with page counts and extracted-text hashes identical to originals.",
+    "Initial automated privacy screening passed for all nine normalized PDFs: no embedded files, no form fields, only Link annotations, no individual-specific document metadata, no email/mobile records. Ten-digit matches were reviewed as publisher postal code or textbook content. Full page-by-page visual review remains pending."
   ]
 }
