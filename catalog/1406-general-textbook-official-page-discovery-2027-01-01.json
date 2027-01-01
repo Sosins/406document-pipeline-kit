@@ -15,9 +15,19 @@
       "official_landing_page": "https://www.roshd.ir/11/فارسی-2-پایه-یازدهم",
       "source_domain": "roshd.ir",
       "page_identity": "Grade 11 Persian 2; page identifies all school fields including Mathematics/Physics",
-      "direct_pdf_url": null,
-      "edition_year_verified": false,
-      "status": "official_landing_page_identified_direct_pdf_and_cohort_edition_unverified"
+      "direct_pdf_url": "https://www.roshd.ir/DesktopModules/Barrizon/LArticle/api/File/Get/017e4590-c44d-4d6d-9cbd-209335a43d97?download=true",
+      "edition_year_verified": true,
+      "status": "official_pdf_acquired_edition_and_book_code_verified_rights_holder_permission_required_before_public_mirroring",
+      "direct_pdf_http_status": 200,
+      "mime_type": "application/pdf",
+      "bytes": 7825774,
+      "pages": 168,
+      "sha256": "81eeedb66da7d35423c2dda096b6c9f9cd4a730cbc4c6bef50363057cefb143f",
+      "edition": "tenth printing 1405",
+      "pdf_signature_verified": "%PDF-",
+      "integrity_check": "qpdf_check_completed_with_linearization_hint_table_and_outline_offset_warnings",
+      "rights_status": "rights_holder_permission_required_before_public_mirroring",
+      "acquisition_status": "downloaded_to_temporary_personal_staging_and_fingerprinted"
     },
     {
       "book_code": "111206",
@@ -25,10 +35,11 @@
       "grade": 11,
       "official_landing_page": "https://www.roshd.ir/quran/Content/کتاب-عربی-2-پایه-یازدهم-رشته-های-ریاضی-و-فیزیک-و-علوم-تجربی",
       "source_domain": "roshd.ir",
-      "page_identity": "Grade 11 Arabic 2 page explicitly identifies Mathematics/Physics and Experimental Sciences",
+      "page_identity": "Official Grade 11 Arabic 2 page explicitly identifies Mathematics/Physics and Experimental Sciences; publisher article model reports attachments: [] and no FileId was present in its rendered page",
       "direct_pdf_url": null,
       "edition_year_verified": false,
-      "status": "official_landing_page_identified_direct_pdf_and_cohort_edition_unverified"
+      "status": "official_landing_page_verified_no_pdf_attachment_found_on_page_direct_source_search_pending",
+      "direct_pdf_available_on_landing_page": false
     },
     {
       "book_code": "111204",
@@ -50,9 +61,19 @@
       "official_landing_page": "https://www.roshd.ir/11/زبان-انگلیسی-2-پایه-یازدهم",
       "source_domain": "roshd.ir",
       "page_identity": "Grade 11 English 2; all fields",
-      "direct_pdf_url": null,
-      "edition_year_verified": false,
-      "status": "official_landing_page_identified_direct_pdf_and_cohort_edition_unverified"
+      "direct_pdf_url": "https://www.roshd.ir/DesktopModules/Barrizon/LArticle/api/File/Get/1129dfd7-ccf3-45c6-a414-9ea4218185db?download=true",
+      "edition_year_verified": true,
+      "status": "official_pdf_acquired_edition_and_book_code_verified_rights_holder_permission_required_before_public_mirroring",
+      "direct_pdf_http_status": 200,
+      "mime_type": "application/pdf",
+      "bytes": 12781323,
+      "pages": 112,
+      "sha256": "218f4ff6867cfff1f592ecb09dde853cdc9d09fb8bb6ac099048dfedeb92cec4",
+      "edition": "tenth printing 1405",
+      "pdf_signature_verified": "%PDF-",
+      "integrity_check": "qpdf_check_completed_with_linearization_hint_table_and_outline_offset_warnings",
+      "rights_status": "rights_holder_permission_required_before_public_mirroring",
+      "acquisition_status": "downloaded_to_temporary_personal_staging_and_fingerprinted"
     },
     {
       "book_code": "112201",
@@ -61,9 +82,19 @@
       "official_landing_page": "https://www.roshd.ir/12/فارسی-۳-پایه-دوازدهم?page=3",
       "source_domain": "roshd.ir",
       "page_identity": "Grade 12 Persian 3; page identifies Mathematics/Physics among fields",
-      "direct_pdf_url": null,
-      "edition_year_verified": false,
-      "status": "official_landing_page_identified_direct_pdf_and_cohort_edition_unverified"
+      "direct_pdf_url": "https://www.roshd.ir/DesktopModules/Barrizon/LArticle/api/File/Get/5428ce83-9404-45ab-9df3-adf0b68e8ed7?download=true",
+      "edition_year_verified": true,
+      "status": "official_pdf_acquired_edition_and_book_code_verified_rights_holder_permission_required_before_public_mirroring",
+      "direct_pdf_http_status": 200,
+      "mime_type": "application/pdf",
+      "bytes": 8399357,
+      "pages": 184,
+      "sha256": "0cb3b79369c07de039945fcf8546cbab8809ee23a955fd3bd1739d362cc80753",
+      "edition": "ninth printing 1405",
+      "pdf_signature_verified": "%PDF-",
+      "integrity_check": "qpdf_check_completed_with_linearization_hint_table_and_outline_offset_warnings",
+      "rights_status": "rights_holder_permission_required_before_public_mirroring",
+      "acquisition_status": "downloaded_to_temporary_personal_staging_and_fingerprinted"
     },
     {
       "book_code": "112206",
@@ -72,9 +103,19 @@
       "official_landing_page": "https://www.roshd.ir/quran/Content/عربی-زبان-قرآن-3-پایه-دوازدهم",
       "source_domain": "roshd.ir",
       "page_identity": "Grade 12 Arabic 3 page explicitly identifies Mathematics/Physics and Experimental Sciences",
-      "direct_pdf_url": null,
-      "edition_year_verified": false,
-      "status": "official_landing_page_identified_direct_pdf_and_cohort_edition_unverified"
+      "direct_pdf_url": "https://www.roshd.ir/DesktopModules/Barrizon/LArticle/api/File/Get/244b2b07-b5ae-4bde-816f-73b9dc73a3d1?download=true",
+      "edition_year_verified": true,
+      "status": "official_pdf_acquired_edition_and_book_code_verified_rights_holder_permission_required_before_public_mirroring",
+      "direct_pdf_http_status": 200,
+      "mime_type": "application/pdf",
+      "bytes": 6059457,
+      "pages": 80,
+      "sha256": "cf3b1ea0a05950f89b4981865bea9c53f8bc4996ea18cca3a847f27e0c6bdee5",
+      "edition": "ninth printing 1405",
+      "pdf_signature_verified": "%PDF-",
+      "integrity_check": "qpdf_check_completed_with_linearization_hint_table_and_outline_offset_warnings",
+      "rights_status": "rights_holder_permission_required_before_public_mirroring",
+      "acquisition_status": "downloaded_to_temporary_personal_staging_and_fingerprinted"
     },
     {
       "book_code": "112204",
@@ -83,9 +124,19 @@
       "official_landing_page": "https://www.roshd.ir/hekmat/Content/کتاب-دین-و-زندگی-3-پایه-دوازدهم",
       "source_domain": "roshd.ir",
       "page_identity": "Grade 12 Dini 3 page explicitly identifies Mathematics/Physics, Experimental Sciences and shared technical tracks",
-      "direct_pdf_url": null,
-      "edition_year_verified": false,
-      "status": "official_landing_page_identified_direct_pdf_and_cohort_edition_unverified"
+      "direct_pdf_url": "https://www.roshd.ir/DesktopModules/Barrizon/LArticle/api/File/Get/cdb4cdfa-149f-4bac-9316-2fd047f72758?download=true",
+      "edition_year_verified": true,
+      "status": "official_pdf_acquired_edition_and_book_code_verified_rights_holder_permission_required_before_public_mirroring",
+      "direct_pdf_http_status": 200,
+      "mime_type": "application/pdf",
+      "bytes": 17230833,
+      "pages": 144,
+      "sha256": "b2dced5aa6cb5e83a976f15e7c8f29f57540655c6954b3e65f61e2ca8294f6f2",
+      "edition": "ninth printing 1405",
+      "pdf_signature_verified": "%PDF-",
+      "integrity_check": "qpdf_check_completed_with_linearization_hint_table_and_outline_offset_warnings",
+      "rights_status": "rights_holder_permission_required_before_public_mirroring",
+      "acquisition_status": "downloaded_to_temporary_personal_staging_and_fingerprinted"
     },
     {
       "book_code": "112230",
@@ -94,9 +145,19 @@
       "official_landing_page": "https://www.roshd.ir/zaban/Content/کتاب-زبان-انگلیسی-۳-پایه-دوازدهم",
       "source_domain": "roshd.ir",
       "page_identity": "Grade 12 English 3 page identifies Mathematics/Physics among fields",
-      "direct_pdf_url": null,
-      "edition_year_verified": false,
-      "status": "official_landing_page_identified_direct_pdf_and_cohort_edition_unverified"
+      "direct_pdf_url": "https://www.roshd.ir/DesktopModules/Barrizon/LArticle/api/File/Get/b19412c8-7773-48a3-a1bc-75f4e2d75dce?download=true",
+      "edition_year_verified": true,
+      "status": "official_pdf_acquired_edition_and_book_code_verified_rights_holder_permission_required_before_public_mirroring",
+      "direct_pdf_http_status": 200,
+      "mime_type": "application/pdf",
+      "bytes": 9118820,
+      "pages": 104,
+      "sha256": "98c0aa573f7401ef4527a13c207ebe9fd303dfa47f5495e50a99e761e36e7705",
+      "edition": "ninth printing 1405",
+      "pdf_signature_verified": "%PDF-",
+      "integrity_check": "qpdf_check_completed_with_linearization_hint_table_and_outline_offset_warnings",
+      "rights_status": "rights_holder_permission_required_before_public_mirroring",
+      "acquisition_status": "downloaded_to_temporary_personal_staging_and_fingerprinted"
     },
     {
       "book_code": "112268",
@@ -105,9 +166,19 @@
       "official_landing_page": "https://www.roshd.ir/salamat/Content/کتاب-سلامت-و-بهداشت-پایه-دوازدهم",
       "source_domain": "roshd.ir",
       "page_identity": "Grade 12 Health and Hygiene page explicitly identifies Mathematics/Physics and all main fields",
-      "direct_pdf_url": null,
-      "edition_year_verified": false,
-      "status": "official_landing_page_identified_direct_pdf_and_cohort_edition_unverified"
+      "direct_pdf_url": "https://www.roshd.ir/DesktopModules/Barrizon/LArticle/api/File/Get/7fed40eb-7620-4264-8acb-2f58a0dc62fe?download=true",
+      "edition_year_verified": true,
+      "status": "official_pdf_acquired_edition_and_book_code_verified_rights_holder_permission_required_before_public_mirroring",
+      "direct_pdf_http_status": 200,
+      "mime_type": "application/pdf",
+      "bytes": 6813124,
+      "pages": 192,
+      "sha256": "38fde97bbf4dacfef49b756ac567c0323107eff1ebb556a0d51c6eeb68122958",
+      "edition": "ninth printing 1405",
+      "pdf_signature_verified": "%PDF-",
+      "integrity_check": "qpdf_check_completed_with_linearization_hint_table_and_outline_offset_warnings",
+      "rights_status": "rights_holder_permission_required_before_public_mirroring",
+      "acquisition_status": "downloaded_to_temporary_personal_staging_and_fingerprinted"
     },
     {
       "book_code": "112220",
@@ -116,21 +187,34 @@
       "official_landing_page": "https://www.roshdmag.ir/fa/article/21291/معرفی-کتاب-های-درسی-پایه-دوازدهم",
       "source_domain": "roshdmag.ir",
       "page_identity": "Official educational publication article identifies Grade 12 Social Identity code 112220 and all fields except Humanities",
-      "direct_pdf_url": null,
-      "edition_year_verified": false,
-      "status": "official_title_code_and_grade_corroborated_landing_page_found_direct_pdf_and_cohort_edition_unverified"
+      "direct_pdf_url": "https://www.roshd.ir/DesktopModules/Barrizon/LArticle/api/File/Get/24c8c5f3-335a-4ea0-9129-83584e321748?download=true",
+      "edition_year_verified": true,
+      "status": "official_pdf_acquired_edition_and_book_code_verified_rights_holder_permission_required_before_public_mirroring",
+      "direct_pdf_http_status": 200,
+      "mime_type": "application/pdf",
+      "bytes": 7572152,
+      "pages": 104,
+      "sha256": "743a6ab6a27ac2ba0f8953139413ba52d0e8b87099bb3786195e64fc7312eab6",
+      "edition": "ninth printing 1405",
+      "pdf_signature_verified": "%PDF-",
+      "integrity_check": "qpdf_check_completed_with_linearization_hint_table_and_outline_offset_warnings",
+      "rights_status": "rights_holder_permission_required_before_public_mirroring",
+      "acquisition_status": "downloaded_to_temporary_personal_staging_and_fingerprinted"
     }
   ],
   "limitations": [
-    "Growth landing pages are evergreen and do not by themselves establish the 1404-1405 or 1405-1406 cohort printing.",
-    "The research browser could not open the official landing pages interactively; direct download attachment URLs were not extracted in this pass.",
-    "No PDF bytes, MIME type, size, SHA-256, page count, print statement or integrity result was obtained for the nine unacquired titles.",
-    "Free access is not redistribution permission. Do not mirror binaries without a clear rights basis; Religion 2 code 111204 has an explicit permission gate recorded separately."
+    "Eight official PDF attachments were extracted from Growth pages and downloaded to temporary personal staging; all returned HTTP 200 and application/pdf. Cover/title pages confirm exact book codes and grade/track.",
+    "All eight downloaded files show printing in 1405 (grade 11 titles: tenth printing; grade 12 titles: ninth printing), compatible with the cohort-year sequence but still requiring curriculum/content equivalence review.",
+    "qpdf --check returned warning-level results for linearization hint-table and/or outline-offset inconsistencies; it did not report clean validation. Do not label these PDFs structurally clean until repaired or independently validated.",
+    "All eight PDFs contain a printed restriction requiring written permission for reproduction/use; they are not eligible for public binary mirroring without rights-holder permission.",
+    "The Grade 11 Arabic 2 official Growth page has no attachment in its article model (attachments array empty); no direct PDF URL was found in the page. Its official page is retained as a discovery lead.",
+    "Free official download does not grant redistribution rights. Do not mirror binaries without a clear rights basis.",
+    "Downloaded PDFs remain in temporary local staging and were not copied to either GitHub repository."
   ],
   "next_actions": [
-    "Open each official page in a browser that can reach Growth; extract its actual download attachment URL.",
-    "Verify cover/title page, exact code, grade, track and print/year against cohort mapping.",
-    "Download independently from the official source, then hash, validate, inspect privacy and rights notice.",
-    "Update the resource register and audit only with observed evidence."
+    "Locate an official downloadable Grade 11 Arabic 2 (111206) file from an authorized official source; verify edition and rights.",
+    "Resolve qpdf warning-level issues or obtain clean official source files, then repeat structural validation and visual review.",
+    "Obtain written permission before public mirroring; otherwise retain metadata and official download links only.",
+    "Review full-text content and chapter alignment against the 1406 cohort curriculum before marking the general-textbook set complete."
   ]
 }
