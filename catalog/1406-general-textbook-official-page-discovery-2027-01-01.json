@@ -33,13 +33,19 @@
       "book_code": "111206",
       "title": "عربی، زبان قرآن ۲",
       "grade": 11,
-      "official_landing_page": "https://www.roshd.ir/quran/Content/کتاب-عربی-2-پایه-یازدهم-رشته-های-ریاضی-و-فیزیک-و-علوم-تجربی",
+      "official_landing_page": "https://www.roshd.ir/11/عربی-زبان-قرآن-2-پایه-یازدهم",
       "source_domain": "roshd.ir",
-      "page_identity": "Official Grade 11 Arabic 2 page explicitly identifies Mathematics/Physics and Experimental Sciences; publisher article model reports attachments: [] and no FileId was present in its rendered page",
-      "direct_pdf_url": null,
-      "edition_year_verified": false,
-      "status": "official_landing_page_verified_no_pdf_attachment_found_on_page_direct_source_search_pending",
-      "direct_pdf_available_on_landing_page": false
+      "page_identity": "Official Grade 11 Arabic 2 page; its download anchor links to the official Growth file endpoint and cover identifies Mathematics/Physics and Experimental Sciences.",
+      "direct_pdf_url": "https://www.roshd.ir/DesktopModules/Barrizon/LArticle/api/File/Get/a0d93474-f3ea-462a-a71e-87080b3f3984?download=true",
+      "edition_year_verified": true,
+      "status": "official_pdf_acquired_metadata_and_cover_verified_rights_permission_required_before_public_mirroring",
+      "direct_pdf_available_on_landing_page": false,
+      "edition": "tenth printing 1405",
+      "sha256": "1a26ad980eaea0f70adff748a3a9588ba8af0df19da5456f957206a759a3d48f",
+      "file_size_bytes": 21873682,
+      "page_count": 112,
+      "pdf_version": "1.6",
+      "rights_status": "explicit_permission_required_before_reproduction_or_online_publication"
     },
     {
       "book_code": "111204",
@@ -209,7 +215,8 @@
     "All eight PDFs contain a printed restriction requiring written permission for reproduction/use; they are not eligible for public binary mirroring without rights-holder permission.",
     "The Grade 11 Arabic 2 official Growth page has no attachment in its article model (attachments array empty); no direct PDF URL was found in the page. Its official page is retained as a discovery lead.",
     "Free official download does not grant redistribution rights. Do not mirror binaries without a clear rights basis.",
-    "Downloaded PDFs remain in temporary local staging and were not copied to either GitHub repository."
+    "Downloaded PDFs remain in temporary local staging and were not copied to either GitHub repository.",
+    "Arabic 2 code 111206 was found through the official generic Grade 11 Arabic 2 page (not the earlier empty subject-landing-page variant). The file is 22,873,682 bytes, 112 pages, tenth printing 1405, SHA-256 1a26ad980eaea0f70adff748a3a9588ba8af0df19da5456f957206a759a3d48f. The printed rights notice explicitly requires permission before reproduction or online publication."
   ],
   "next_actions": [
     "Locate an official downloadable Grade 11 Arabic 2 (111206) file from an authorized official source; verify edition and rights.",
