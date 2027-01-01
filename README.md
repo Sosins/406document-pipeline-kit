@@ -57,3 +57,10 @@ Official landing pages have now been identified for the ten general textbooks in
 ## Official PDF acquisition — general textbooks
 
 Eight of the ten general textbooks now have verified official Growth PDF attachment URLs, cover-page book-code/grade checks, 1405 printing statements, page counts and SHA-256 fingerprints. The files remain in personal staging and are **not mirrored** because their printed rights notices require permission. Grade 11 Arabic 2 (111206) was subsequently acquired from the official generic Grade 11 Arabic 2 page; its printed rights notice requires permission before public mirroring. See the [acquisition audit](docs/1406-general-textbook-official-pdf-acquisition-2027-01-01.md) and [machine-readable catalog](catalog/1406-general-textbook-official-page-discovery-2027-01-01.json).
+
+
+## Acquisition status correction — ten general textbooks
+
+**Current verified state (2027-01-01):** all ten general textbooks in the 1406 mathematics-track academic-record scope have now been acquired from official Growth pages and fingerprinted in personal staging. Their direct official PDF URLs, book codes, printing statements, byte counts, page counts, SHA-256 fingerprints, normalized-copy fingerprints where available, and rights states are recorded in the [general textbook acquisition register](catalog/1406-general-textbook-acquisition-status-2027-01-01.json). **None of these ten binaries is mirrored here**: the reviewed printed notices require rights-holder permission for reproduction and online publication. The earlier README paragraphs saying that these PDFs were not yet acquired or that direct URLs remained unverified are superseded by this register and the [status correction report](docs/1406-general-textbook-acquisition-status-correction-2027-01-01.md).
+
+The correct Grade 11 Religion 2 book is code 111204 (tenth printing 1405); code 111205 is the Humanities variant and must not be used for the mathematics-track course. Preliminary contact-sheet review covers all ten titles; high-resolution follow-up remains pending for English 2 p.13, English 3 p.13 and Health and Hygiene p.160.
