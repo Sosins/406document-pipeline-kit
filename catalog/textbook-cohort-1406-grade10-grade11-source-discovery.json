@@ -16,9 +16,9 @@
     },
     "official_book_pages_opened": 9,
     "direct_pdf_links_extracted": 9,
-    "downloaded_files": 1,
-    "sha256_verified_files": 1,
-    "pdf_integrity_checked_files": 1
+    "downloaded_files": 5,
+    "sha256_verified_files": 5,
+    "pdf_integrity_checked_files": 5
   },
   "cohort_alignment": {
     "exam_cohort": "1406",
@@ -40,12 +40,19 @@
       "official_node_id": 12216,
       "official_page": "http://chap.sch.ir/books/12216",
       "direct_pdf_url": "http://chap.sch.ir/sites/default/files/lbooks/1403-1404/40/C110211.pdf",
-      "download_status": "downloaded_pending_validation",
+      "download_status": "downloaded_normalized_pending_privacy_review",
       "downloaded_bytes": 7786851,
       "page_count": 176,
       "sha256": "06054a54d6c539252cbedb34afebb79b2157640045fdd48763003f4ca7d63a13",
       "qpdf_check_exit_code": 3,
-      "validation_note": "qpdf --check returned exit code 3; warnings require review and normalization before publication. No publication approval implied."
+      "validation_note": "qpdf --check returned exit code 3; warnings require review and normalization before publication. No publication approval implied.",
+      "downloaded_sha256": "06054a54d6c539252cbedb34afebb79b2157640045fdd48763003f4ca7d63a13",
+      "original_qpdf_check_exit_code": 3,
+      "normalized_bytes": 6878008,
+      "normalized_sha256": "cc6a5f7c1afc2a90db4796d299ebbd6630d46d20a0dae30f1d49e5ff876cfeba",
+      "normalized_qpdf_check_exit_code": 0,
+      "normalized_text_identical": true,
+      "normalized_page_count": 176
     },
     {
       "book_code": "110213",
@@ -55,7 +62,16 @@
       "official_node_id": 12218,
       "official_page": "http://chap.sch.ir/books/12218",
       "direct_pdf_url": "http://chap.sch.ir/sites/default/files/lbooks/1403-1404/29/C110213.pdf",
-      "download_status": "pending_approved_laptop_acquisition"
+      "download_status": "downloaded_normalized_pending_privacy_review",
+      "downloaded_bytes": 5318219,
+      "downloaded_sha256": "48f14835dc6314812bf9ab10d48bc19bb90b5adcc5431c67b0f241d0406db083",
+      "page_count": 96,
+      "original_qpdf_check_exit_code": 3,
+      "normalized_bytes": 5098881,
+      "normalized_sha256": "ca0a9e30e7170184285f56a2c19fd759ff5b544ed82543920d38af0db2b7735d",
+      "normalized_qpdf_check_exit_code": 0,
+      "normalized_text_identical": true,
+      "normalized_page_count": 96
     },
     {
       "book_code": "110209",
@@ -65,7 +81,16 @@
       "official_node_id": 12214,
       "official_page": "http://chap.sch.ir/books/12214",
       "direct_pdf_url": "http://chap.sch.ir/sites/default/files/lbooks/1403-1404/29/C110209.pdf",
-      "download_status": "pending_approved_laptop_acquisition"
+      "download_status": "downloaded_normalized_pending_privacy_review",
+      "downloaded_bytes": 13167816,
+      "downloaded_sha256": "9c1384bd2eb781b651ce0996ee32360b954756f78c5878c7e0237a288cb365e5",
+      "page_count": 160,
+      "original_qpdf_check_exit_code": 3,
+      "normalized_bytes": 11430306,
+      "normalized_sha256": "d69b630cf1453124f0a0e99eb11406978c5ba651aa2850eacb6269a4e518d49e",
+      "normalized_qpdf_check_exit_code": 0,
+      "normalized_text_identical": true,
+      "normalized_page_count": 160
     },
     {
       "book_code": "110210",
@@ -75,7 +100,16 @@
       "official_node_id": 12215,
       "official_page": "http://chap.sch.ir/books/12215",
       "direct_pdf_url": "http://chap.sch.ir/sites/default/files/lbooks/1403-1404/40/C110210.pdf",
-      "download_status": "pending_approved_laptop_acquisition"
+      "download_status": "downloaded_normalized_pending_privacy_review",
+      "downloaded_bytes": 6862520,
+      "downloaded_sha256": "9458bc828db0b12b030b04001495f4a39c2bdfa8e89fc7938e600d0f58353c3c",
+      "page_count": 136,
+      "original_qpdf_check_exit_code": 3,
+      "normalized_bytes": 7037075,
+      "normalized_sha256": "def3e91faa8f4faf13232a798a29427bcdbda4c7da8f8f48d69e753050978f40",
+      "normalized_qpdf_check_exit_code": 0,
+      "normalized_text_identical": true,
+      "normalized_page_count": 136
     },
     {
       "book_code": "111214",
@@ -85,7 +119,16 @@
       "official_node_id": 13280,
       "official_page": "http://chap.sch.ir/books/13280",
       "direct_pdf_url": "http://chap.sch.ir/sites/default/files/lbooks/1404-1405/30/C111214.pdf",
-      "download_status": "pending_approved_laptop_acquisition"
+      "download_status": "downloaded_normalized_pending_privacy_review",
+      "downloaded_bytes": 15035822,
+      "downloaded_sha256": "a71b4653de466e726e4cd1abf0ce61798ba0163b10772f71ef312e4b25ed4d2c",
+      "page_count": 160,
+      "original_qpdf_check_exit_code": 3,
+      "normalized_bytes": 8192019,
+      "normalized_sha256": "4cf8cd26aabfc7ffcecbef0643eff0eb0f65807930a1e61c2614357ff7fc5e3d",
+      "normalized_qpdf_check_exit_code": 0,
+      "normalized_text_identical": true,
+      "normalized_page_count": 160
     },
     {
       "book_code": "111213",
@@ -134,6 +177,7 @@
     "Do not copy binaries from the private project repository into this public repository. Download each PDF independently from its official direct URL.",
     "A successful HTTP response or a public official download does not by itself establish permission to redistribute; the rights basis recorded above is the project maintainer's confirmation.",
     "Only publish files after checking PDF integrity, page count, embedded files, form fields, annotations, metadata, hidden text, and privacy.",
-    "The 110211 file was downloaded independently from the official 1403-1404 URL to local staging. Its SHA-256 and page count were recorded; qpdf returned exit code 3, so it remains pending validation."
+    "The 110211 file was downloaded independently from the official 1403-1404 URL to local staging. Its SHA-256 and page count were recorded; qpdf returned exit code 3, so it remains pending validation.",
+    "Five of nine cohort-specific PDFs were independently downloaded from their official direct URLs to laptop staging. Original files returned qpdf exit code 3 due to linearization/hint-table warnings. qpdf --linearize produced separate normalized copies that passed qpdf --check (exit 0); page counts and extracted text hashes were identical. Privacy review remains pending. Four grade-11 files are awaiting user approval for a separate download command."
   ]
 }
