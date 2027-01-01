@@ -18,8 +18,8 @@
   "status_summary": {
     "catalogued_books": 14,
     "public_pdf_mirrors": 5,
-    "locally_acquired_but_not_publicly_published": 1,
-    "not_acquired_for_publication_pipeline": 8,
+    "locally_acquired_but_not_publicly_published": 5,
+    "not_acquired_for_publication_pipeline": 4,
     "redistribution_permission_established": 14
   },
   "publicly_published": [
@@ -80,10 +80,6 @@
     }
   ],
   "not_acquired_for_publication_pipeline": [
-    "110213",
-    "110209",
-    "110210",
-    "111214",
     "111213",
     "111215",
     "111209",
@@ -99,7 +95,8 @@
     "Official source transport was HTTP; source authenticity was not cryptographically established in transit. Original and published hashes are recorded in the detailed manifest.",
     "Nine grade-10/11 textbooks remain unacquired for the public publication pipeline. Permission confirmation does not imply those files have been acquired or validated.",
     "Detailed provenance and validation metadata: manifests/textbooks/textbooks-1405-1406-grade-12.json.",
-    "One grade-10 cohort edition (110211, academic year 1403-1404) has been independently downloaded to staging; it remains pending PDF validation and is not publicly mirrored."
+    "One grade-10 cohort edition (110211, academic year 1403-1404) has been independently downloaded to staging; it remains pending PDF validation and is not publicly mirrored.",
+    "Five cohort-specific PDFs (four grade 10, one grade 11) are downloaded and normalized locally. All five normalized copies pass qpdf --check and have identical extracted-text hashes and page counts to their respective originals. They remain unpublished pending privacy screening. Four remaining grade-11 downloads are awaiting explicit user approval."
   ],
   "acquired_pending_validation": [
     {
@@ -107,13 +104,70 @@
       "title": "ریاضی (۱)",
       "grade": 10,
       "edition": "1403-1404",
-      "source_url": "http://chap.sch.ir/sites/default/files/lbooks/1403-1404/40/C110211.pdf",
       "bytes": 7786851,
       "page_count": 176,
-      "sha256": "06054a54d6c539252cbedb34afebb79b2157640045fdd48763003f4ca7d63a13",
-      "status": "downloaded_pending_validation",
-      "qpdf_check_exit_code": 3,
-      "note": "Downloaded independently from the official portal; qpdf warnings require review. Not published."
+      "original_sha256": "06054a54d6c539252cbedb34afebb79b2157640045fdd48763003f4ca7d63a13",
+      "normalized_bytes": 6878008,
+      "normalized_sha256": "cc6a5f7c1afc2a90db4796d299ebbd6630d46d20a0dae30f1d49e5ff876cfeba",
+      "normalized_qpdf_check_exit_code": 0,
+      "text_identical": true,
+      "status": "normalized_pending_privacy_review"
+    },
+    {
+      "book_code": "110213",
+      "title": "هندسه (۱)",
+      "grade": 10,
+      "edition": "1403-1404",
+      "bytes": 5318219,
+      "page_count": 96,
+      "original_sha256": "48f14835dc6314812bf9ab10d48bc19bb90b5adcc5431c67b0f241d0406db083",
+      "normalized_bytes": 5098881,
+      "normalized_sha256": "ca0a9e30e7170184285f56a2c19fd759ff5b544ed82543920d38af0db2b7735d",
+      "normalized_qpdf_check_exit_code": 0,
+      "text_identical": true,
+      "status": "normalized_pending_privacy_review"
+    },
+    {
+      "book_code": "110209",
+      "title": "فیزیک (۱)",
+      "grade": 10,
+      "edition": "1403-1404",
+      "bytes": 13167816,
+      "page_count": 160,
+      "original_sha256": "9c1384bd2eb781b651ce0996ee32360b954756f78c5878c7e0237a288cb365e5",
+      "normalized_bytes": 11430306,
+      "normalized_sha256": "d69b630cf1453124f0a0e99eb11406978c5ba651aa2850eacb6269a4e518d49e",
+      "normalized_qpdf_check_exit_code": 0,
+      "text_identical": true,
+      "status": "normalized_pending_privacy_review"
+    },
+    {
+      "book_code": "110210",
+      "title": "شیمی (۱)",
+      "grade": 10,
+      "edition": "1403-1404",
+      "bytes": 6862520,
+      "page_count": 136,
+      "original_sha256": "9458bc828db0b12b030b04001495f4a39c2bdfa8e89fc7938e600d0f58353c3c",
+      "normalized_bytes": 7037075,
+      "normalized_sha256": "def3e91faa8f4faf13232a798a29427bcdbda4c7da8f8f48d69e753050978f40",
+      "normalized_qpdf_check_exit_code": 0,
+      "text_identical": true,
+      "status": "normalized_pending_privacy_review"
+    },
+    {
+      "book_code": "111214",
+      "title": "حسابان (۱)",
+      "grade": 11,
+      "edition": "1404-1405",
+      "bytes": 15035822,
+      "page_count": 160,
+      "original_sha256": "a71b4653de466e726e4cd1abf0ce61798ba0163b10772f71ef312e4b25ed4d2c",
+      "normalized_bytes": 8192019,
+      "normalized_sha256": "4cf8cd26aabfc7ffcecbef0643eff0eb0f65807930a1e61c2614357ff7fc5e3d",
+      "normalized_qpdf_check_exit_code": 0,
+      "text_identical": true,
+      "status": "normalized_pending_privacy_review"
     }
   ]
 }
