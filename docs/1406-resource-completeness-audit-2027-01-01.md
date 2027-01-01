@@ -82,7 +82,7 @@ The manifests intentionally do not duplicate restricted exam PDFs. Their rights 
 
 ## Status
 
-The public repository is not yet a complete 1406 resource library. Its specialized STEM textbook core is present (14 PDFs); the general textbook set is missing; exam archives are indexed but not mirrored; current-year non-cohort editions have discovery metadata but are not fully acquired and validated.
+The public repository is not yet a complete 1406 resource library. Its specialized STEM textbook core is present (14 PDFs); all ten general academic-record textbooks have been acquired and fingerprinted in personal staging but are not mirrored (0/10) because rights-holder permission is required; exam archives are indexed but not mirrored; current-year non-cohort editions have discovery metadata but are not fully acquired and validated. The ten general titles are therefore no longer acquisition gaps; they remain publication-blocked.
 
 
 ## Acquisition-status correction (2027-01-01)
