@@ -18,63 +18,73 @@
       "grade": 11,
       "book_code": "111201",
       "title": "فارسی ۲",
-      "status": "official_source_url_pending"
+      "status": "official_pdf_acquired_and_fingerprinted_personal_staging_only_public_mirror_blocked_pending_rights_permission",
+      "public_binary_status": "not_published_permission_required"
     },
     {
       "grade": 11,
       "book_code": "111206",
       "title": "عربی، زبان قرآن ۲",
-      "status": "official_source_url_pending"
+      "status": "official_pdf_acquired_and_fingerprinted_personal_staging_only_public_mirror_blocked_pending_rights_permission",
+      "public_binary_status": "not_published_permission_required"
     },
     {
       "grade": 11,
       "book_code": "111204",
       "title": "دین و زندگی ۲",
-      "status": "official_official_pdf_acquired_but_not_mirrored_rights_permission_required",
+      "status": "official_pdf_acquired_and_fingerprinted_personal_staging_only_public_mirror_blocked_pending_rights_permission",
       "sha256": "77d162328373f92f31fc3cb335685d075372259debd4a52bbca8d7c9ffa36641",
-      "pages": 160
+      "pages": 160,
+      "public_binary_status": "not_published_permission_required"
     },
     {
       "grade": 11,
       "book_code": "111230",
       "title": "انگلیسی ۲",
-      "status": "official_source_url_pending"
+      "status": "official_pdf_acquired_and_fingerprinted_personal_staging_only_public_mirror_blocked_pending_rights_permission",
+      "public_binary_status": "not_published_permission_required"
     },
     {
       "grade": 12,
       "book_code": "112201",
       "title": "فارسی ۳",
-      "status": "official_source_url_pending"
+      "status": "official_pdf_acquired_and_fingerprinted_personal_staging_only_public_mirror_blocked_pending_rights_permission",
+      "public_binary_status": "not_published_permission_required"
     },
     {
       "grade": 12,
       "book_code": "112206",
       "title": "عربی، زبان قرآن ۳",
-      "status": "official_source_url_pending"
+      "status": "official_pdf_acquired_and_fingerprinted_personal_staging_only_public_mirror_blocked_pending_rights_permission",
+      "public_binary_status": "not_published_permission_required"
     },
     {
       "grade": 12,
       "book_code": "112204",
       "title": "دین و زندگی ۳",
-      "status": "official_source_url_pending"
+      "status": "official_pdf_acquired_and_fingerprinted_personal_staging_only_public_mirror_blocked_pending_rights_permission",
+      "public_binary_status": "not_published_permission_required"
     },
     {
       "grade": 12,
       "book_code": "112230",
       "title": "انگلیسی ۳",
-      "status": "official_source_url_pending"
+      "status": "official_pdf_acquired_and_fingerprinted_personal_staging_only_public_mirror_blocked_pending_rights_permission",
+      "public_binary_status": "not_published_permission_required"
     },
     {
       "grade": 12,
       "book_code": "112268",
       "title": "سلامت و بهداشت",
-      "status": "official_source_url_pending"
+      "status": "official_pdf_acquired_and_fingerprinted_personal_staging_only_public_mirror_blocked_pending_rights_permission",
+      "public_binary_status": "not_published_permission_required"
     },
     {
       "grade": 12,
       "book_code": "112220",
       "title": "علوم اجتماعی / هویت اجتماعی",
-      "status": "official_title_and_source_verification_pending"
+      "status": "official_pdf_acquired_and_fingerprinted_personal_staging_only_public_mirror_blocked_pending_rights_permission",
+      "public_binary_status": "not_published_permission_required"
     }
   ],
   "newer_1405_1406_specialized_books_not_downloaded": [
@@ -105,11 +115,20 @@
     }
   },
   "outstanding": [
-    "Resolve official direct URLs and acquire the ten missing general textbooks.",
+    "Obtain rights-holder permission before any public binary mirroring of the ten acquired general textbooks; complete high-resolution visual QA for English 2 p.13, English 3 p.13 and Health and Hygiene p.160.",
     "Verify official Sanjesh attachment links, final answer keys and missing sessions.",
     "Verify Ministry final-exam subject attachments for all relevant sessions.",
     "Complete manual visual review of existing and newly acquired PDFs.",
     "Reconcile final official 1406 syllabus and academic-record regulations."
   ],
-  "rights_note": "A public GitHub repository is publicly accessible regardless of the owner's personal-use intent. No binary is added where the file's own rights notice requires rights-holder permission."
+  "rights_note": "A public GitHub repository is publicly accessible regardless of the owner's personal-use intent. No binary is added where the file's own rights notice requires rights-holder permission.",
+  "general_textbook_acquisition_register": "catalog/1406-general-textbook-acquisition-status-2027-01-01.json",
+  "general_textbook_acquisition_summary": {
+    "in_scope": 10,
+    "official_pdfs_acquired_and_fingerprinted": 10,
+    "public_pdf_mirrors": 0,
+    "rights_permission_required": 10,
+    "personal_staging_only": true
+  },
+  "supersedes_note": "The ten general textbooks previously listed as missing or source-URL-pending have since been acquired and fingerprinted from official Growth pages. See catalog/1406-general-textbook-acquisition-status-2027-01-01.json. They remain absent from public binaries because rights-holder permission is required."
 }
