@@ -16,9 +16,9 @@
     },
     "official_book_pages_opened": 9,
     "direct_pdf_links_extracted": 9,
-    "downloaded_files": 0,
-    "sha256_verified_files": 0,
-    "pdf_integrity_checked_files": 0
+    "downloaded_files": 1,
+    "sha256_verified_files": 1,
+    "pdf_integrity_checked_files": 1
   },
   "cohort_alignment": {
     "exam_cohort": "1406",
@@ -40,7 +40,12 @@
       "official_node_id": 12216,
       "official_page": "http://chap.sch.ir/books/12216",
       "direct_pdf_url": "http://chap.sch.ir/sites/default/files/lbooks/1403-1404/40/C110211.pdf",
-      "download_status": "pending_approved_laptop_acquisition"
+      "download_status": "downloaded_pending_validation",
+      "downloaded_bytes": 7786851,
+      "page_count": 176,
+      "sha256": "06054a54d6c539252cbedb34afebb79b2157640045fdd48763003f4ca7d63a13",
+      "qpdf_check_exit_code": 3,
+      "validation_note": "qpdf --check returned exit code 3; warnings require review and normalization before publication. No publication approval implied."
     },
     {
       "book_code": "110213",
@@ -128,6 +133,7 @@
     "Direct PDF links use HTTP; downloaded bytes must be quarantined and checked because transport does not provide TLS authentication.",
     "Do not copy binaries from the private project repository into this public repository. Download each PDF independently from its official direct URL.",
     "A successful HTTP response or a public official download does not by itself establish permission to redistribute; the rights basis recorded above is the project maintainer's confirmation.",
-    "Only publish files after checking PDF integrity, page count, embedded files, form fields, annotations, metadata, hidden text, and privacy."
+    "Only publish files after checking PDF integrity, page count, embedded files, form fields, annotations, metadata, hidden text, and privacy.",
+    "The 110211 file was downloaded independently from the official 1403-1404 URL to local staging. Its SHA-256 and page count were recorded; qpdf returned exit code 3, so it remains pending validation."
   ]
 }
