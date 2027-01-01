@@ -42,3 +42,8 @@ The coverage audit distinguishes files already mirrored from editions still requ
 
 
 The correct grade-11 Religion 2 PDF (code 111204, tenth printing 1405) has now been acquired from the official Growth page and identified. Its printed rights notice requires permission from the issuing organization for reproduction and online publication, so the binary is deliberately not mirrored pending that permission; its official link and verification fingerprint are in the coverage audit.
+
+
+## 1406 resource completeness
+
+See the [comprehensive 1406 resource completeness audit](docs/1406-resource-completeness-audit-2027-01-01.md) and [machine-readable coverage matrix](catalog/1406-resource-completeness-audit-2027-01-01.json). Current state: 14 specialized STEM textbook PDFs are mirrored; ten general academic-record textbooks are not yet represented as public PDFs; 141 entrance/final-exam archive records are indexed with official links but exam binaries are not mirrored. The audit distinguishes cohort editions from newer editions and records remaining official-source verification work.
