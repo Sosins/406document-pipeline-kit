@@ -21,20 +21,20 @@ The nine grade-10/11 books are cohort-aligned for the 1406 entrance-exam cycle. 
 
 ## Cohort textbook gaps
 
-The current textbook manifests cover only the specialized STEM books. The 1406 resource register also lists general academic-record subjects, and those are not covered by the 14 public PDFs.
+The current textbook manifests cover only the specialized STEM public PDFs. All ten general academic-record textbooks have since been independently acquired from official Growth pages and fingerprinted in personal staging; none is mirrored publicly because rights-holder permission is required. The authoritative acquisition details are in `catalog/1406-general-textbook-acquisition-status-2027-01-01.json`.
 
 | Grade | Book code | Title | Public PDF status | Notes |
 |---:|---:|---|---|---|
-| 11 | 111201 | فارسی ۲ | Missing | Official edition/source URL not yet resolved in public catalog |
-| 11 | 111206 | عربی، زبان قرآن ۲ | Missing | Official edition/source URL not yet resolved |
-| 11 | 111204 | دین و زندگی ۲ | Official copy acquired, not mirrored | Correct shared-track book; rights notice requires permission for online reproduction |
-| 11 | 111230 | انگلیسی ۲ | Missing | Official edition/source URL not yet resolved |
-| 12 | 112201 | فارسی ۳ | Missing | Official edition/source URL not yet resolved |
-| 12 | 112206 | عربی، زبان قرآن ۳ | Missing | Official edition/source URL not yet resolved |
-| 12 | 112204 | دین و زندگی ۳ | Missing | Official edition/source URL not yet resolved |
-| 12 | 112230 | انگلیسی ۳ | Missing | Official edition/source URL not yet resolved |
-| 12 | 112268 | سلامت و بهداشت | Missing | Official edition/source URL not yet resolved |
-| 12 | 112220 | علوم اجتماعی / هویت اجتماعی | Missing | Confirm exact title/edition against current official curriculum |
+| 11 | 111201 | فارسی ۲ | Acquired in personal staging; not mirrored | Rights-holder permission required |
+| 11 | 111206 | عربی، زبان قرآن ۲ | Acquired in personal staging; not mirrored | Rights-holder permission required |
+| 11 | 111204 | دین و زندگی ۲ | Acquired in personal staging; not mirrored | Correct shared-track book; rights notice requires permission for online reproduction |
+| 11 | 111230 | انگلیسی ۲ | Acquired in personal staging; not mirrored | Rights-holder permission required |
+| 12 | 112201 | فارسی ۳ | Acquired in personal staging; not mirrored | Rights-holder permission required |
+| 12 | 112206 | عربی، زبان قرآن ۳ | Acquired in personal staging; not mirrored | Rights-holder permission required |
+| 12 | 112204 | دین و زندگی ۳ | Acquired in personal staging; not mirrored | Rights-holder permission required |
+| 12 | 112230 | انگلیسی ۳ | Acquired in personal staging; not mirrored | Rights-holder permission required |
+| 12 | 112268 | سلامت و بهداشت | Acquired in personal staging; not mirrored | Rights-holder permission required |
+| 12 | 112220 | علوم اجتماعی / هویت اجتماعی | Acquired in personal staging; not mirrored | Official title/code and edition recorded in acquisition register |
 
 The grade-11 Religion 2 copy is code 111204, tenth printing 1405, 160 pages, 19,331,131 bytes, SHA-256 `77d162328373f92f31fc3cb335685d075372259debd4a52bbca8d7c9ffa36641`. Its page-4 notice says reproduction, electronic use and online presentation require permission from the Organization for Educational Research and Planning. The file remains in temporary staging and is not a public mirror.
 
@@ -62,7 +62,7 @@ The manifests intentionally do not duplicate restricted exam PDFs. Their rights 
 
 ## Outstanding source and validation work
 
-1. Resolve official catalog entries and direct source URLs for the ten missing general textbooks (codes above), then verify exact academic year, print edition, field and page count.
+1. Obtain rights-holder permission for the ten acquired general textbooks before any public binary mirroring; their official URLs, editions, page counts and fingerprints are recorded in the acquisition register.
 2. Obtain a certificate-valid official download route for chap.sch.ir / chap.oerp.ir. Do not disable TLS verification. Previously recorded HTTP links are discovery leads, not secure authenticated downloads.
 3. For each permitted file, record original SHA-256, page count, qpdf diagnostics, extracted-text fingerprint, privacy checks and visual review before adding a public binary.
 4. Verify official Sanjesh attachment links for all 1402–1405 entrance-exam sessions, including final answer keys and missing second sessions.
@@ -83,3 +83,8 @@ The manifests intentionally do not duplicate restricted exam PDFs. Their rights 
 ## Status
 
 The public repository is not yet a complete 1406 resource library. Its specialized STEM textbook core is present (14 PDFs); the general textbook set is missing; exam archives are indexed but not mirrored; current-year non-cohort editions have discovery metadata but are not fully acquired and validated.
+
+
+## Acquisition-status correction (2027-01-01)
+
+The earlier table and status text are superseded where they described the ten general textbooks as missing, source-URL-pending or not yet acquired. All ten have since been acquired from official Growth pages and fingerprinted in personal staging. Their source URLs, edition statements, byte counts, page counts and SHA-256 values are recorded in `catalog/1406-general-textbook-acquisition-status-2027-01-01.json`. **Public binary mirrors remain 0/10** because the printed rights notices require rights-holder permission. Preliminary contact-sheet review is complete; high-resolution visual follow-up remains pending for English 2 page 13, English 3 page 13 and Health and Hygiene page 160.
