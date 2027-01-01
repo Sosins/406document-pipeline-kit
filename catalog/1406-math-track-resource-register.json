@@ -123,7 +123,13 @@
       "book_code": "111210",
       "grade": 11,
       "print_year": 1404,
-      "source_portal": "https://chap.sch.ir/"
+      "source_portal": "https://chap.sch.ir/",
+      "official_direct_download_url": "http://www.chap.sch.ir/sites/default/files/lbooks/1404-1405/41/C111210.pdf",
+      "url_status": "user_supplied_official_portal_file_url; URL syntax recorded; server retrieval not verified",
+      "acquisition_status": "not_downloaded: HTTP and HTTPS retrieval attempts failed in this environment",
+      "retrieval_attempted_on": "2027-01-01",
+      "permission_status": "redistribution_permission_not_established; do not mirror",
+      "privacy_status": "not_inspected_because_file_download_failed"
     },
     {
       "subject": "شیمی",
@@ -378,7 +384,28 @@
       "Current 1405-1406 textbook availability is corroborated by an attributed statement from the responsible director, but exact upper-secondary title-level availability and edition data remain unverified.",
       "Free access/use does not establish redistribution permission; textbook portal guidance warns against redistribution without formal authorization.",
       "The 1404 second-session lead remains secondary-only and must not be treated as an official Sanjesh source."
-    ]
+    ],
+    "user_supplied_url": {
+      "reviewed_on": "2027-01-01",
+      "book_code": "111210",
+      "url": "http://www.chap.sch.ir/sites/default/files/lbooks/1404-1405/41/C111210.pdf",
+      "attempts": [
+        {
+          "method": "container download over HTTP",
+          "result": "failed"
+        },
+        {
+          "method": "container download over HTTPS",
+          "result": "failed"
+        },
+        {
+          "method": "web reader open",
+          "result": "host not accessible"
+        }
+      ],
+      "conclusion": "The exact URL is recorded as a user-supplied lead, not as a successfully retrieved or verified file. No file bytes, MIME type, byte size, SHA-256, PDF metadata, page count, or content were inspected.",
+      "next_action": "Retry from a browser/network that can reach chap.sch.ir or obtain a direct downloadable copy from the official portal; then independently verify the PDF and rights before any public mirror."
+    }
   },
   "mirrored_files": 0
 }
