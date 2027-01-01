@@ -11,8 +11,33 @@
     "contained_book_code": "111205",
     "contained_track": "humanities",
     "target_book_code": "111204",
-    "status": "blocked_wrong_track_source",
-    "note": "Secondary-hosted copy is not accepted as an official acquisition. Official portal TLS issue was not bypassed."
+    "status": "correct_official_file_acquired_rights_permission_required",
+    "note": "Secondary-hosted copy is not accepted as an official acquisition. Official portal TLS issue was not bypassed.",
+    "correct_official_acquisition": {
+      "official_growth_page": "https://www.roshd.ir/11/دین-و-زندگی-2-پایه-یازدهم",
+      "official_download_url": "https://www.roshd.ir/DesktopModules/Barrizon/LArticle/api/File/Get/b37ab10c-1671-447b-91c7-e7a52f4c3372?download=true",
+      "title_page_confirmed": true,
+      "title": "دین و زندگی (۲) قرآن و تعلیمات دینی — پایه یازدهم",
+      "tracks": [
+        "mathematics-and-physics",
+        "experimental-sciences",
+        "technical-vocational",
+        "work-and-knowledge"
+      ],
+      "printing": "tenth printing 1405",
+      "page_count": 160,
+      "bytes": 19331131,
+      "sha256": "77d162328373f92f31fc3cb335685d075372259debd4a52bbca8d7c9ffa36641",
+      "acquisition_method": "direct HTTPS download from official Growth portal",
+      "qpdf_check": "exit 3; linearization/hint-table/outline-offset warnings; no syntax/stream-encoding failure reported",
+      "embedded_files": 0,
+      "acroform_fields": 0,
+      "visual_review": "pending",
+      "rights_status": "rights_holder_permission_required",
+      "rights_notice_page": 4,
+      "rights_notice_summary": "The book states that reproduction, electronic use, online presentation, copying and related uses require permission from the Organization for Educational Research and Planning.",
+      "public_binary_status": "not_published_pending_rights_holder_permission"
+    }
   },
   "candidates": [
     {
@@ -142,6 +167,17 @@
       "observed_candidate_pages": 136,
       "status": "published_in_1405_1406_grade12_manifest",
       "edition": "pending_official_verification"
+    },
+    {
+      "grade": 11,
+      "book_code": "111204",
+      "title_fa": "دین و زندگی (۲)",
+      "observed_candidate_pages": 160,
+      "edition": "1405 tenth printing",
+      "status": "official_copy_acquired_staging_not_public_due_rights_restriction",
+      "official_source_url": "https://www.roshd.ir/DesktopModules/Barrizon/LArticle/api/File/Get/b37ab10c-1671-447b-91c7-e7a52f4c3372?download=true",
+      "sha256": "77d162328373f92f31fc3cb335685d075372259debd4a52bbca8d7c9ffa36641",
+      "bytes": 19331131
     }
   ],
   "policy": {
