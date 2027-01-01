@@ -1,0 +1,133 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_id": "iran-textbooks-1406-cohort-grade10-grade11-official-source-discovery",
+  "title": "Official source discovery for 1406 entrance-exam cohort grade 10 and grade 11 textbooks",
+  "created_on": "2027-01-01",
+  "source_owner": "Iranian Organization for Educational Research and Planning",
+  "official_portal": "http://chap.sch.ir/",
+  "discovery_method": {
+    "catalog_search": "Official portal advanced search",
+    "route": "http://chap.sch.ir/advanced_search",
+    "book_code_filter": "field_book_code_value",
+    "academic_year_filter": "field_year_tid",
+    "year_term_ids": {
+      "1403-1404": "1389",
+      "1404-1405": "1394"
+    },
+    "official_book_pages_opened": 9,
+    "direct_pdf_links_extracted": 9,
+    "downloaded_files": 0,
+    "sha256_verified_files": 0,
+    "pdf_integrity_checked_files": 0
+  },
+  "cohort_alignment": {
+    "exam_cohort": "1406",
+    "grade_10_academic_year": "1403-1404",
+    "grade_11_academic_year": "1404-1405",
+    "rationale": "The cohort-specific editions are mapped by the school year in which the student studied each grade; do not substitute the current 1405-1406 editions without content/version review."
+  },
+  "rights_review": {
+    "status": "approved_by_project_maintainer",
+    "basis": "The project maintainer confirmed on 2027-01-01 that public redistribution and reuse of all textbook files in the project scope are permitted.",
+    "independent_legal_document_included": false
+  },
+  "books": [
+    {
+      "book_code": "110211",
+      "title": "ریاضی (۱)",
+      "grade": 10,
+      "academic_year": "1403-1404",
+      "official_node_id": 12216,
+      "official_page": "http://chap.sch.ir/books/12216",
+      "direct_pdf_url": "http://chap.sch.ir/sites/default/files/lbooks/1403-1404/40/C110211.pdf",
+      "download_status": "pending_approved_laptop_acquisition"
+    },
+    {
+      "book_code": "110213",
+      "title": "هندسه (۱)",
+      "grade": 10,
+      "academic_year": "1403-1404",
+      "official_node_id": 12218,
+      "official_page": "http://chap.sch.ir/books/12218",
+      "direct_pdf_url": "http://chap.sch.ir/sites/default/files/lbooks/1403-1404/29/C110213.pdf",
+      "download_status": "pending_approved_laptop_acquisition"
+    },
+    {
+      "book_code": "110209",
+      "title": "فیزیک (۱)",
+      "grade": 10,
+      "academic_year": "1403-1404",
+      "official_node_id": 12214,
+      "official_page": "http://chap.sch.ir/books/12214",
+      "direct_pdf_url": "http://chap.sch.ir/sites/default/files/lbooks/1403-1404/29/C110209.pdf",
+      "download_status": "pending_approved_laptop_acquisition"
+    },
+    {
+      "book_code": "110210",
+      "title": "شیمی (۱)",
+      "grade": 10,
+      "academic_year": "1403-1404",
+      "official_node_id": 12215,
+      "official_page": "http://chap.sch.ir/books/12215",
+      "direct_pdf_url": "http://chap.sch.ir/sites/default/files/lbooks/1403-1404/40/C110210.pdf",
+      "download_status": "pending_approved_laptop_acquisition"
+    },
+    {
+      "book_code": "111214",
+      "title": "حسابان (۱)",
+      "grade": 11,
+      "academic_year": "1404-1405",
+      "official_node_id": 13280,
+      "official_page": "http://chap.sch.ir/books/13280",
+      "direct_pdf_url": "http://chap.sch.ir/sites/default/files/lbooks/1404-1405/30/C111214.pdf",
+      "download_status": "pending_approved_laptop_acquisition"
+    },
+    {
+      "book_code": "111213",
+      "title": "هندسه (۲)",
+      "grade": 11,
+      "academic_year": "1404-1405",
+      "official_node_id": 13279,
+      "official_page": "http://chap.sch.ir/books/13279",
+      "direct_pdf_url": "http://chap.sch.ir/sites/default/files/lbooks/1404-1405/30/C111213.pdf",
+      "download_status": "pending_approved_laptop_acquisition"
+    },
+    {
+      "book_code": "111215",
+      "title": "آمار و احتمال",
+      "grade": 11,
+      "academic_year": "1404-1405",
+      "official_node_id": 13281,
+      "official_page": "http://chap.sch.ir/books/13281",
+      "direct_pdf_url": "http://chap.sch.ir/sites/default/files/lbooks/1404-1405/30/C111215.pdf",
+      "download_status": "pending_approved_laptop_acquisition"
+    },
+    {
+      "book_code": "111209",
+      "title": "فیزیک (۲)",
+      "grade": 11,
+      "academic_year": "1404-1405",
+      "official_node_id": 13215,
+      "official_page": "http://chap.sch.ir/books/13215",
+      "direct_pdf_url": "http://chap.sch.ir/sites/default/files/lbooks/1404-1405/30/C111209.pdf",
+      "download_status": "pending_approved_laptop_acquisition"
+    },
+    {
+      "book_code": "111210",
+      "title": "شیمی (۲)",
+      "grade": 11,
+      "academic_year": "1404-1405",
+      "official_node_id": 13216,
+      "official_page": "http://chap.sch.ir/books/13216",
+      "direct_pdf_url": "http://chap.sch.ir/sites/default/files/lbooks/1404-1405/41/C111210.pdf",
+      "download_status": "pending_approved_laptop_acquisition"
+    }
+  ],
+  "security_notes": [
+    "All nine official book pages and direct PDF links were resolved from the official portal's academic-year and book-code search filters on 2027-01-01.",
+    "Direct PDF links use HTTP; downloaded bytes must be quarantined and checked because transport does not provide TLS authentication.",
+    "Do not copy binaries from the private project repository into this public repository. Download each PDF independently from its official direct URL.",
+    "A successful HTTP response or a public official download does not by itself establish permission to redistribute; the rights basis recorded above is the project maintainer's confirmation.",
+    "Only publish files after checking PDF integrity, page count, embedded files, form fields, annotations, metadata, hidden text, and privacy."
+  ]
+}
