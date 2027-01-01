@@ -21,3 +21,6 @@ The official second-session pages for 1403 and 1404 have also been verified. The
 
 
 The 1402 second-session official Sanjesh announcement is https://www.sanjesh.org/fa-IR/sanjesh/4936/news/view/14591/10633/Staging. Its three mathematics-track resources are catalogued in the [1402 second-session manifest](../../manifests/entrance-exams/entrance-exams-math-1402-second-session.json).
+
+
+The 1402 first-session mathematics-track question booklets (mathematics; physics and chemistry) are catalogued with direct Sanjesh-hosted PDF links and local integrity metadata in the [combined 1402–1405 entrance-exam manifest](../../manifests/entrance-exams/entrance-exams-math-1402-1405.json). The official first-session answer-key portal is also listed. Redistribution permission for these question papers has not been established, so the public repository contains metadata and official links only; no binaries are mirrored.
