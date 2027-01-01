@@ -1,0 +1,103 @@
+{
+  "schema_version": "1.0.0",
+  "academic_year": "1405-1406",
+  "grade": 12,
+  "track": "mathematics-and-physics",
+  "issuing_authority": "Iranian Ministry of Education / Organization for Educational Research and Planning",
+  "official_portal": "https://chap.sch.ir/",
+  "acquisition": {
+    "method": "independent download from official textbook portal",
+    "retrieved_on": "2027-01-01",
+    "source_transport": "HTTP",
+    "note": "The official source URLs use HTTP. The published files were normalized and independently hashed; source transport did not provide HTTPS integrity assurance."
+  },
+  "rights_review": {
+    "status": "approved_by_project_maintainer",
+    "basis": "The project maintainer confirmed on 2027-01-01 that public redistribution and reuse of these textbook files are permitted.",
+    "independent_legal_document_included": false
+  },
+  "normalization": {
+    "tool": "qpdf --linearize",
+    "validation": "All normalized PDFs pass qpdf --check with no syntax or stream-encoding errors.",
+    "equivalence_check": "Extracted-text SHA-256 matched between each original and normalized PDF; page counts were preserved.",
+    "reason": "Original PDFs contained hint-table and/or outline-offset warnings; normalized copies remove those structural warnings."
+  },
+  "privacy_review": {
+    "status": "initial_screen_passed",
+    "checks": [
+      "No embedded files detected.",
+      "AcroForm field arrays are empty in all five PDFs.",
+      "PDF annotation objects are Link annotations; no form-field annotations were identified.",
+      "XMP metadata was inspected; it contains production-tool, date, and document UUID fields, with no individual-specific metadata identified.",
+      "Original and normalized text extraction hashes match."
+    ],
+    "limitations": "This is an automated initial screen, not a page-by-page manual visual or forensic review."
+  },
+  "resources": [
+    {
+      "book_code": "112214",
+      "title_fa": "حسابان (۲)",
+      "title_en": "Calculus 2",
+      "subject": "mathematics",
+      "source_url": "http://chap.sch.ir/sites/default/files/lbooks/1405-1406/711/C112214.pdf",
+      "published_path": "sources/textbooks/1405-1406/grade-12/mathematics/1405-1406_grade-12_calculus-2_112214.pdf",
+      "page_count": 152,
+      "original_bytes": 5812314,
+      "original_sha256": "fb73727412bfb20ab00e4e7957e8daf0dee871260b0a473c365c6f3ff9bdd0a7",
+      "published_bytes": 3913196,
+      "published_sha256": "bdcd46415d2a91d0b5b2e46184d329d9b9c48824b4f92a345cb2e6653115da19"
+    },
+    {
+      "book_code": "112213",
+      "title_fa": "هندسه (۳)",
+      "title_en": "Geometry 3",
+      "subject": "mathematics",
+      "source_url": "http://chap.sch.ir/sites/default/files/lbooks/1405-1406/711/C112213.pdf",
+      "published_path": "sources/textbooks/1405-1406/grade-12/mathematics/1405-1406_grade-12_geometry-3_112213.pdf",
+      "page_count": 88,
+      "original_bytes": 3321217,
+      "original_sha256": "26e08c6f71d0d3689b0d6936579dca3863c2fd4b6cdd9b3c37775ef8bc9f9868",
+      "published_bytes": 3135021,
+      "published_sha256": "09e891de02ea2c13f6ddb4752773a091484b396982f4a917c6267561b6f2c917"
+    },
+    {
+      "book_code": "112215",
+      "title_fa": "ریاضیات گسسته",
+      "title_en": "Discrete Mathematics",
+      "subject": "mathematics",
+      "source_url": "http://chap.sch.ir/sites/default/files/lbooks/1405-1406/711/C112215.pdf",
+      "published_path": "sources/textbooks/1405-1406/grade-12/mathematics/1405-1406_grade-12_discrete-mathematics_112215.pdf",
+      "page_count": 94,
+      "original_bytes": 13215714,
+      "original_sha256": "e27c67f9473cee68e04b057989917bece4a0be9784abf3090a8e0a04d81d6b51",
+      "published_bytes": 10904304,
+      "published_sha256": "ffa23585ec0febde53201e7476178fb364ba169c7b9d658edbe564fb7edbc29b"
+    },
+    {
+      "book_code": "112209",
+      "title_fa": "فیزیک (۳) رشته ریاضی و فیزیک",
+      "title_en": "Physics 3 — Mathematics Track",
+      "subject": "physics",
+      "source_url": "http://chap.sch.ir/sites/default/files/lbooks/1405-1406/711/C112209.pdf",
+      "published_path": "sources/textbooks/1405-1406/grade-12/physics/1405-1406_grade-12_physics-3-mathematics_112209.pdf",
+      "page_count": 176,
+      "original_bytes": 12821822,
+      "original_sha256": "f103161cde97a272e1433ba429705ef95d307b1c05c2d16637119a981a253a2e",
+      "published_bytes": 11292029,
+      "published_sha256": "de283f969ba8c2a8c7093b58f8d52f0dc712da49c3ff5a75588989966b2bbb8a"
+    },
+    {
+      "book_code": "112210",
+      "title_fa": "شیمی (۳)",
+      "title_en": "Chemistry 3",
+      "subject": "chemistry",
+      "source_url": "http://chap.sch.ir/sites/default/files/lbooks/1405-1406/712/C112210.pdf",
+      "published_path": "sources/textbooks/1405-1406/grade-12/chemistry/1405-1406_grade-12_chemistry-3_112210.pdf",
+      "page_count": 136,
+      "original_bytes": 6806560,
+      "original_sha256": "8dbf4ab4969abb48bcd55293a834b28fc189f27182d6e5dc7af9a51d6f5ce563",
+      "published_bytes": 6020186,
+      "published_sha256": "98ce033ca615b9a60d3d09d1a59b40141dba53f7d68d6d05eba5647e5a99e75e"
+    }
+  ]
+}

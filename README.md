@@ -14,7 +14,7 @@ The initial source registry is maintained in [catalog/official-sources.json](cat
 - National entrance examinations: [sanjesh.org](https://www.sanjesh.org/)
 - National final examinations and correction guidance: [azmoon.medu.gov.ir](https://azmoon.medu.gov.ir/)
 
-Use the official portal to locate and download the current source file. Before redistributing a file, confirm the applicable publication permission and verify that the file is a public, non-personalized edition. Free access or an official download link does not by itself establish permission to republish the file elsewhere.
+Five grade-12 mathematics-track textbooks for academic year 1405–1406 have been independently acquired from the official portal and published under [sources/textbooks/1405-1406](sources/textbooks/1405-1406/). Their provenance, hashes, validation results, and rights-review record are documented in [the grade-12 textbook manifest](manifests/textbooks/textbooks-1405-1406-grade-12.json). For every additional resource, confirm applicable publication permission and verify that the file is a public, non-personalized edition; free access alone does not establish redistribution permission.
 
 ## Acquisition workflow
 
@@ -35,4 +35,4 @@ Code licensing and educational-content redistribution rights are separate matter
 
 ## Status
 
-The repository is being initialized with public documentation and official-source discovery metadata. No textbook, entrance-exam paper, answer key, final-exam paper, or correction guide is being mirrored by this initial commit.
+The repository contains five normalized grade-12 textbooks for academic year 1405–1406. Other textbook editions and examination resources remain catalogued separately until acquired and reviewed.
