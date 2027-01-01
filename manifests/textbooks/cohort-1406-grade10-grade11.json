@@ -8,7 +8,7 @@
     "basis": "Project maintainer confirmed on 2027-01-01 that public redistribution and public use of all textbooks in this collection are permitted.",
     "independent_legal_document_included": false
   },
-  "publication_status": "ready_for_commit",
+  "publication_status": "published_with_visual_review_pending",
   "validation_summary": {
     "books": 9,
     "all_published_sha256_verified": true,
@@ -324,5 +324,13 @@
         ]
       }
     }
-  ]
+  ],
+  "remote_publication": {
+    "repository": "Sosins/406document-pipeline-kit",
+    "branch": "main",
+    "commit_sha": "542bd6c7e09f112cade6281cf00f4159f258df07",
+    "remote_ref_verified": true,
+    "all_nine_remote_blobs_sha256_and_size_verified": true,
+    "visual_page_review": "pending"
+  }
 }
