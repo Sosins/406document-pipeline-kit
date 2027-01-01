@@ -18,16 +18,16 @@ The following 16 textbook records were identified during a separate textbook inv
 | Grade | Book code | Title | Pages | Public binary status |
 |---:|---:|---|---:|---|
 | 11 | 111201 | فارسی (۲) | 168 | Acquired and fingerprinted in personal staging; not mirrored pending rights permission |
-| 11 | 111206 | عربی (۲) | 112 | Not mirrored; official edition/source verification pending |
-| 11 | 111209 | فیزیک (۲) | 144 | Acquired and fingerprinted in personal staging; not mirrored pending rights permission |
+| 11 | 111206 | عربی (۲) | 112 | Acquired and fingerprinted in personal staging; not mirrored pending rights permission |
+| 11 | 111209 | فیزیک (۲) | 144 | Older edition observed; current cohort edition not yet officially acquired/verified |
 | 11 | 111213 | هندسه (۲) | 80 | Existing older-edition mirror must not be assumed equivalent |
-| 11 | 111230 | انگلیسی (۲) | 112 | Not mirrored; official edition/source verification pending |
-| 12 | 112201 | فارسی (۳) | 184 | Not mirrored; official edition/source verification pending |
-| 12 | 112206 | عربی (۳) | 80 | Not mirrored; official edition/source verification pending |
-| 12 | 112204 | دین و زندگی (۳) | 144 | Not mirrored; official edition/source verification pending |
-| 12 | 112230 | انگلیسی (۳) | 104 | Not mirrored; official edition/source verification pending |
-| 12 | 112268 | سلامت | 192 | Not mirrored; official edition/source verification pending |
-| 12 | 112220 | هویت اجتماعی | 104 | Not mirrored; official edition/source verification pending |
+| 11 | 111230 | انگلیسی (۲) | 112 | Acquired and fingerprinted in personal staging; not mirrored pending rights permission |
+| 12 | 112201 | فارسی (۳) | 184 | Acquired and fingerprinted in personal staging; not mirrored pending rights permission |
+| 12 | 112206 | عربی (۳) | 80 | Acquired and fingerprinted in personal staging; not mirrored pending rights permission |
+| 12 | 112204 | دین و زندگی (۳) | 144 | Acquired and fingerprinted in personal staging; not mirrored pending rights permission |
+| 12 | 112230 | انگلیسی (۳) | 104 | Acquired and fingerprinted in personal staging; not mirrored pending rights permission |
+| 12 | 112268 | سلامت | 192 | Acquired and fingerprinted in personal staging; not mirrored pending rights permission |
+| 12 | 112220 | هویت اجتماعی | 104 | Acquired and fingerprinted in personal staging; not mirrored pending rights permission |
 | 12 | 112214 | حسابان (۲) | 152 | Already mirrored in the 1405–1406 grade-12 manifest; verify exact repository path/hash there |
 | 12 | 112213 | هندسه (۳) | 88 | Already mirrored in the 1405–1406 grade-12 manifest; verify exact repository path/hash there |
 | 12 | 112215 | ریاضیات گسسته | 94 | Already mirrored in the 1405–1406 grade-12 manifest; verify exact repository path/hash there |
@@ -55,7 +55,7 @@ The following 16 textbook records were identified during a separate textbook inv
 ## Publication gate and next work
 
 1. Obtain explicit rights-holder permission for the ten acquired general textbooks before considering public binary mirroring.
-2. Independently download each missing current-edition textbook from the issuing authority into the public publication pipeline; do not copy binaries from the private project repository.
+2. For the two unresolved grade-11 specialized titles (Physics 2 code 111209 and Geometry 2 code 111213), independently acquire and verify the current cohort editions from the issuing authority; do not copy binaries from the private project repository.
 3. Confirm academic year, track, book code, title page, page count, SHA-256, PDF integrity, privacy/embedded content and visual rendering.
 4. Add verified files and their detailed provenance to the public textbook manifest.
 5. Keep older editions clearly versioned; never silently replace them.
