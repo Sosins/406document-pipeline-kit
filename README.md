@@ -38,7 +38,7 @@ Code licensing and educational-content redistribution rights are separate matter
 The repository contains 14 published textbook PDFs for grades 10–12. The exam archive catalog records 47 locally acquired official resources (45 normalized PDFs and 2 listening-audio files) for the 1402 second session, 1403/1404 first and second sessions, and 1405 entrance exams and Khordad 1403/1404 plus Tir 1405 final exams. Exam binaries remain off-repository pending documented redistribution permission; manual visual review is also pending.
 ## 1406 textbook coverage audit
 
-The coverage audit distinguishes files already mirrored from editions still requiring independent acquisition and verification. It also records the grade-11 Religion 2 track mismatch (humanities code 111205 versus target mathematics-track code 111204). See the [coverage audit](docs/textbook-coverage-audit-2027-01-01.md) and its [machine-readable catalog](catalog/textbook-coverage-audit-2027-01-01.json). These records are metadata only; they do not imply that pending binaries have been acquired or published. All new binaries must be independently acquired from official sources and pass edition, integrity, privacy and publication checks.
+The coverage audit distinguishes public mirrors, privately staged acquisitions, and editions still requiring independent acquisition. It records the grade-11 Religion 2 track mismatch (humanities code 111205 versus target mathematics-track code 111204). See the [coverage audit](docs/textbook-coverage-audit-2027-01-01.md) and its [machine-readable catalog](catalog/textbook-coverage-audit-2027-01-01.json). The ten general textbooks have since been acquired and fingerprinted in personal staging; none is mirrored publicly because rights-holder permission is required. Two grade-11 specialized current-cohort editions (Physics 2 and Geometry 2) remain unresolved.
 
 
 The correct grade-11 Religion 2 PDF (code 111204, tenth printing 1405) has now been acquired from the official Growth page and identified. Its printed rights notice requires permission from the issuing organization for reproduction and online publication, so the binary is deliberately not mirrored pending that permission; its official link and verification fingerprint are in the coverage audit.
@@ -46,7 +46,7 @@ The correct grade-11 Religion 2 PDF (code 111204, tenth printing 1405) has now b
 
 ## 1406 resource completeness
 
-See the [comprehensive 1406 resource completeness audit](docs/1406-resource-completeness-audit-2027-01-01.md) and [machine-readable coverage matrix](catalog/1406-resource-completeness-audit-2027-01-01.json). Current state: 14 specialized STEM textbook PDFs are mirrored; ten general academic-record textbooks are not yet represented as public PDFs; 141 entrance/final-exam archive records are indexed with official links but exam binaries are not mirrored. The audit distinguishes cohort editions from newer editions and records remaining official-source verification work.
+See the [comprehensive 1406 resource completeness audit](docs/1406-resource-completeness-audit-2027-01-01.md) and [machine-readable coverage matrix](catalog/1406-resource-completeness-audit-2027-01-01.json). Current state: 14 specialized STEM textbook PDFs are mirrored; ten general academic-record textbooks are acquired and fingerprinted in personal staging but not mirrored (0/10) pending rights-holder permission; 141 entrance/final-exam archive records are indexed with official links but exam binaries are not mirrored. The audit distinguishes cohort editions from newer editions and records remaining official-source verification work.
 
 
 ## General textbook official-page discovery
@@ -56,7 +56,7 @@ Official landing pages have now been identified for the ten general textbooks in
 
 ## Official PDF acquisition — general textbooks
 
-Eight of the ten general textbooks now have verified official Growth PDF attachment URLs, cover-page book-code/grade checks, 1405 printing statements, page counts and SHA-256 fingerprints. The files remain in personal staging and are **not mirrored** because their printed rights notices require permission. Grade 11 Arabic 2 (111206) was subsequently acquired from the official generic Grade 11 Arabic 2 page; its printed rights notice requires permission before public mirroring. See the [acquisition audit](docs/1406-general-textbook-official-pdf-acquisition-2027-01-01.md) and [machine-readable catalog](catalog/1406-general-textbook-official-page-discovery-2027-01-01.json).
+This historical acquisition note is superseded by the consolidated [general textbook acquisition register](catalog/1406-general-textbook-acquisition-status-2027-01-01.json), which records all ten official acquisitions, fingerprints and rights states. None of the ten binaries is mirrored publicly pending rights-holder permission.
 
 
 ## Acquisition status correction — ten general textbooks
