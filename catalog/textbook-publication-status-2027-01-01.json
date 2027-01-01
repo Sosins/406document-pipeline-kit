@@ -7,80 +7,76 @@
   "scope": "Fourteen specialized mathematics-track textbooks listed in catalog/textbook-source-discovery-1405-1406.json.",
   "publication_policy": {
     "publish_binary_only_when": [
-      "redistribution permission is established from an authoritative source",
+      "redistribution permission is confirmed and recorded",
       "file integrity and PDF structure checks pass",
       "privacy and embedded-content review pass",
       "edition and cohort suitability are confirmed"
     ],
-    "free_official_download_is_redistribution_permission": false
+    "free_official_download_is_redistribution_permission": false,
+    "rights_review_basis": "The project maintainer confirmed on 2027-01-01 that public redistribution and reuse of all fourteen textbook files in scope are permitted."
   },
   "status_summary": {
     "catalogued_books": 14,
-    "public_pdf_mirrors": 0,
-    "locally_acquired_but_not_publicly_published": 5,
+    "public_pdf_mirrors": 5,
+    "locally_acquired_but_not_publicly_published": 0,
     "not_acquired_for_publication_pipeline": 9,
-    "redistribution_permission_established": 0
+    "redistribution_permission_established": 14
   },
-  "locally_acquired_but_not_publicly_published": [
+  "publicly_published": [
     {
       "book_code": "112209",
-      "title": "فیزیک (۳)",
+      "title": "فیزیک (۳) رشته ریاضی و فیزیک",
       "grade": 12,
       "edition": "1405",
-      "status": "quarantined_pending_deep_validation_and_redistribution_rights",
-      "reason": [
-        "Initial qpdf check reported structural warnings.",
-        "The observed source transport was HTTP; byte authenticity was not cryptographically established in transit.",
-        "Redistribution permission has not been established."
-      ]
+      "status": "published",
+      "path": "sources/textbooks/1405-1406/grade-12/physics/1405-1406_grade-12_physics-3-mathematics_112209.pdf",
+      "page_count": 176,
+      "bytes": 11292029,
+      "sha256": "de283f969ba8c2a8c7093b58f8d52f0dc712da49c3ff5a75588989966b2bbb8a"
     },
     {
       "book_code": "112210",
       "title": "شیمی (۳)",
       "grade": 12,
       "edition": "1405",
-      "status": "quarantined_pending_deep_validation_and_redistribution_rights",
-      "reason": [
-        "Initial qpdf check reported structural warnings.",
-        "The observed source transport was HTTP; byte authenticity was not cryptographically established in transit.",
-        "Redistribution permission has not been established."
-      ]
+      "status": "published",
+      "path": "sources/textbooks/1405-1406/grade-12/chemistry/1405-1406_grade-12_chemistry-3_112210.pdf",
+      "page_count": 136,
+      "bytes": 6020186,
+      "sha256": "98ce033ca615b9a60d3d09d1a59b40141dba53f7d68d6d05eba5647e5a99e75e"
     },
     {
       "book_code": "112213",
       "title": "هندسه (۳)",
       "grade": 12,
       "edition": "1405",
-      "status": "quarantined_pending_deep_validation_and_redistribution_rights",
-      "reason": [
-        "Initial qpdf check reported structural warnings.",
-        "The observed source transport was HTTP; byte authenticity was not cryptographically established in transit.",
-        "Redistribution permission has not been established."
-      ]
+      "status": "published",
+      "path": "sources/textbooks/1405-1406/grade-12/mathematics/1405-1406_grade-12_geometry-3_112213.pdf",
+      "page_count": 88,
+      "bytes": 3135021,
+      "sha256": "09e891de02ea2c13f6ddb4752773a091484b396982f4a917c6267561b6f2c917"
     },
     {
       "book_code": "112214",
       "title": "حسابان (۲)",
       "grade": 12,
       "edition": "1405",
-      "status": "quarantined_pending_deep_validation_and_redistribution_rights",
-      "reason": [
-        "Initial qpdf check reported structural warnings.",
-        "The observed source transport was HTTP; byte authenticity was not cryptographically established in transit.",
-        "Redistribution permission has not been established."
-      ]
+      "status": "published",
+      "path": "sources/textbooks/1405-1406/grade-12/mathematics/1405-1406_grade-12_calculus-2_112214.pdf",
+      "page_count": 152,
+      "bytes": 3913196,
+      "sha256": "bdcd46415d2a91d0b5b2e46184d329d9b9c48824b4f92a345cb2e6653115da19"
     },
     {
       "book_code": "112215",
       "title": "ریاضیات گسسته",
       "grade": 12,
       "edition": "1405",
-      "status": "quarantined_pending_deep_validation_and_redistribution_rights",
-      "reason": [
-        "Initial qpdf check reported structural warnings.",
-        "The observed source transport was HTTP; byte authenticity was not cryptographically established in transit.",
-        "Redistribution permission has not been established."
-      ]
+      "status": "published",
+      "path": "sources/textbooks/1405-1406/grade-12/mathematics/1405-1406_grade-12_discrete-mathematics_112215.pdf",
+      "page_count": 94,
+      "bytes": 10904304,
+      "sha256": "ffa23585ec0febde53201e7476178fb364ba169c7b9d658edbe564fb7edbc29b"
     }
   ],
   "not_acquired_for_publication_pipeline": [
@@ -98,8 +94,11 @@
   "official_source": "http://chap.sch.ir/",
   "notes": [
     "This ledger contains no personal data or local filesystem paths.",
-    "The five acquired files are not stored in this public repository.",
-    "Nine grade-10/11 files were previously observed in a separate private working repository; that observation does not constitute public acquisition or approval for mirroring.",
-    "The public repository currently contains metadata and official source references, not textbook PDF binaries."
+    "Five grade-12 PDF files are published in the public repository and their SHA-256 hashes and byte sizes are recorded above.",
+    "All five published PDFs were normalized with qpdf linearization, pass qpdf --check, preserve original page counts, and have extracted-text hashes matching their originals.",
+    "Initial privacy screening found no embedded files or AcroForm fields; annotation objects were Link annotations. Automated screening is not a page-by-page forensic review.",
+    "Official source transport was HTTP; source authenticity was not cryptographically established in transit. Original and published hashes are recorded in the detailed manifest.",
+    "Nine grade-10/11 textbooks remain unacquired for the public publication pipeline. Permission confirmation does not imply those files have been acquired or validated.",
+    "Detailed provenance and validation metadata: manifests/textbooks/textbooks-1405-1406-grade-12.json."
   ]
 }
