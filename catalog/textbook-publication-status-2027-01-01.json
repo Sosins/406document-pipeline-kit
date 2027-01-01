@@ -18,8 +18,8 @@
   "status_summary": {
     "catalogued_books": 14,
     "public_pdf_mirrors": 5,
-    "locally_acquired_but_not_publicly_published": 5,
-    "not_acquired_for_publication_pipeline": 4,
+    "locally_acquired_but_not_publicly_published": 9,
+    "not_acquired_for_publication_pipeline": 0,
     "redistribution_permission_established": 14
   },
   "publicly_published": [
@@ -79,12 +79,7 @@
       "sha256": "ffa23585ec0febde53201e7476178fb364ba169c7b9d658edbe564fb7edbc29b"
     }
   ],
-  "not_acquired_for_publication_pipeline": [
-    "111213",
-    "111215",
-    "111209",
-    "111210"
-  ],
+  "not_acquired_for_publication_pipeline": [],
   "source_catalog": "catalog/textbook-source-discovery-1405-1406.json",
   "official_source": "http://chap.sch.ir/",
   "notes": [
@@ -97,7 +92,8 @@
     "Detailed provenance and validation metadata: manifests/textbooks/textbooks-1405-1406-grade-12.json.",
     "One grade-10 cohort edition (110211, academic year 1403-1404) has been independently downloaded to staging; it remains pending PDF validation and is not publicly mirrored.",
     "Five cohort-specific PDFs (four grade 10, one grade 11) are downloaded and normalized locally. All five normalized copies pass qpdf --check and have identical extracted-text hashes and page counts to their respective originals. They remain unpublished pending privacy screening. Four remaining grade-11 downloads are awaiting explicit user approval.",
-    "Initial automated privacy screening passed for five normalized cohort PDFs; no embedded attachments or form fields were found, annotations were Link-only, and no individual-specific document metadata was identified. Full page-by-page visual review remains pending."
+    "Initial automated privacy screening passed for five normalized cohort PDFs; no embedded attachments or form fields were found, annotations were Link-only, and no individual-specific document metadata was identified. Full page-by-page visual review remains pending.",
+    "All nine cohort PDFs (four grade 10 and five grade 11) are now downloaded, SHA-256 inventoried, normalized, and have passed qpdf --check. Page counts and extracted-text hashes match originals. Initial automated privacy screen passed; full visual review remains pending. No cohort PDF binaries have been published yet."
   ],
   "acquired_pending_validation": [
     {
@@ -124,7 +120,9 @@
       "privacy_review_limitations": [
         "no complete page-by-page visual review",
         "automated screening cannot guarantee absence of image-only or otherwise hidden personal data"
-      ]
+      ],
+      "original_qpdf_check_exit_code": 3,
+      "normalized_page_count": 176
     },
     {
       "book_code": "110213",
@@ -150,7 +148,9 @@
       "privacy_review_limitations": [
         "no complete page-by-page visual review",
         "automated screening cannot guarantee absence of image-only or otherwise hidden personal data"
-      ]
+      ],
+      "original_qpdf_check_exit_code": 3,
+      "normalized_page_count": 96
     },
     {
       "book_code": "110209",
@@ -176,7 +176,9 @@
       "privacy_review_limitations": [
         "no complete page-by-page visual review",
         "automated screening cannot guarantee absence of image-only or otherwise hidden personal data"
-      ]
+      ],
+      "original_qpdf_check_exit_code": 3,
+      "normalized_page_count": 160
     },
     {
       "book_code": "110210",
@@ -202,7 +204,9 @@
       "privacy_review_limitations": [
         "no complete page-by-page visual review",
         "automated screening cannot guarantee absence of image-only or otherwise hidden personal data"
-      ]
+      ],
+      "original_qpdf_check_exit_code": 3,
+      "normalized_page_count": 136
     },
     {
       "book_code": "111214",
@@ -228,7 +232,77 @@
       "privacy_review_limitations": [
         "no complete page-by-page visual review",
         "automated screening cannot guarantee absence of image-only or otherwise hidden personal data"
-      ]
+      ],
+      "original_qpdf_check_exit_code": 3,
+      "normalized_page_count": 160
+    },
+    {
+      "book_code": "111209",
+      "title": "حسابان (۲)",
+      "grade": 11,
+      "edition": "1404-1405",
+      "bytes": 21203804,
+      "page_count": 144,
+      "original_sha256": "8c231f077dafcecf92208dd59fe831bd52b60e0f4741e711b0af773bb9672e45",
+      "original_qpdf_check_exit_code": 3,
+      "normalized_bytes": 16388277,
+      "normalized_sha256": "b1510a01a49f1dd09504958ce61c60fb2c8b4bce67cc07880f4f7672ef37f27f",
+      "normalized_qpdf_check_exit_code": 0,
+      "text_identical": true,
+      "normalized_page_count": 144,
+      "status": "normalized_initial_privacy_screen_passed_pending_visual_review",
+      "privacy_review_status": "initial_automated_screen_passed_pending_visual_review"
+    },
+    {
+      "book_code": "111210",
+      "title": "فیزیک (۲)",
+      "grade": 11,
+      "edition": "1404-1405",
+      "bytes": 7933474,
+      "page_count": 136,
+      "original_sha256": "a8c4e5898e65de8e99136bc182487b70d2ff0373278764314c829358f640c1a1",
+      "original_qpdf_check_exit_code": 0,
+      "normalized_bytes": 7558160,
+      "normalized_sha256": "b4f3d91b30bf1cf300eb23d7636f9f248694c9f31153eec6eb40e80c00bcc75e",
+      "normalized_qpdf_check_exit_code": 0,
+      "text_identical": true,
+      "normalized_page_count": 136,
+      "status": "normalized_initial_privacy_screen_passed_pending_visual_review",
+      "privacy_review_status": "initial_automated_screen_passed_pending_visual_review"
+    },
+    {
+      "book_code": "111213",
+      "title": "هندسه (۲)",
+      "grade": 11,
+      "edition": "1404-1405",
+      "bytes": 4597421,
+      "page_count": 80,
+      "original_sha256": "72ae4002274ac94ff5755375cad8e42b6cf4c452b61172d8e95232024a44d185",
+      "original_qpdf_check_exit_code": 3,
+      "normalized_bytes": 3821828,
+      "normalized_sha256": "e2eee0f3344c7d23d6ab4e94c2f2e29cf6c63ce1fbc28ca88d11b5703d498149",
+      "normalized_qpdf_check_exit_code": 0,
+      "text_identical": true,
+      "normalized_page_count": 80,
+      "status": "normalized_initial_privacy_screen_passed_pending_visual_review",
+      "privacy_review_status": "initial_automated_screen_passed_pending_visual_review"
+    },
+    {
+      "book_code": "111215",
+      "title": "شیمی (۲)",
+      "grade": 11,
+      "edition": "1404-1405",
+      "bytes": 5156038,
+      "page_count": 128,
+      "original_sha256": "0f8b479b470bebf2b97831762fd7c3a0e19004f099ac4900bb6dd9d63b2938e8",
+      "original_qpdf_check_exit_code": 3,
+      "normalized_bytes": 4135129,
+      "normalized_sha256": "6f6e0252d9517b5937447aaa962d8fdef36f8f79faa79ce62344e2713244a0bc0",
+      "normalized_qpdf_check_exit_code": 0,
+      "text_identical": true,
+      "normalized_page_count": 128,
+      "status": "normalized_initial_privacy_screen_passed_pending_visual_review",
+      "privacy_review_status": "initial_automated_screen_passed_pending_visual_review"
     }
   ]
 }
