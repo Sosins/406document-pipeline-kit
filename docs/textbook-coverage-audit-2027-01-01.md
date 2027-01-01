@@ -39,8 +39,18 @@ The following 16 textbook records were identified during a separate textbook inv
 - The inspected archive `دینی ۲.tar.xz` contains a PDF with book code **111205**, identified on its cover as the humanities-track edition.
 - It is not the mathematics/physics-track book and must not be used for the 1406 mathematics-track syllabus.
 - The target book is **دین و زندگی (۲), code 111204**. The official Growth portal has a page specifically for mathematics/physics, experimental sciences, technical/vocational and work/knowledge tracks: https://www.roshd.ir/11/دین-و-زندگی-2-پایه-یازدهم
-- A secondary-hosted PDF search result displays code 111204 and a 1405 printing, but it is not an issuing-authority download. It is not treated as an acquired official source.
-- The official textbook portal could not be retrieved through the tested secure client path. TLS verification was not bypassed. Do not publish a secondary copy as though it came from the official portal.
+- The correct PDF was subsequently downloaded directly from the official Growth page's HTTPS download endpoint. It is 19,331,131 bytes, 160 pages, SHA-256 `77d162328373f92f31fc3cb335685d075372259debd4a52bbca8d7c9ffa36641`; title page confirms code 111204 and tenth printing 1405.
+- **Publication is blocked by the book's own rights notice.** Page 4 states that material and moral rights belong to the Organization for Educational Research and Planning and that printing/electronic use, presentation on virtual platforms, copying and other uses are prohibited without permission from that organization. The maintainer's general approval is not a substitute for the rights-holder's permission. The PDF remains in a temporary acquisition staging area and is not mirrored publicly.
+- PDF integrity check returned qpdf exit 3 with linearization/hint-table/outline-offset warnings; no syntax/stream-encoding failure was reported. `pdfdetach` found zero embedded files; qpdf JSON shows an AcroForm dictionary with an empty fields array. Visual page-by-page review remains pending.
+- The official source link and acquisition fingerprint are recorded here for traceability. TLS verification was not bypassed.
+
+## Official acquisition record — Religion 2 code 111204
+
+- Official Growth page: https://www.roshd.ir/11/دین-و-زندگی-2-پایه-یازدهم
+- Download endpoint (official Growth host): https://www.roshd.ir/DesktopModules/Barrizon/LArticle/api/File/Get/b37ab10c-1671-447b-91c7-e7a52f4c3372?download=true
+- Verified title-page identity: grade 11, Mathematics/Physics, Experimental Sciences, Technical/Vocational and Work/Knowledge tracks; book code 111204; tenth printing 1405.
+- File fingerprint: 19,331,131 bytes; 160 pages; SHA-256 `77d162328373f92f31fc3cb335685d075372259debd4a52bbca8d7c9ffa36641`.
+- Rights status: `rights_holder_permission_required`; not eligible for public binary mirroring until permission is obtained.
 
 ## Publication gate and next work
 
