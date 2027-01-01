@@ -1,0 +1,153 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_id": "textbook-coverage-audit-2027-01-01",
+  "updated_on": "2027-01-01",
+  "repository": "Sosins/406document-pipeline-kit",
+  "purpose": "Public-safe coverage audit; does not mirror unverified files.",
+  "official_portal": "https://chap.sch.ir/",
+  "correct_grade11_religion2_growth_page": "https://www.roshd.ir/11/دین-و-زندگی-2-پایه-یازدهم",
+  "track_mismatch": {
+    "inspected_archive": "دینی ۲.tar.xz",
+    "contained_book_code": "111205",
+    "contained_track": "humanities",
+    "target_book_code": "111204",
+    "status": "blocked_wrong_track_source",
+    "note": "Secondary-hosted copy is not accepted as an official acquisition. Official portal TLS issue was not bypassed."
+  },
+  "candidates": [
+    {
+      "grade": 11,
+      "book_code": "111201",
+      "title_fa": "فارسی (۲)",
+      "observed_candidate_pages": 168,
+      "status": "not_mirrored_official_verification_pending",
+      "edition": "pending_official_verification"
+    },
+    {
+      "grade": 11,
+      "book_code": "111206",
+      "title_fa": "عربی (۲)",
+      "observed_candidate_pages": 112,
+      "status": "not_mirrored_official_verification_pending",
+      "edition": "pending_official_verification"
+    },
+    {
+      "grade": 11,
+      "book_code": "111209",
+      "title_fa": "فیزیک (۲)",
+      "observed_candidate_pages": 144,
+      "status": "older_edition_exists_current_edition_unverified",
+      "edition": "pending_official_verification"
+    },
+    {
+      "grade": 11,
+      "book_code": "111213",
+      "title_fa": "هندسه (۲)",
+      "observed_candidate_pages": 80,
+      "status": "older_edition_exists_current_edition_unverified",
+      "edition": "pending_official_verification"
+    },
+    {
+      "grade": 11,
+      "book_code": "111230",
+      "title_fa": "انگلیسی (۲)",
+      "observed_candidate_pages": 112,
+      "status": "not_mirrored_official_verification_pending",
+      "edition": "pending_official_verification"
+    },
+    {
+      "grade": 12,
+      "book_code": "112201",
+      "title_fa": "فارسی (۳)",
+      "observed_candidate_pages": 184,
+      "status": "not_mirrored_official_verification_pending",
+      "edition": "pending_official_verification"
+    },
+    {
+      "grade": 12,
+      "book_code": "112206",
+      "title_fa": "عربی (۳)",
+      "observed_candidate_pages": 80,
+      "status": "not_mirrored_official_verification_pending",
+      "edition": "pending_official_verification"
+    },
+    {
+      "grade": 12,
+      "book_code": "112204",
+      "title_fa": "دین و زندگی (۳)",
+      "observed_candidate_pages": 144,
+      "status": "not_mirrored_official_verification_pending",
+      "edition": "pending_official_verification"
+    },
+    {
+      "grade": 12,
+      "book_code": "112230",
+      "title_fa": "انگلیسی (۳)",
+      "observed_candidate_pages": 104,
+      "status": "not_mirrored_official_verification_pending",
+      "edition": "pending_official_verification"
+    },
+    {
+      "grade": 12,
+      "book_code": "112268",
+      "title_fa": "سلامت",
+      "observed_candidate_pages": 192,
+      "status": "not_mirrored_official_verification_pending",
+      "edition": "pending_official_verification"
+    },
+    {
+      "grade": 12,
+      "book_code": "112220",
+      "title_fa": "هویت اجتماعی",
+      "observed_candidate_pages": 104,
+      "status": "not_mirrored_official_verification_pending",
+      "edition": "pending_official_verification"
+    },
+    {
+      "grade": 12,
+      "book_code": "112214",
+      "title_fa": "حسابان (۲)",
+      "observed_candidate_pages": 152,
+      "status": "published_in_1405_1406_grade12_manifest",
+      "edition": "pending_official_verification"
+    },
+    {
+      "grade": 12,
+      "book_code": "112213",
+      "title_fa": "هندسه (۳)",
+      "observed_candidate_pages": 88,
+      "status": "published_in_1405_1406_grade12_manifest",
+      "edition": "pending_official_verification"
+    },
+    {
+      "grade": 12,
+      "book_code": "112215",
+      "title_fa": "ریاضیات گسسته",
+      "observed_candidate_pages": 94,
+      "status": "published_in_1405_1406_grade12_manifest",
+      "edition": "pending_official_verification"
+    },
+    {
+      "grade": 12,
+      "book_code": "112209",
+      "title_fa": "فیزیک (۳) رشته ریاضی",
+      "observed_candidate_pages": 176,
+      "status": "published_in_1405_1406_grade12_manifest",
+      "edition": "pending_official_verification"
+    },
+    {
+      "grade": 12,
+      "book_code": "112210",
+      "title_fa": "شیمی (۳)",
+      "observed_candidate_pages": 136,
+      "status": "published_in_1405_1406_grade12_manifest",
+      "edition": "pending_official_verification"
+    }
+  ],
+  "policy": {
+    "independent_official_acquisition_required": true,
+    "private_repository_binary_transfer_allowed": false,
+    "secondary_hosted_copy_counts_as_official": false,
+    "publish_only_after_rights_integrity_privacy_and_edition_checks": true
+  }
+}
