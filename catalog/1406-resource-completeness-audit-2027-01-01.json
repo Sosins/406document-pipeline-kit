@@ -1,0 +1,115 @@
+{
+  "schema_version": "1.0.0",
+  "audit_id": "1406-resource-completeness-2027-01-01",
+  "repository": "Sosins/406document-pipeline-kit",
+  "created_on": "2027-01-01",
+  "cohort": "1406",
+  "track": "mathematics-and-technical-sciences",
+  "public_textbook_pdf_count": 14,
+  "cohort_specialized_books": {
+    "grade10_academic_year": "1403-1404",
+    "count": 5,
+    "public_pdfs": 5,
+    "grade11_academic_year": "1404-1405",
+    "grade12_academic_year": "1405-1406"
+  },
+  "missing_general_textbooks": [
+    {
+      "grade": 11,
+      "book_code": "111201",
+      "title": "فارسی ۲",
+      "status": "official_source_url_pending"
+    },
+    {
+      "grade": 11,
+      "book_code": "111206",
+      "title": "عربی، زبان قرآن ۲",
+      "status": "official_source_url_pending"
+    },
+    {
+      "grade": 11,
+      "book_code": "111204",
+      "title": "دین و زندگی ۲",
+      "status": "official_official_pdf_acquired_but_not_mirrored_rights_permission_required",
+      "sha256": "77d162328373f92f31fc3cb335685d075372259debd4a52bbca8d7c9ffa36641",
+      "pages": 160
+    },
+    {
+      "grade": 11,
+      "book_code": "111230",
+      "title": "انگلیسی ۲",
+      "status": "official_source_url_pending"
+    },
+    {
+      "grade": 12,
+      "book_code": "112201",
+      "title": "فارسی ۳",
+      "status": "official_source_url_pending"
+    },
+    {
+      "grade": 12,
+      "book_code": "112206",
+      "title": "عربی، زبان قرآن ۳",
+      "status": "official_source_url_pending"
+    },
+    {
+      "grade": 12,
+      "book_code": "112204",
+      "title": "دین و زندگی ۳",
+      "status": "official_source_url_pending"
+    },
+    {
+      "grade": 12,
+      "book_code": "112230",
+      "title": "انگلیسی ۳",
+      "status": "official_source_url_pending"
+    },
+    {
+      "grade": 12,
+      "book_code": "112268",
+      "title": "سلامت و بهداشت",
+      "status": "official_source_url_pending"
+    },
+    {
+      "grade": 12,
+      "book_code": "112220",
+      "title": "علوم اجتماعی / هویت اجتماعی",
+      "status": "official_title_and_source_verification_pending"
+    }
+  ],
+  "newer_1405_1406_specialized_books_not_downloaded": [
+    "110211",
+    "110213",
+    "110209",
+    "110210",
+    "111214",
+    "111213",
+    "111215",
+    "111209",
+    "111210"
+  ],
+  "exam_archive": {
+    "total_records": 141,
+    "years": [
+      1402,
+      1403,
+      1404,
+      1405
+    ],
+    "entrance_exam_records": 21,
+    "final_exam_records": 120,
+    "status": "metadata_and_official_links_only; no binaries mirrored",
+    "final_exam_manifests": {
+      "khordad_1403_1404": 82,
+      "tir_1405": 38
+    }
+  },
+  "outstanding": [
+    "Resolve official direct URLs and acquire the ten missing general textbooks.",
+    "Verify official Sanjesh attachment links, final answer keys and missing sessions.",
+    "Verify Ministry final-exam subject attachments for all relevant sessions.",
+    "Complete manual visual review of existing and newly acquired PDFs.",
+    "Reconcile final official 1406 syllabus and academic-record regulations."
+  ],
+  "rights_note": "A public GitHub repository is publicly accessible regardless of the owner's personal-use intent. No binary is added where the file's own rights notice requires rights-holder permission."
+}
