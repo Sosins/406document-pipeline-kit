@@ -36,3 +36,6 @@ Code licensing and educational-content redistribution rights are separate matter
 ## Status
 
 The repository contains 14 published textbook PDFs for grades 10–12. The exam archive catalog records 47 locally acquired official resources (45 normalized PDFs and 2 listening-audio files) for the 1402 second session, 1403/1404 first and second sessions, and 1405 entrance exams and Khordad 1403/1404 plus Tir 1405 final exams. Exam binaries remain off-repository pending documented redistribution permission; manual visual review is also pending.
+## 1406 textbook coverage audit
+
+The coverage audit distinguishes files already mirrored from editions still requiring independent acquisition and verification. It also records the grade-11 Religion 2 track mismatch (humanities code 111205 versus target mathematics-track code 111204). See the [coverage audit](docs/textbook-coverage-audit-2027-01-01.md) and its [machine-readable catalog](catalog/textbook-coverage-audit-2027-01-01.json). These records are metadata only; they do not imply that pending binaries have been acquired or published. All new binaries must be independently acquired from official sources and pass edition, integrity, privacy and publication checks.
