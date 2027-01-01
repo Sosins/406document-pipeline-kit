@@ -79,7 +79,7 @@ For each year/session/group below, collect the mathematics-and-technical-science
 
 ### Historical completeness pass
 - Search the official Sanjesh archive for 1398–1402.
-- Search for every session held in 1403 and 1404, including the second session where applicable; the current register has not yet verified all second-session attachment URLs.
+- The 1403 and 1404 first and second sessions are now catalogued with direct official attachment URLs; verify whether final/corrected keys or errata were published separately.
 - Confirm the 1405 session structure from the official announcement.
 - Add the 1406 papers and keys after their official release.
 
@@ -125,8 +125,8 @@ Free access, an official download URL, or educational use does not by itself pro
 ## Current verification status
 
 - All 14 entrance-exam textbooks for the mathematics track (grades 10–12) are mirrored in the public repository with provenance and validation manifests.
-- 129 examination resources were independently acquired from official sources on 2027-01-01: 9 entrance-exam resources for 1403 first session, 1404 first session and 1405; and 120 final-exam resources for Khordad 1403/1404 and Tir 1405, grades 11 and 12.
-- The 129-resource catalog contains 127 PDFs and 2 English listening-audio files. All 127 PDFs were normalized; qpdf integrity checks passed, page counts and extracted-text hashes were preserved, and Info/XMP metadata was removed from normalized copies.
+- 135 examination resources were independently acquired from official sources on 2027-01-01: 15 entrance-exam resources for 1403/1404 first and second sessions and 1405; and 120 final-exam resources for Khordad 1403/1404 and Tir 1405, grades 11 and 12.
+- The 135-resource catalog contains 133 PDFs and 2 English listening-audio files. All 133 PDFs were normalized; qpdf integrity checks passed, page counts and extracted-text hashes were preserved, and Info/XMP metadata was removed from normalized copies.
 - Automated text screening found no email, mobile-number or candidate-identifier-label matches; no AcroForm fields were found. Two MathML formula attachments in the grade-12 chemistry question PDF were inspected.
 - Exam binaries are **not** mirrored publicly because redistribution permission for examination papers and answer keys has not yet been documented. Only neutral metadata and official source links are published.
-- Manual page-by-page visual review, image-only/OCR review, the 1403/1404 second entrance-exam sessions, and older historical years remain outstanding.
+- Manual page-by-page visual review, image-only/OCR review, final/corrected-key discovery, and older historical years 1398–1402 remain outstanding.

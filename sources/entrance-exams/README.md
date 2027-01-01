@@ -15,3 +15,6 @@ Use a matching manifest entry. If permission is unclear, keep only source metada
 ## Current catalog
 
 The verified official source pages and direct links for the 1403–1405 mathematics-track entrance-exam resources are recorded in [the discovery catalog](../../catalog/exam-archive-discovery-2027-01-01.json) and [the entrance-exam manifest](../../manifests/entrance-exams/entrance-exams-math-1403-1405.json). No exam binaries are mirrored until redistribution permission is documented.
+
+
+The official second-session pages for 1403 and 1404 have also been verified. Their direct resource URLs and integrity metadata are recorded in the [second-session manifest](../../manifests/entrance-exams/entrance-exams-math-1403-1404-second-sessions.json).

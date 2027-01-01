@@ -52,10 +52,12 @@
       ],
       "acquisition_method": "Locate the relevant examination announcement and its official public booklet/key attachments on the Sanjesh portal. Reject candidate-specific scans or files containing names, candidate numbers, barcodes, or individualized identifiers.",
       "publication_status": "metadata_and_official_links_only_pending_documented_redistribution_permission_and_manual_visual_review",
-      "notes": "On 2027-01-01, nine mathematics-track resources (math question booklet, physics/chemistry booklet, and initial answer key for each of 1403 first session, 1404 first session, and 1405) were downloaded independently and validated locally. Public binary mirroring remains blocked pending documented redistribution permission. Second sessions for 1403/1404 and older historical years remain to be discovered.",
+      "notes": "A further six resources were independently downloaded for the 1403 and 1404 second sessions (mathematics booklet, physics/chemistry booklet, and initial answer key for each year). This supplements the first-session/annual sets. All six PDFs were normalized, qpdf-checked, page/text-preservation checked, and metadata-scrubbed. Public binary mirroring remains pending documented redistribution permission and manual visual review.",
       "verified_official_pages": [
         "https://www.sanjesh.org/fa-IR/sanjesh/4936/news/view/14591/11277/Staging",
+        "https://www.sanjesh.org/fa-IR/sanjesh/4936/news/view/14591/11436/Staging",
         "https://www.sanjesh.org/fa-IR/sanjesh/4936/news/view/14591/11941/Staging",
+        "https://www.sanjesh.org/fa-IR/sanjesh/4936/news/view/14591/13062/Staging",
         "https://www.sanjesh.org/fa-IR/sanjesh/4936/news/view/14591/13759/Staging"
       ]
     },

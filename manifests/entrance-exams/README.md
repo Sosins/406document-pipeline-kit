@@ -5,3 +5,6 @@ Place entrance-exam manifest JSON files here. Suggested filename: `entrance-exam
 ## Current discovery manifest
 
 See [entrance-exams-math-1403-1405.json](entrance-exams-math-1403-1405.json) for nine independently acquired official resources and their direct source links, hashes, and validation metadata. Binary mirroring remains pending documented redistribution permission.
+
+
+See [entrance-exams-math-1403-1404-second-sessions.json](entrance-exams-math-1403-1404-second-sessions.json) for six official second-session resources from 1403 and 1404. The combined [entrance-exams-math-1403-1405.json](entrance-exams-math-1403-1405.json) manifest now includes all 15 entrance-exam resources catalogued to date.
