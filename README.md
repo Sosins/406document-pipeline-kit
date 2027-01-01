@@ -52,3 +52,8 @@ See the [comprehensive 1406 resource completeness audit](docs/1406-resource-comp
 ## General textbook official-page discovery
 
 Official landing pages have now been identified for the ten general textbooks in the 1406 mathematics-track academic-record scope. Nine direct PDF attachment URLs and cohort printings remain unverified; see the [official landing-page discovery report](docs/1406-general-textbook-official-page-discovery-2027-01-01.md) and [machine-readable catalog](catalog/1406-general-textbook-official-page-discovery-2027-01-01.json). The discovery does not authorize mirroring; each binary still requires independent edition, integrity, privacy, and rights checks.
+
+
+## Official PDF acquisition — general textbooks
+
+Eight of the ten general textbooks now have verified official Growth PDF attachment URLs, cover-page book-code/grade checks, 1405 printing statements, page counts and SHA-256 fingerprints. The files remain in personal staging and are **not mirrored** because their printed rights notices require permission. Grade 11 Arabic 2 (111206) remains without an attachment on its official Growth page. See the [acquisition audit](docs/1406-general-textbook-official-pdf-acquisition-2027-01-01.md) and [machine-readable catalog](catalog/1406-general-textbook-official-page-discovery-2027-01-01.json).
