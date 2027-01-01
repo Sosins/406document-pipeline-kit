@@ -45,16 +45,20 @@
       "book_code": "111201",
       "title_fa": "فارسی (۲)",
       "observed_candidate_pages": 168,
-      "status": "not_mirrored_official_verification_pending",
-      "edition": "pending_official_verification"
+      "status": "official_pdf_acquired_fingerprinted_personal_staging_only_public_mirror_blocked_pending_rights_permission",
+      "edition": "1405 printing as recorded in acquisition register",
+      "public_binary_status": "not_published_permission_required",
+      "acquisition_register": "catalog/1406-general-textbook-acquisition-status-2027-01-01.json"
     },
     {
       "grade": 11,
       "book_code": "111206",
       "title_fa": "عربی (۲)",
       "observed_candidate_pages": 112,
-      "status": "not_mirrored_official_verification_pending",
-      "edition": "pending_official_verification"
+      "status": "official_pdf_acquired_fingerprinted_personal_staging_only_public_mirror_blocked_pending_rights_permission",
+      "edition": "1405 printing as recorded in acquisition register",
+      "public_binary_status": "not_published_permission_required",
+      "acquisition_register": "catalog/1406-general-textbook-acquisition-status-2027-01-01.json"
     },
     {
       "grade": 11,
@@ -77,56 +81,70 @@
       "book_code": "111230",
       "title_fa": "انگلیسی (۲)",
       "observed_candidate_pages": 112,
-      "status": "not_mirrored_official_verification_pending",
-      "edition": "pending_official_verification"
+      "status": "official_pdf_acquired_fingerprinted_personal_staging_only_public_mirror_blocked_pending_rights_permission",
+      "edition": "1405 printing as recorded in acquisition register",
+      "public_binary_status": "not_published_permission_required",
+      "acquisition_register": "catalog/1406-general-textbook-acquisition-status-2027-01-01.json"
     },
     {
       "grade": 12,
       "book_code": "112201",
       "title_fa": "فارسی (۳)",
       "observed_candidate_pages": 184,
-      "status": "not_mirrored_official_verification_pending",
-      "edition": "pending_official_verification"
+      "status": "official_pdf_acquired_fingerprinted_personal_staging_only_public_mirror_blocked_pending_rights_permission",
+      "edition": "1405 printing as recorded in acquisition register",
+      "public_binary_status": "not_published_permission_required",
+      "acquisition_register": "catalog/1406-general-textbook-acquisition-status-2027-01-01.json"
     },
     {
       "grade": 12,
       "book_code": "112206",
       "title_fa": "عربی (۳)",
       "observed_candidate_pages": 80,
-      "status": "not_mirrored_official_verification_pending",
-      "edition": "pending_official_verification"
+      "status": "official_pdf_acquired_fingerprinted_personal_staging_only_public_mirror_blocked_pending_rights_permission",
+      "edition": "1405 printing as recorded in acquisition register",
+      "public_binary_status": "not_published_permission_required",
+      "acquisition_register": "catalog/1406-general-textbook-acquisition-status-2027-01-01.json"
     },
     {
       "grade": 12,
       "book_code": "112204",
       "title_fa": "دین و زندگی (۳)",
       "observed_candidate_pages": 144,
-      "status": "not_mirrored_official_verification_pending",
-      "edition": "pending_official_verification"
+      "status": "official_pdf_acquired_fingerprinted_personal_staging_only_public_mirror_blocked_pending_rights_permission",
+      "edition": "1405 printing as recorded in acquisition register",
+      "public_binary_status": "not_published_permission_required",
+      "acquisition_register": "catalog/1406-general-textbook-acquisition-status-2027-01-01.json"
     },
     {
       "grade": 12,
       "book_code": "112230",
       "title_fa": "انگلیسی (۳)",
       "observed_candidate_pages": 104,
-      "status": "not_mirrored_official_verification_pending",
-      "edition": "pending_official_verification"
+      "status": "official_pdf_acquired_fingerprinted_personal_staging_only_public_mirror_blocked_pending_rights_permission",
+      "edition": "1405 printing as recorded in acquisition register",
+      "public_binary_status": "not_published_permission_required",
+      "acquisition_register": "catalog/1406-general-textbook-acquisition-status-2027-01-01.json"
     },
     {
       "grade": 12,
       "book_code": "112268",
       "title_fa": "سلامت",
       "observed_candidate_pages": 192,
-      "status": "not_mirrored_official_verification_pending",
-      "edition": "pending_official_verification"
+      "status": "official_pdf_acquired_fingerprinted_personal_staging_only_public_mirror_blocked_pending_rights_permission",
+      "edition": "1405 printing as recorded in acquisition register",
+      "public_binary_status": "not_published_permission_required",
+      "acquisition_register": "catalog/1406-general-textbook-acquisition-status-2027-01-01.json"
     },
     {
       "grade": 12,
       "book_code": "112220",
       "title_fa": "هویت اجتماعی",
       "observed_candidate_pages": 104,
-      "status": "not_mirrored_official_verification_pending",
-      "edition": "pending_official_verification"
+      "status": "official_pdf_acquired_fingerprinted_personal_staging_only_public_mirror_blocked_pending_rights_permission",
+      "edition": "1405 printing as recorded in acquisition register",
+      "public_binary_status": "not_published_permission_required",
+      "acquisition_register": "catalog/1406-general-textbook-acquisition-status-2027-01-01.json"
     },
     {
       "grade": 12,
@@ -173,17 +191,28 @@
       "book_code": "111204",
       "title_fa": "دین و زندگی (۲)",
       "observed_candidate_pages": 160,
-      "edition": "1405 tenth printing",
-      "status": "official_copy_acquired_staging_not_public_due_rights_restriction",
+      "edition": "tenth printing 1405",
+      "status": "official_pdf_acquired_fingerprinted_personal_staging_only_public_mirror_blocked_pending_rights_permission",
       "official_source_url": "https://www.roshd.ir/DesktopModules/Barrizon/LArticle/api/File/Get/b37ab10c-1671-447b-91c7-e7a52f4c3372?download=true",
       "sha256": "77d162328373f92f31fc3cb335685d075372259debd4a52bbca8d7c9ffa36641",
-      "bytes": 19331131
+      "bytes": 19331131,
+      "public_binary_status": "not_published_permission_required",
+      "acquisition_register": "catalog/1406-general-textbook-acquisition-status-2027-01-01.json"
     }
   ],
   "policy": {
     "independent_official_acquisition_required": true,
     "private_repository_binary_transfer_allowed": false,
     "secondary_hosted_copy_counts_as_official": false,
-    "publish_only_after_rights_integrity_privacy_and_edition_checks": true
+    "publish_only_after_rights_integrity_privacy_and_edition_checks": true,
+    "official_acquisition_status_register": "catalog/1406-general-textbook-acquisition-status-2027-01-01.json",
+    "general_textbook_publication_block": "rights_holder_permission_required"
+  },
+  "general_textbook_acquisition_register": "catalog/1406-general-textbook-acquisition-status-2027-01-01.json",
+  "general_textbook_acquisition_summary": {
+    "books_in_scope": 10,
+    "official_pdfs_acquired_and_fingerprinted": 10,
+    "public_pdf_mirrors": 0,
+    "rights_permission_required": 10
   }
 }
