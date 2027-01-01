@@ -52,7 +52,20 @@
       "normalized_sha256": "cc6a5f7c1afc2a90db4796d299ebbd6630d46d20a0dae30f1d49e5ff876cfeba",
       "normalized_qpdf_check_exit_code": 0,
       "normalized_text_identical": true,
-      "normalized_page_count": 176
+      "normalized_page_count": 176,
+      "privacy_review_status": "initial_automated_screen_passed_pending_visual_review",
+      "privacy_review_checks": [
+        "qpdf JSON object scan: no embedded file objects found",
+        "pdfdetach: no embedded attachments",
+        "pdftk dump_data_fields: no form fields",
+        "annotation scan: only Link annotations",
+        "document info metadata inspected; no individual-specific author/creator metadata found",
+        "text extraction screened for email/mobile/10-digit identifiers; detected numeric matches were reviewed as textbook content or publication/contact metadata, not learner records"
+      ],
+      "privacy_review_limitations": [
+        "No complete page-by-page human visual review performed",
+        "Automated text-pattern screening is not a guarantee against all hidden or image-only personal data"
+      ]
     },
     {
       "book_code": "110213",
@@ -71,7 +84,20 @@
       "normalized_sha256": "ca0a9e30e7170184285f56a2c19fd759ff5b544ed82543920d38af0db2b7735d",
       "normalized_qpdf_check_exit_code": 0,
       "normalized_text_identical": true,
-      "normalized_page_count": 96
+      "normalized_page_count": 96,
+      "privacy_review_status": "initial_automated_screen_passed_pending_visual_review",
+      "privacy_review_checks": [
+        "qpdf JSON object scan: no embedded file objects found",
+        "pdfdetach: no embedded attachments",
+        "pdftk dump_data_fields: no form fields",
+        "annotation scan: only Link annotations",
+        "document info metadata inspected; no individual-specific author/creator metadata found",
+        "text extraction screened for email/mobile/10-digit identifiers; detected numeric matches were reviewed as textbook content or publication/contact metadata, not learner records"
+      ],
+      "privacy_review_limitations": [
+        "No complete page-by-page human visual review performed",
+        "Automated text-pattern screening is not a guarantee against all hidden or image-only personal data"
+      ]
     },
     {
       "book_code": "110209",
@@ -90,7 +116,20 @@
       "normalized_sha256": "d69b630cf1453124f0a0e99eb11406978c5ba651aa2850eacb6269a4e518d49e",
       "normalized_qpdf_check_exit_code": 0,
       "normalized_text_identical": true,
-      "normalized_page_count": 160
+      "normalized_page_count": 160,
+      "privacy_review_status": "initial_automated_screen_passed_pending_visual_review",
+      "privacy_review_checks": [
+        "qpdf JSON object scan: no embedded file objects found",
+        "pdfdetach: no embedded attachments",
+        "pdftk dump_data_fields: no form fields",
+        "annotation scan: only Link annotations",
+        "document info metadata inspected; no individual-specific author/creator metadata found",
+        "text extraction screened for email/mobile/10-digit identifiers; detected numeric matches were reviewed as textbook content or publication/contact metadata, not learner records"
+      ],
+      "privacy_review_limitations": [
+        "No complete page-by-page human visual review performed",
+        "Automated text-pattern screening is not a guarantee against all hidden or image-only personal data"
+      ]
     },
     {
       "book_code": "110210",
@@ -109,7 +148,20 @@
       "normalized_sha256": "def3e91faa8f4faf13232a798a29427bcdbda4c7da8f8f48d69e753050978f40",
       "normalized_qpdf_check_exit_code": 0,
       "normalized_text_identical": true,
-      "normalized_page_count": 136
+      "normalized_page_count": 136,
+      "privacy_review_status": "initial_automated_screen_passed_pending_visual_review",
+      "privacy_review_checks": [
+        "qpdf JSON object scan: no embedded file objects found",
+        "pdfdetach: no embedded attachments",
+        "pdftk dump_data_fields: no form fields",
+        "annotation scan: only Link annotations",
+        "document info metadata inspected; no individual-specific author/creator metadata found",
+        "text extraction screened for email/mobile/10-digit identifiers; detected numeric matches were reviewed as textbook content or publication/contact metadata, not learner records"
+      ],
+      "privacy_review_limitations": [
+        "No complete page-by-page human visual review performed",
+        "Automated text-pattern screening is not a guarantee against all hidden or image-only personal data"
+      ]
     },
     {
       "book_code": "111214",
@@ -128,7 +180,20 @@
       "normalized_sha256": "4cf8cd26aabfc7ffcecbef0643eff0eb0f65807930a1e61c2614357ff7fc5e3d",
       "normalized_qpdf_check_exit_code": 0,
       "normalized_text_identical": true,
-      "normalized_page_count": 160
+      "normalized_page_count": 160,
+      "privacy_review_status": "initial_automated_screen_passed_pending_visual_review",
+      "privacy_review_checks": [
+        "qpdf JSON object scan: no embedded file objects found",
+        "pdfdetach: no embedded attachments",
+        "pdftk dump_data_fields: no form fields",
+        "annotation scan: only Link annotations",
+        "document info metadata inspected; no individual-specific author/creator metadata found",
+        "text extraction screened for email/mobile/10-digit identifiers; detected numeric matches were reviewed as textbook content or publication/contact metadata, not learner records"
+      ],
+      "privacy_review_limitations": [
+        "No complete page-by-page human visual review performed",
+        "Automated text-pattern screening is not a guarantee against all hidden or image-only personal data"
+      ]
     },
     {
       "book_code": "111213",
@@ -178,6 +243,7 @@
     "A successful HTTP response or a public official download does not by itself establish permission to redistribute; the rights basis recorded above is the project maintainer's confirmation.",
     "Only publish files after checking PDF integrity, page count, embedded files, form fields, annotations, metadata, hidden text, and privacy.",
     "The 110211 file was downloaded independently from the official 1403-1404 URL to local staging. Its SHA-256 and page count were recorded; qpdf returned exit code 3, so it remains pending validation.",
-    "Five of nine cohort-specific PDFs were independently downloaded from their official direct URLs to laptop staging. Original files returned qpdf exit code 3 due to linearization/hint-table warnings. qpdf --linearize produced separate normalized copies that passed qpdf --check (exit 0); page counts and extracted text hashes were identical. Privacy review remains pending. Four grade-11 files are awaiting user approval for a separate download command."
+    "Five of nine cohort-specific PDFs were independently downloaded from their official direct URLs to laptop staging. Original files returned qpdf exit code 3 due to linearization/hint-table warnings. qpdf --linearize produced separate normalized copies that passed qpdf --check (exit 0); page counts and extracted text hashes were identical. Privacy review remains pending. Four grade-11 files are awaiting user approval for a separate download command.",
+    "Initial automated privacy screen passed for five normalized PDFs: no embedded attachments, no form fields, only Link annotations, no individual-specific document metadata identified. Email/mobile/10-digit pattern matches were reviewed as textbook content or publisher imprint data. Page-by-page visual review remains pending."
   ]
 }
