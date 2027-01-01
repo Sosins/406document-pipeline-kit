@@ -68,6 +68,10 @@
         "https://azmoon.medu.gov.ir/"
       ],
       "known_discovery_paths": [
+        "https://azmoon.medu.gov.ir/fa/news/آزمونهای-نهایی-خرداد-ماه-1403-پایه-یازدهم",
+        "https://azmoon.medu.gov.ir/fa/news/آزمونهای-نهایی-خرداد-ماه-1403-پایه-دوازدهم",
+        "https://azmoon.medu.gov.ir/fa/news/نهایی-پایه-11",
+        "https://azmoon.medu.gov.ir/fa/news/نهایی-پایه-12",
         "https://azmoon.medu.gov.ir/fa/node/512704",
         "https://azmoon.medu.gov.ir/fa/node/512709"
       ],
@@ -82,7 +86,15 @@
       ],
       "acquisition_method": "Verify that the page and attachment are currently accessible and issued by the Ministry; download the public version and inspect the exact file before cataloging or publication.",
       "publication_status": "metadata_and_official_links_only_pending_documented_redistribution_permission_and_manual_visual_review",
-      "notes": "On 2027-01-01, 38 official resources (questions, scoring guides, English listening audio and transcripts) were downloaded independently for 6 grade-11 and 11 grade-12 mathematics-track subjects from the 1405 Tir nationwide final-exam pages. All 45 PDFs across the combined exam acquisition were normalized and passed qpdf checks. Public binary mirroring remains blocked pending documented redistribution permission. 1403/1404 final-exam archives remain to be discovered."
+      "notes": "A further 82 official resources were downloaded for Khordad 1403 and 1404: grade 11 (1403: 24 files; 1404: 14 files) and grade 12 (1403: 21 files; 1404: 23 files). These supplement 38 1405 Tir resources. All 82 historical PDFs were normalized, qpdf-checked, page/text-preservation checked, and metadata-scrubbed. Public binary mirroring remains pending documented redistribution permission and manual visual review.",
+      "verified_official_pages": [
+        "https://azmoon.medu.gov.ir/fa/news/آزمونهای-نهایی-خرداد-ماه-1403-پایه-یازدهم",
+        "https://azmoon.medu.gov.ir/fa/news/آزمونهای-نهایی-خرداد-ماه-1403-پایه-دوازدهم",
+        "https://azmoon.medu.gov.ir/fa/news/نهایی-پایه-11",
+        "https://azmoon.medu.gov.ir/fa/news/نهایی-پایه-12",
+        "https://azmoon.medu.gov.ir/fa/node/512704",
+        "https://azmoon.medu.gov.ir/fa/node/512709"
+      ]
     }
   ],
   "resource_record_required_fields": [

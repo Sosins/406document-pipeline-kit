@@ -8,7 +8,7 @@ A total of **47 official resources** were independently acquired from issuing-au
 - **38 final-exam resources:** question papers and scoring guides for 6 grade-11 and 11 grade-12 mathematics-track subjects in the 1405 Tir national examination, plus English listening audio and transcripts.
 - Total original acquisition size: **68,755,469 bytes**.
 
-The official announcement pages and direct attachment URLs are recorded in [the combined catalog](../catalog/exam-archive-discovery-2027-01-01.json), with separate [entrance-exam](../manifests/entrance-exams/entrance-exams-math-1403-1405.json) and [final-exam](../manifests/final-exams/final-exams-math-track-1405-tir.json) manifests.
+The official announcement pages and direct attachment URLs are recorded in [the combined catalog](../catalog/exam-archive-discovery-2027-01-01.json), with separate [entrance-exam](../manifests/entrance-exams/entrance-exams-math-1403-1405.json), [1403/1404 final-exam](../manifests/final-exams/final-exams-math-track-1403-1404-khordad.json), and [1405 final-exam](../manifests/final-exams/final-exams-math-track-1405-tir.json) manifests.
 
 ## Automated integrity and privacy checks
 
@@ -28,8 +28,12 @@ The resources are publicly accessible on official issuing-authority portals. **T
 - Sanjesh 1403 first session: https://www.sanjesh.org/fa-IR/sanjesh/4936/news/view/14591/11277/Staging
 - Sanjesh 1404 first session: https://www.sanjesh.org/fa-IR/sanjesh/4936/news/view/14591/11941/Staging
 - Sanjesh 1405: https://www.sanjesh.org/fa-IR/sanjesh/4936/news/view/14591/13759/Staging
-- Ministry 1405 grade 11 final exams: https://azmoon.medu.gov.ir/fa/node/512704
-- Ministry 1405 grade 12 final exams: https://azmoon.medu.gov.ir/fa/node/512709
+- Ministry 1403 Khordad grade 11 final exams: https://azmoon.medu.gov.ir/fa/news/آزمونهای-نهایی-خرداد-ماه-1403-پایه-یازدهم
+- Ministry 1403 Khordad grade 12 final exams: https://azmoon.medu.gov.ir/fa/news/آزمونهای-نهایی-خرداد-ماه-1403-پایه-دوازدهم
+- Ministry 1404 Khordad grade 11 final exams: https://azmoon.medu.gov.ir/fa/news/نهایی-پایه-11
+- Ministry 1404 Khordad grade 12 final exams: https://azmoon.medu.gov.ir/fa/news/نهایی-پایه-12
+- Ministry 1405 Tir grade 11 final exams: https://azmoon.medu.gov.ir/fa/node/512704
+- Ministry 1405 Tir grade 12 final exams: https://azmoon.medu.gov.ir/fa/node/512709
 
 ## Remaining work
 
