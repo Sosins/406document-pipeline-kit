@@ -1,0 +1,120 @@
+{
+  "schema_version": "1.0.0",
+  "manifest_id": "entrance-exams-math-1402-second-session",
+  "created_on": "2027-01-01",
+  "resource_count": 3,
+  "rights_status": "redistribution_permission_not_established; metadata and official links only",
+  "resources": [
+    {
+      "resource_id": "entrance-1402-second-001",
+      "source_id": "sanjesh",
+      "issuing_authority": "سازمان سنجش آموزش کشور",
+      "title": "دفترچه سؤالات ریاضی گروه علوم ریاضی و فنی — نوبت دوم ۱۴۰۲",
+      "exam_year": 1402,
+      "exam_session": "second_session",
+      "exam_group": "علوم ریاضی و فنی",
+      "resource_type": "math_question",
+      "official_page_url": "https://www.sanjesh.org/fa-IR/sanjesh/4936/news/view/14591/10633/Staging",
+      "official_download_url": "http://www8.sanjesh.org/download/1402/sar/qtir/riazi/121-A.pdf",
+      "retrieved_at_utc": "2027-01-01T08:12:34.421018+00:00",
+      "file_name": "1402_second_session_math_question.pdf",
+      "mime_type": "application/pdf",
+      "original_size_bytes": 398667,
+      "original_sha256": "a389238c476c7be67a0c512c79c161c90d45902462a6f481effd6a1b9b1349c0",
+      "integrity_review": {
+        "original_qpdf_exit_code": 3,
+        "normalized_qpdf_check_exit_code": 0,
+        "page_count": 8,
+        "pages_preserved": true,
+        "extracted_text_sha256_preserved": true,
+        "normalized_size_bytes": 382128,
+        "normalized_sha256": "af82ec81d6e85b3880839b01f3e6861c969a014b4db9212232f85cc34dc35982"
+      },
+      "privacy_review": {
+        "email_regex_hits": 0,
+        "mobile_regex_hits": 0,
+        "candidate_identifier_label_hits": 0,
+        "acroform_fields": 0,
+        "embedded_attachments": 0,
+        "normalized_metadata_removed": true,
+        "manual_visual_review": "pending"
+      },
+      "redistribution_permission": "not_established",
+      "publication_status": "metadata_and_official_link_only_pending_redistribution_permission_and_visual_review"
+    },
+    {
+      "resource_id": "entrance-1402-second-002",
+      "source_id": "sanjesh",
+      "issuing_authority": "سازمان سنجش آموزش کشور",
+      "title": "دفترچه سؤالات فیزیک و شیمی گروه علوم ریاضی و فنی — نوبت دوم ۱۴۰۲",
+      "exam_year": 1402,
+      "exam_session": "second_session",
+      "exam_group": "علوم ریاضی و فنی",
+      "resource_type": "physics_chemistry_question",
+      "official_page_url": "https://www.sanjesh.org/fa-IR/sanjesh/4936/news/view/14591/10633/Staging",
+      "official_download_url": "http://www8.sanjesh.org/download/1402/sar/qtir/riazi/122-A.pdf",
+      "retrieved_at_utc": "2027-01-01T08:12:36.091700+00:00",
+      "file_name": "1402_second_session_physics_chemistry_question.pdf",
+      "mime_type": "application/pdf",
+      "original_size_bytes": 644525,
+      "original_sha256": "d8e38626b5f3281c1e761ad453492756042261feea97e4774275f81255072c5f",
+      "integrity_review": {
+        "original_qpdf_exit_code": 3,
+        "normalized_qpdf_check_exit_code": 0,
+        "page_count": 16,
+        "pages_preserved": true,
+        "extracted_text_sha256_preserved": true,
+        "normalized_size_bytes": 620497,
+        "normalized_sha256": "527e85b74707b1bc36f3f76b76736f0835475dc2b4a3978bddd8aba81966e607"
+      },
+      "privacy_review": {
+        "email_regex_hits": 0,
+        "mobile_regex_hits": 0,
+        "candidate_identifier_label_hits": 0,
+        "acroform_fields": 0,
+        "embedded_attachments": 0,
+        "normalized_metadata_removed": true,
+        "manual_visual_review": "pending"
+      },
+      "redistribution_permission": "not_established",
+      "publication_status": "metadata_and_official_link_only_pending_redistribution_permission_and_visual_review"
+    },
+    {
+      "resource_id": "entrance-1402-second-003",
+      "source_id": "sanjesh",
+      "issuing_authority": "سازمان سنجش آموزش کشور",
+      "title": "کلید اولیه گروه علوم ریاضی و فنی — نوبت دوم ۱۴۰۲",
+      "exam_year": 1402,
+      "exam_session": "second_session",
+      "exam_group": "علوم ریاضی و فنی",
+      "resource_type": "initial_answer_key",
+      "official_page_url": "https://www.sanjesh.org/fa-IR/sanjesh/4936/news/view/14591/10633/Staging",
+      "official_download_url": "http://www8.sanjesh.org/download/1402/sar/keys/Riazi.pdf",
+      "retrieved_at_utc": "2027-01-01T08:12:36.831519+00:00",
+      "file_name": "1402_second_session_initial_answer_key.pdf",
+      "mime_type": "application/pdf",
+      "original_size_bytes": 149766,
+      "original_sha256": "0927898c624acbeba88b454cce33479846904e36a48e58d810aedae5bbcb7dd0",
+      "integrity_review": {
+        "original_qpdf_exit_code": 0,
+        "normalized_qpdf_check_exit_code": 0,
+        "page_count": 1,
+        "pages_preserved": true,
+        "extracted_text_sha256_preserved": true,
+        "normalized_size_bytes": 148207,
+        "normalized_sha256": "a38b1df3f724ea1bb375a94539bcdbd4aca4540ab3c7ced127519fa66a7025aa"
+      },
+      "privacy_review": {
+        "email_regex_hits": 0,
+        "mobile_regex_hits": 0,
+        "candidate_identifier_label_hits": 0,
+        "acroform_fields": 0,
+        "embedded_attachments": 0,
+        "normalized_metadata_removed": true,
+        "manual_visual_review": "pending"
+      },
+      "redistribution_permission": "not_established",
+      "publication_status": "metadata_and_official_link_only_pending_redistribution_permission_and_visual_review"
+    }
+  ]
+}

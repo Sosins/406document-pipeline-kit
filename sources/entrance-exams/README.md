@@ -18,3 +18,6 @@ The verified official source pages and direct links for the 1403–1405 mathemat
 
 
 The official second-session pages for 1403 and 1404 have also been verified. Their direct resource URLs and integrity metadata are recorded in the [second-session manifest](../../manifests/entrance-exams/entrance-exams-math-1403-1404-second-sessions.json).
+
+
+The 1402 second-session official Sanjesh announcement is https://www.sanjesh.org/fa-IR/sanjesh/4936/news/view/14591/10633/Staging. Its three mathematics-track resources are catalogued in the [1402 second-session manifest](../../manifests/entrance-exams/entrance-exams-math-1402-second-session.json).

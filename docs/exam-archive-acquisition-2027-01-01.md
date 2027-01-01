@@ -2,18 +2,18 @@
 
 ## Scope and result
 
-A total of **135 official resources** were independently acquired from issuing-authority pages on the maintainer's laptop:
+A total of **138 official resources** were independently acquired from issuing-authority pages on the maintainer's laptop:
 
 - **15 entrance-exam resources:** mathematics, physics/chemistry question booklets and initial answer keys for both first and second sessions of 1403 and 1404, plus the 1405 annual examination.
 - **120 final-exam resources:** question papers and scoring guides for 6 grade-11 and 11 grade-12 mathematics-track subjects in the 1405 Tir national examination, plus English listening audio and transcripts.
-- Total original acquisition size: **193,938,116 bytes**.
+- Total original acquisition size: **195,131,074 bytes**.
 
 The official announcement pages and direct attachment URLs are recorded in [the combined catalog](../catalog/exam-archive-discovery-2027-01-01.json), with separate [entrance-exam](../manifests/entrance-exams/entrance-exams-math-1403-1405.json), [1403/1404 final-exam](../manifests/final-exams/final-exams-math-track-1403-1404-khordad.json), and [1405 final-exam](../manifests/final-exams/final-exams-math-track-1405-tir.json) manifests.
 
 ## Automated integrity and privacy checks
 
-- 133 of 133 PDFs passed qpdf integrity checks after normalization.
-- Page counts and extracted-text SHA-256 values were preserved for all 133 normalized PDFs.
+- 136 of 136 PDFs passed qpdf integrity checks after normalization.
+- Page counts and extracted-text SHA-256 values were preserved for all 136 normalized PDFs.
 - Document Info and XMP metadata were removed from normalized copies; the source originals remain on the maintainer's device.
 - No AcroForm fields were found. No email, mobile-number or candidate-identifier label matches were found in extracted PDF text.
 - Two embedded XML files in the grade-12 chemistry question paper were inspected and identified as MathML formula markup.

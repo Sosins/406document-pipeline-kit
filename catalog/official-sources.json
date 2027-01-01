@@ -52,8 +52,9 @@
       ],
       "acquisition_method": "Locate the relevant examination announcement and its official public booklet/key attachments on the Sanjesh portal. Reject candidate-specific scans or files containing names, candidate numbers, barcodes, or individualized identifiers.",
       "publication_status": "metadata_and_official_links_only_pending_documented_redistribution_permission_and_manual_visual_review",
-      "notes": "A further six resources were independently downloaded for the 1403 and 1404 second sessions (mathematics booklet, physics/chemistry booklet, and initial answer key for each year). This supplements the first-session/annual sets. All six PDFs were normalized, qpdf-checked, page/text-preservation checked, and metadata-scrubbed. Public binary mirroring remains pending documented redistribution permission and manual visual review.",
+      "notes": "Three official second-session resources for 1402 (math booklet, physics/chemistry booklet, initial key) were added from Sanjesh page 10633. Combined entrance-exam catalog now includes 18 resources: 1402 second session, 1403/1404 first and second sessions, and 1405. Public binary mirroring remains pending documented redistribution permission.",
       "verified_official_pages": [
+        "https://www.sanjesh.org/fa-IR/sanjesh/4936/news/view/14591/10633/Staging",
         "https://www.sanjesh.org/fa-IR/sanjesh/4936/news/view/14591/11277/Staging",
         "https://www.sanjesh.org/fa-IR/sanjesh/4936/news/view/14591/11436/Staging",
         "https://www.sanjesh.org/fa-IR/sanjesh/4936/news/view/14591/11941/Staging",

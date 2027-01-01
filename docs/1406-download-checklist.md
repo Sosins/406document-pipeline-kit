@@ -70,16 +70,22 @@ For each year/session/group below, collect the mathematics-and-technical-science
 - Keep session and publication-date metadata separate.
 
 ### Priority downloads already identified in the source register
+- 1402 — second session — mathematics and technical sciences.
+  Official announcement: https://www.sanjesh.org/fa-IR/sanjesh/4936/news/view/14591/10633/Staging
 - 1403 — first session — mathematics and technical sciences.
   Official announcement: https://www.sanjesh.org/fa-IR/sanjesh/4936/news/view/14591/11277/Staging
+- 1403 — second session — mathematics and technical sciences.
+  Official announcement: https://www.sanjesh.org/fa-IR/sanjesh/4936/news/view/14591/11436/Staging
 - 1404 — first session — mathematics and technical sciences.
   Official announcement: https://www.sanjesh.org/fa-IR/sanjesh/4936/news/view/14591/11941/Staging
+- 1404 — second session — mathematics and technical sciences.
+  Official announcement: https://www.sanjesh.org/fa-IR/sanjesh/4936/news/view/14591/13062/Staging
 - 1405 — national entrance examination — mathematics and technical sciences.
   Official announcement: https://www.sanjesh.org/fa-IR/sanjesh/4936/news/view/14591/13759/Staging
 
 ### Historical completeness pass
 - Search the official Sanjesh archive for 1398–1402.
-- The 1403 and 1404 first and second sessions are now catalogued with direct official attachment URLs; verify whether final/corrected keys or errata were published separately.
+- The 1402 second session and the 1403/1404 first and second sessions are now catalogued with direct official attachment URLs; the 1402 first session and final/corrected keys or errata still require discovery.
 - Confirm the 1405 session structure from the official announcement.
 - Add the 1406 papers and keys after their official release.
 
@@ -125,8 +131,8 @@ Free access, an official download URL, or educational use does not by itself pro
 ## Current verification status
 
 - All 14 entrance-exam textbooks for the mathematics track (grades 10–12) are mirrored in the public repository with provenance and validation manifests.
-- 135 examination resources were independently acquired from official sources on 2027-01-01: 15 entrance-exam resources for 1403/1404 first and second sessions and 1405; and 120 final-exam resources for Khordad 1403/1404 and Tir 1405, grades 11 and 12.
-- The 135-resource catalog contains 133 PDFs and 2 English listening-audio files. All 133 PDFs were normalized; qpdf integrity checks passed, page counts and extracted-text hashes were preserved, and Info/XMP metadata was removed from normalized copies.
+- 138 examination resources were independently acquired from official sources on 2027-01-01: 18 entrance-exam resources for 1402 second session, 1403/1404 first and second sessions, and 1405; and 120 final-exam resources for Khordad 1403/1404 and Tir 1405, grades 11 and 12.
+- The 138-resource catalog contains 136 PDFs and 2 English listening-audio files. All 136 PDFs were normalized; qpdf integrity checks passed, page counts and extracted-text hashes were preserved, and Info/XMP metadata was removed from normalized copies.
 - Automated text screening found no email, mobile-number or candidate-identifier-label matches; no AcroForm fields were found. Two MathML formula attachments in the grade-12 chemistry question PDF were inspected.
 - Exam binaries are **not** mirrored publicly because redistribution permission for examination papers and answer keys has not yet been documented. Only neutral metadata and official source links are published.
-- Manual page-by-page visual review, image-only/OCR review, final/corrected-key discovery, and older historical years 1398–1402 remain outstanding.
+- Manual page-by-page visual review, image-only/OCR review, final/corrected-key discovery, and older historical years 1398–1401 and the 1402 first session remain outstanding.
