@@ -27,7 +27,20 @@
       "pdf_signature_verified": "%PDF-",
       "integrity_check": "qpdf_check_completed_with_linearization_hint_table_and_outline_offset_warnings",
       "rights_status": "rights_holder_permission_required_before_public_mirroring",
-      "acquisition_status": "downloaded_to_temporary_personal_staging_and_fingerprinted"
+      "acquisition_status": "downloaded_to_temporary_personal_staging_and_fingerprinted",
+      "source_qpdf_check": "exit_3_linearization_hint_table_and_outline_offset_warnings",
+      "normalized_copy_qpdf_check": "exit_0_no_syntax_or_stream_encoding_errors",
+      "normalized_copy_text_extraction_identical": true,
+      "normalized_copy_sha256": "cf0b326ff9c7e746c8775e20cac28d894d0de6c2625ed23421cdd69d9c7c34c1",
+      "normalized_copy_bytes": 7858752,
+      "no_extractable_text_pages": [
+        64,
+        96,
+        116,
+        138,
+        156
+      ],
+      "visual_review": "pending"
     },
     {
       "book_code": "111206",
@@ -45,7 +58,14 @@
       "file_size_bytes": 21873682,
       "page_count": 112,
       "pdf_version": "1.6",
-      "rights_status": "explicit_permission_required_before_reproduction_or_online_publication"
+      "rights_status": "explicit_permission_required_before_reproduction_or_online_publication",
+      "source_qpdf_check": "exit_3_linearization_hint_table_and_outline_offset_warnings",
+      "normalized_copy_qpdf_check": "exit_0_no_syntax_or_stream_encoding_errors",
+      "normalized_copy_text_extraction_identical": true,
+      "normalized_copy_sha256": "4631876cdfd37aaba184512252e50070049bc389615cf938d69e85124e1d774a",
+      "normalized_copy_bytes": 21910716,
+      "no_extractable_text_pages": [],
+      "visual_review": "pending"
     },
     {
       "book_code": "111204",
@@ -58,7 +78,14 @@
       "edition_year_verified": true,
       "edition": "tenth printing 1405",
       "sha256": "77d162328373f92f31fc3cb335685d075372259debd4a52bbca8d7c9ffa36641",
-      "status": "official_pdf_acquired_rights_holder_permission_required_before_public_mirroring"
+      "status": "official_pdf_acquired_rights_holder_permission_required_before_public_mirroring",
+      "source_qpdf_check": "exit_3_linearization_hint_table_and_outline_offset_warnings",
+      "normalized_copy_qpdf_check": "exit_0_no_syntax_or_stream_encoding_errors",
+      "normalized_copy_text_extraction_identical": true,
+      "normalized_copy_sha256": "ea1d51be929c6e4150c7bc368c65c262c85e8aaa5d2c2e5b0e48a8f8c31a4625",
+      "normalized_copy_bytes": 15210920,
+      "no_extractable_text_pages": [],
+      "visual_review": "pending"
     },
     {
       "book_code": "111230",
@@ -79,7 +106,16 @@
       "pdf_signature_verified": "%PDF-",
       "integrity_check": "qpdf_check_completed_with_linearization_hint_table_and_outline_offset_warnings",
       "rights_status": "rights_holder_permission_required_before_public_mirroring",
-      "acquisition_status": "downloaded_to_temporary_personal_staging_and_fingerprinted"
+      "acquisition_status": "downloaded_to_temporary_personal_staging_and_fingerprinted",
+      "source_qpdf_check": "exit_3_linearization_hint_table_and_outline_offset_warnings",
+      "normalized_copy_qpdf_check": "exit_0_no_syntax_or_stream_encoding_errors",
+      "normalized_copy_text_extraction_identical": true,
+      "normalized_copy_sha256": "7f801fd04675994dabf48668498c535caad7c75c86090ad14794f6add43018d6",
+      "normalized_copy_bytes": 12220028,
+      "no_extractable_text_pages": [
+        13
+      ],
+      "visual_review": "pending"
     },
     {
       "book_code": "112201",
@@ -100,7 +136,25 @@
       "pdf_signature_verified": "%PDF-",
       "integrity_check": "qpdf_check_completed_with_linearization_hint_table_and_outline_offset_warnings",
       "rights_status": "rights_holder_permission_required_before_public_mirroring",
-      "acquisition_status": "downloaded_to_temporary_personal_staging_and_fingerprinted"
+      "acquisition_status": "downloaded_to_temporary_personal_staging_and_fingerprinted",
+      "source_qpdf_check": "exit_3_linearization_hint_table_and_outline_offset_warnings",
+      "normalized_copy_qpdf_check": "exit_0_no_syntax_or_stream_encoding_errors",
+      "normalized_copy_text_extraction_identical": true,
+      "normalized_copy_sha256": "626e435fb5accc6677e3bc4ab81beac8d6e0febab4ae4a82c0b8e22f445d1516",
+      "normalized_copy_bytes": 8406198,
+      "no_extractable_text_pages": [
+        24,
+        46,
+        60,
+        84,
+        100,
+        104,
+        120,
+        150,
+        166,
+        180
+      ],
+      "visual_review": "pending"
     },
     {
       "book_code": "112206",
@@ -121,7 +175,14 @@
       "pdf_signature_verified": "%PDF-",
       "integrity_check": "qpdf_check_completed_with_linearization_hint_table_and_outline_offset_warnings",
       "rights_status": "rights_holder_permission_required_before_public_mirroring",
-      "acquisition_status": "downloaded_to_temporary_personal_staging_and_fingerprinted"
+      "acquisition_status": "downloaded_to_temporary_personal_staging_and_fingerprinted",
+      "source_qpdf_check": "exit_3_linearization_hint_table_and_outline_offset_warnings",
+      "normalized_copy_qpdf_check": "exit_0_no_syntax_or_stream_encoding_errors",
+      "normalized_copy_text_extraction_identical": true,
+      "normalized_copy_sha256": "8b791dcd27d137f0317b5d3b6c225c1a20b9f6916643570e556962aec5eb5a79",
+      "normalized_copy_bytes": 6104713,
+      "no_extractable_text_pages": [],
+      "visual_review": "pending"
     },
     {
       "book_code": "112204",
@@ -142,7 +203,18 @@
       "pdf_signature_verified": "%PDF-",
       "integrity_check": "qpdf_check_completed_with_linearization_hint_table_and_outline_offset_warnings",
       "rights_status": "rights_holder_permission_required_before_public_mirroring",
-      "acquisition_status": "downloaded_to_temporary_personal_staging_and_fingerprinted"
+      "acquisition_status": "downloaded_to_temporary_personal_staging_and_fingerprinted",
+      "source_qpdf_check": "exit_3_linearization_hint_table_and_outline_offset_warnings",
+      "normalized_copy_qpdf_check": "exit_0_no_syntax_or_stream_encoding_errors",
+      "normalized_copy_text_extraction_identical": true,
+      "normalized_copy_sha256": "9c5fc6ca23e95e5781faf1d546a0a82bb5832f33bf141f13d87ff79089c8d342",
+      "normalized_copy_bytes": 12102972,
+      "no_extractable_text_pages": [
+        9,
+        21,
+        33
+      ],
+      "visual_review": "pending"
     },
     {
       "book_code": "112230",
@@ -163,7 +235,17 @@
       "pdf_signature_verified": "%PDF-",
       "integrity_check": "qpdf_check_completed_with_linearization_hint_table_and_outline_offset_warnings",
       "rights_status": "rights_holder_permission_required_before_public_mirroring",
-      "acquisition_status": "downloaded_to_temporary_personal_staging_and_fingerprinted"
+      "acquisition_status": "downloaded_to_temporary_personal_staging_and_fingerprinted",
+      "source_qpdf_check": "exit_3_linearization_hint_table_and_outline_offset_warnings",
+      "normalized_copy_qpdf_check": "exit_0_no_syntax_or_stream_encoding_errors",
+      "normalized_copy_text_extraction_identical": true,
+      "normalized_copy_sha256": "fb09e708cc64b533c392addc892a13f49661f32a8cc908059a13b01983341ccb",
+      "normalized_copy_bytes": 8990178,
+      "no_extractable_text_pages": [
+        13,
+        16
+      ],
+      "visual_review": "pending"
     },
     {
       "book_code": "112268",
@@ -184,7 +266,16 @@
       "pdf_signature_verified": "%PDF-",
       "integrity_check": "qpdf_check_completed_with_linearization_hint_table_and_outline_offset_warnings",
       "rights_status": "rights_holder_permission_required_before_public_mirroring",
-      "acquisition_status": "downloaded_to_temporary_personal_staging_and_fingerprinted"
+      "acquisition_status": "downloaded_to_temporary_personal_staging_and_fingerprinted",
+      "source_qpdf_check": "exit_3_linearization_hint_table_and_outline_offset_warnings",
+      "normalized_copy_qpdf_check": "exit_0_no_syntax_or_stream_encoding_errors",
+      "normalized_copy_text_extraction_identical": true,
+      "normalized_copy_sha256": "2b0815608a0192ed8d9de16b213ec4a9cad5a0c27629e54fbe563c2a1bf121df",
+      "normalized_copy_bytes": 6817946,
+      "no_extractable_text_pages": [
+        160
+      ],
+      "visual_review": "pending"
     },
     {
       "book_code": "112220",
@@ -205,7 +296,17 @@
       "pdf_signature_verified": "%PDF-",
       "integrity_check": "qpdf_check_completed_with_linearization_hint_table_and_outline_offset_warnings",
       "rights_status": "rights_holder_permission_required_before_public_mirroring",
-      "acquisition_status": "downloaded_to_temporary_personal_staging_and_fingerprinted"
+      "acquisition_status": "downloaded_to_temporary_personal_staging_and_fingerprinted",
+      "source_qpdf_check": "exit_3_linearization_hint_table_and_outline_offset_warnings",
+      "normalized_copy_qpdf_check": "exit_0_no_syntax_or_stream_encoding_errors",
+      "normalized_copy_text_extraction_identical": true,
+      "normalized_copy_sha256": "4d6fce83951b18a970918efeef80527011b1500b8ce067b26d0631acdcfea756",
+      "normalized_copy_bytes": 7568956,
+      "no_extractable_text_pages": [
+        8,
+        104
+      ],
+      "visual_review": "pending"
     }
   ],
   "limitations": [
@@ -216,7 +317,8 @@
     "The Grade 11 Arabic 2 official Growth page has no attachment in its article model (attachments array empty); no direct PDF URL was found in the page. Its official page is retained as a discovery lead.",
     "Free official download does not grant redistribution rights. Do not mirror binaries without a clear rights basis.",
     "Downloaded PDFs remain in temporary local staging and were not copied to either GitHub repository.",
-    "Arabic 2 code 111206 was found through the official generic Grade 11 Arabic 2 page (not the earlier empty subject-landing-page variant). The file is 22,873,682 bytes, 112 pages, tenth printing 1405, SHA-256 1a26ad980eaea0f70adff748a3a9588ba8af0df19da5456f957206a759a3d48f. The printed rights notice explicitly requires permission before reproduction or online publication."
+    "Arabic 2 code 111206 was found through the official generic Grade 11 Arabic 2 page (not the earlier empty subject-landing-page variant). The file is 22,873,682 bytes, 112 pages, tenth printing 1405, SHA-256 1a26ad980eaea0f70adff748a3a9588ba8af0df19da5456f957206a759a3d48f. The printed rights notice explicitly requires permission before reproduction or online publication.",
+    "All ten source PDFs return qpdf exit 3 with linearization hint-table/outline-offset warnings. Separate qpdf --linearize copies were created in laptop staging; all ten normalized copies pass qpdf --check (exit 0), and pdftotext output is byte-for-byte identical to each source extraction. Normalized copies remain local staging only and are not mirrored publicly. Pages listed in no_extractable_text_pages have no selectable text; they may be intentional image/illustration pages and require visual inspection, not automatic rejection."
   ],
   "next_actions": [
     "Locate an official downloadable Grade 11 Arabic 2 (111206) file from an authorized official source; verify edition and rights.",
