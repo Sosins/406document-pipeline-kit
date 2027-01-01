@@ -38,3 +38,33 @@ Grade 11 Arabic 2 (111206) is the only title in this group still lacking an acqu
 2. Resolve or independently validate qpdf warnings, then perform visual review.
 3. Obtain written rights-holder permission before any public binary mirror.
 4. Check the eight acquired books' content/edition against the exact 1406 cohort before declaring full coverage.
+
+
+## ممیزی فنی PDFها — ۲۰۲۷-۰۱-۰۱
+
+هر ۱۰ PDF با `pdfinfo`، `qpdf --check` و `pdftotext -layout` بررسی شدند. از هر فایل یک نسخه جداگانه با `qpdf --linearize` ساخته شد؛ اصل فایل‌ها دست‌نخورده باقی ماند.
+
+| کد | عنوان | صفحات | صفحات بدون متن قابل استخراج | نتیجه |
+|---|---|---:|---|---|
+| 111204 | دین و زندگی ۲ | 160 | - | Clean normalized copy |
+| 111206 | عربی ۲ | 112 | - | Clean normalized copy |
+| 111201 | فارسی ۲ | 168 | 64,96,116,138,156 | Clean normalized copy |
+| 111230 | انگلیسی ۲ | 112 | 13 | Clean normalized copy |
+| 112201 | فارسی ۳ | 184 | 24,46,60,84,100,104,120,150,166,180 | Clean normalized copy |
+| 112204 | دین و زندگی ۳ | 144 | 9,21,33 | Clean normalized copy |
+| 112206 | عربی ۳ | 80 | - | Clean normalized copy |
+| 112220 | هویت اجتماعی | 104 | 8,104 | Clean normalized copy |
+| 112230 | انگلیسی ۳ | 104 | 13,16 | Clean normalized copy |
+| 112268 | سلامت و بهداشت | 192 | 160 | Clean normalized copy |
+
+### نتایج
+- هر ۱۰ فایل اصلی با pdfinfo قابل خواندن و بدون رمزگذاری بودند.
+- استخراج متن هر ۱۰ فایل موفق بود.
+- هر ۱۰ فایل اصلی qpdf exit 3 با هشدارهای linearization hint table و outline offset داشتند.
+- هر ۱۰ نسخه نرمال‌شده qpdf exit 0 گرفتند؛ هیچ خطای syntax یا stream encoding گزارش نشد.
+- متن استخراج‌شده از نسخه اصلی و نرمال‌شده در هر ۱۰ مورد دقیقاً یکسان بود.
+- صفحات فاقد متن قابل استخراج الزاماً خالی یا خراب نیستند؛ ممکن است تصویری باشند و باید بصری بررسی شوند.
+- نسخه‌های نرمال‌شده فقط در staging لپ‌تاپ هستند و به مخزن عمومی منتقل نشده‌اند.
+
+### محدودیت
+بازبینی بصری صفحه‌به‌صفحه هنوز انجام نشده است. جلد، شناسنامه، صفحه حقوقی، فهرست، صفحات فاقد متن قابل استخراج و نمونه‌هایی از صفحات داخلی باید به‌صورت تصویری بررسی شوند. عبور qpdf به‌تنهایی سلامت محتوای دیداری را تضمین نمی‌کند.
