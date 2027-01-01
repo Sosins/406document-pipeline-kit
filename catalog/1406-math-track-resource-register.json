@@ -287,9 +287,9 @@
     }
   ],
   "acquisition_status": {
-    "textbooks": "official_portals_and_1405-1406_academic_year_discovery_confirmed; exact per-title current editions and PDF URLs pending",
-    "entrance_exams": "official Sanjesh page URLs identified for 1403 session 1, 1404 session 1, and 1405; direct page access and attachment URLs could not be verified in this review; 1404 session 2 remains secondary-discovery-only; mirrored_files=0",
-    "final_exams": "official grade-11 and grade-12 portal paths identified via a notice attributed to the Ministry; direct pages and subject attachments could not be verified in this review; mirrored_files=0",
+    "textbooks": "1405-1406 availability corroborated by an attributed statement from the responsible director; direct portal access and exact per-title PDF URLs remain unverified; no files downloaded or mirrored",
+    "entrance_exams": "official Sanjesh pages for 1403 session 1, 1404 session 1, and 1405 identified, but direct access and attachment URLs remain unverified; 1404 session 2 remains secondary-discovery-only; mirrored_files=0",
+    "final_exams": "official grade-11 and grade-12 portal paths identified, but direct access and subject attachment URLs remain unverified; mirrored_files=0",
     "mirrored_files": 0
   },
   "provenance_references": [
@@ -308,11 +308,19 @@
     {
       "url": "https://www.sanjesh.org/fa-IR/sanjesh/4936/news/view/14591/11941/Staging",
       "description": "صفحه سازمان سنجش برای دفترچه‌های نوبت اول ۱۴۰۴."
+    },
+    {
+      "url": "https://dailybuzz.ir/news/نسخه-الکترونیکی-کتابها-جدید-منتشر-شد/",
+      "description": "گزارش مورخ ۱۴۰۵/۰۵/۲۴ از اظهارات مدیرکل نظارت بر نشر و توزیع مواد آموزشی درباره بارگذاری نسخه الکترونیکی کتاب‌های سال تحصیلی ۱۴۰۵–۱۴۰۶ در chap.sch.ir؛ برای اثبات دسترسی رایگان استفاده شده، نه مجوز بازنشر."
+    },
+    {
+      "url": "https://samanketab.roshdmag.ir/fa/article/26678/پایگاه-کتاب-های-درسی",
+      "description": "مقاله پایگاه رشد درباره مرجع رسمی بودن chap.sch.ir و هشدار انتشار/توزیع فایل‌ها بدون مجوز رسمی."
     }
   ],
   "publication_policy": "No third-party PDF is mirrored by this register. It is a neutral metadata inventory; file publication remains subject to independent acquisition, permission verification, privacy review, and integrity checks.",
   "discovery_review": {
-    "reviewed_on": "2026-12-31",
+    "reviewed_on": "2027-01-01",
     "review_method": "re-read current repository catalog and both repository trees; attempted direct access to the three Sanjesh/Azmoon official pages; official hosts returned inaccessible/internal errors to the web reader; no attachment-level evidence was obtained",
     "textbook_catalog": {
       "academic_year": "1405-1406",
@@ -329,9 +337,10 @@
         "book_code",
         "edition_or_print"
       ],
-      "evidence_url": "https://newsmedia.tasnimnews.ir/fa/news/1404/12/20/3537875/",
-      "status": "official_portal_and_search_fields_identified; exact 1405-1406 book records and PDF URLs require per-title verification on portal",
-      "note": "The 1405-1406 digital textbook availability announcement corroborates access through the official textbook portal. It does not itself verify each book code, print edition, or grant redistribution rights."
+      "evidence_url": "https://dailybuzz.ir/news/نسخه-الکترونیکی-کتابها-جدید-منتشر-شد/",
+      "status": "current_academic_year_availability_corroborated_by_attributed_official_statement; chap.sch.ir direct access failed in this review; exact per-title records, direct PDF URLs, edition metadata, and redistribution permission remain unverified",
+      "note": "Free access/use is not treated as permission to mirror. A separate Roshd article describing the portal reproduces a warning that redistribution online/offline without formal authorization is subject to legal action.",
+      "corroborating_official_statement": "A report dated 1405-05-24 quotes the Director General for Supervision of Educational Materials Publishing and Distribution stating that 1405-1406 electronic textbooks were being uploaded to chap.sch.ir; remaining upper-secondary titles were to be added progressively by the end of Mordad 1405."
     },
     "entrance_exam_archive": [
       {
@@ -339,13 +348,13 @@
         "official_page_url": "https://www.sanjesh.org/fa-IR/sanjesh/4936/news/view/14591/13759/Staging",
         "corroborating_notice_url": "https://nournews.ir/fa/news/340872/",
         "corroboration": "A 1405-06-02 report states that Sanjesh published the 1405 national entrance-exam booklets and preliminary keys for all five groups, including mathematics and technical sciences, and points to this Sanjesh page.",
-        "status": "official_page_url_corroborated_by_contemporaneous_notice; direct page and individual attachments not verified"
+        "status": "official_page_url_corroborated_by_contemporaneous_notice; direct page and individual attachments not verified; direct access retried 2027-01-01 and remained inaccessible to the research browser"
       },
       {
         "resource_id": "sanjesh-1404-session2-math",
         "official_page_url": null,
         "discovery_url": "https://www.kanoon.ir/Article/374862",
-        "status": "secondary_discovery_only; exact Sanjesh official announcement and attachment URLs not yet identified",
+        "status": "secondary_discovery_only; exact Sanjesh official announcement and attachment URLs not yet identified; direct access retried 2027-01-01 and remained inaccessible to the research browser",
         "note": "Do not treat the secondary download page as an official source or mirror its files."
       }
     ],
@@ -354,21 +363,22 @@
         "resource_id": "final-1405-grade11",
         "official_page_url": "https://azmoon.medu.gov.ir/fa/node/512704",
         "corroborating_notice_url": "https://khabarfarsi.com/u/252265009",
-        "status": "official_portal_path_reproduced_in_notice_attributed_to_ministry; direct page and subject attachments not verified"
+        "status": "official_portal_path_reproduced_in_notice_attributed_to_ministry; direct page and subject attachments not verified; direct access retried 2027-01-01 and remained inaccessible to the research browser"
       },
       {
         "resource_id": "final-1405-grade12",
         "official_page_url": "https://azmoon.medu.gov.ir/fa/node/512709",
         "corroborating_notice_url": "https://khabarfarsi.com/u/252265009",
-        "status": "official_portal_path_reproduced_in_notice_attributed_to_ministry; direct page and subject attachments not verified"
+        "status": "official_portal_path_reproduced_in_notice_attributed_to_ministry; direct page and subject attachments not verified; direct access retried 2027-01-01 and remained inaccessible to the research browser"
       }
     ],
     "limitations": [
-      "The web reader could not directly access the Sanjesh pages for 1404 and 1405 or the Azmoon grade-11 and grade-12 pages during this review.",
-      "No exact official PDF attachment URL was verified; therefore no source file was downloaded or hashed.",
-      "No files were mirrored; mirrored_files remains 0.",
-      "Free public access does not establish redistribution permission.",
+      "The official textbook portal chap.sch.ir and the identified Sanjesh/Azmoon pages returned access/internal errors to the research browser on 2027-01-01.",
+      "No exact official PDF attachment URL was verified; therefore no file was downloaded, hashed, inspected, or mirrored.",
+      "Current 1405-1406 textbook availability is corroborated by an attributed statement from the responsible director, but exact upper-secondary title-level availability and edition data remain unverified.",
+      "Free access/use does not establish redistribution permission; textbook portal guidance warns against redistribution without formal authorization.",
       "The 1404 second-session lead remains secondary-only and must not be treated as an official Sanjesh source."
     ]
-  }
+  },
+  "mirrored_files": 0
 }
